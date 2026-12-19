@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -14,14 +13,24 @@
 
 <style>
 :root{
-  --paper:#FAF9F7;--paper-deep:#F2F0ED;--white:#FFFFFF;
-  --ink:#292735;--muted:#777482;--line:#E9E6E2;
-  --lavender:#C9B8E8;--blue:#AFC4E8;--duo:#A9B9E8;
-  --tee:#C5A8E8;--por:#91B9E8;--radius:22px;
+  --paper:#FAF9F7;
+  --paper-deep:#F2F0ED;
+  --white:#FFFFFF;
+  --ink:#292735;
+  --muted:#777482;
+  --line:#E9E6E2;
+  --lavender:#C9B8E8;
+  --blue:#AFC4E8;
+  --duo:#A9B9E8;
+  --tee:#C5A8E8;
+  --por:#91B9E8;
+  --radius:22px;
   --serif:"Playfair Display",serif;
   --sans:"Inter","IBM Plex Sans Thai",sans-serif;
-  --thai:"IBM Plex Sans Thai",sans-serif;--max:1180px;
+  --thai:"IBM Plex Sans Thai",sans-serif;
+  --max:1180px;
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
@@ -74,7 +83,8 @@ img{display:block;max-width:100%}
 .duo-art{position:relative;min-height:265px;display:flex;align-items:center;justify-content:center}
 .duo-orbit{position:absolute;width:245px;height:245px;border:1px solid rgba(125,117,145,.19);border-radius:50%}
 .duo-orbit:before,.duo-orbit:after{content:"";position:absolute;border:1px solid rgba(125,117,145,.15);border-radius:50%}
-.duo-orbit:before{inset:19px}.duo-orbit:after{inset:40px}
+.duo-orbit:before{inset:19px}
+.duo-orbit:after{inset:40px}
 .duo-symbol{position:relative;z-index:1;width:190px;height:190px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,#E6D9F5 0%,#D7E3F7 100%);box-shadow:0 20px 55px rgba(137,127,171,.15)}
 .duo-symbol strong{font-size:52px;letter-spacing:-5px;font-weight:800;color:#fff;text-shadow:0 3px 15px rgba(83,79,110,.13)}
 .orbit-label{position:absolute;z-index:2;padding:8px 12px;border-radius:30px;background:#fff;border:1px solid var(--line);font-size:9px;font-weight:700;letter-spacing:1px;box-shadow:0 5px 18px rgba(41,39,53,.05)}
@@ -124,18 +134,7 @@ img{display:block;max-width:100%}
 @keyframes channelReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 
 /* SOCIAL ICONS */
-.social-icon{
-  width:36px;
-  height:36px;
-  flex:0 0 36px;
-  display:grid;
-  place-items:center;
-  overflow:hidden;
-  border:1px solid rgba(41,39,53,.07);
-  border-radius:50%;
-  background:#fff;
-  transition:transform .2s,box-shadow .2s;
-}
+.social-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(41,39,53,.07);border-radius:50%;background:#fff;transition:transform .2s,box-shadow .2s}
 .social-icon:hover{transform:translateY(-2px);box-shadow:0 5px 12px rgba(41,39,53,.12)}
 .social-icon img,.social-icon svg{display:block;object-fit:contain}
 .social-icon img{width:19px;height:19px}
@@ -145,38 +144,16 @@ img{display:block;max-width:100%}
 .social-icon.tiktok svg{width:22px;height:22px}
 
 /* INSTAGRAM */
-.social-icon.instagram{
-  background:linear-gradient(45deg,#FEDA75 0%,#FA7E1E 25%,#D62976 55%,#962FBF 78%,#4F5BD5 100%);
-  border:0;
-}
+.social-icon.instagram{background:linear-gradient(45deg,#FEDA75 0%,#FA7E1E 25%,#D62976 55%,#962FBF 78%,#4F5BD5 100%);border:0}
 .social-icon.instagram img{filter:brightness(0) invert(1)}
 
 /* X */
 .social-icon.x-social{background:#000;border:0}
 .social-icon.x-social img{filter:brightness(0) invert(1)}
 
-/* WEIBO — OFFICIAL FULL-COLOUR IMAGE */
-.social-icon.weibo{
-  width:36px;
-  height:36px;
-  flex:0 0 36px;
-  padding:0;
-  display:grid;
-  place-items:center;
-  border:0;
-  border-radius:50%;
-  background:#FFD04B;
-  overflow:hidden;
-}
-.social-icon.weibo img{
-  display:block;
-  width:27px;
-  height:27px;
-  object-fit:contain;
-  flex:0 0 27px;
-  filter:none;
-}
-
+/* WEIBO */
+.social-icon.weibo{width:36px;height:36px;flex:0 0 36px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:#FFD04B;overflow:hidden}
+.social-icon.weibo img{display:block;width:27px;height:27px;object-fit:contain;flex:0 0 27px;filter:none}
 .channel-footnote{margin-top:15px;color:#A19AA9;font-size:8px;font-weight:600;letter-spacing:1.5px}
 
 /* WORKS */
@@ -187,15 +164,71 @@ img{display:block;max-width:100%}
 .works-carousel::-webkit-scrollbar{height:5px}
 .works-carousel::-webkit-scrollbar-track{background:transparent}
 .works-carousel::-webkit-scrollbar-thumb{background:#D6CCDF;border-radius:10px}
-.works-track{--work-width:230px;--work-gap:17px;position:relative;display:grid;grid-template-columns:repeat(4,var(--work-width));column-gap:var(--work-gap);align-items:stretch;width:max-content;min-width:100%;padding:0 2px}
-.works-track::before{content:"";position:absolute;z-index:2;top:19px;left:calc(var(--work-width)/2 + 2px);right:calc(var(--work-width)/2 + 2px);height:1.5px;background:linear-gradient(90deg,#D8CBE8 0%,#D2D4E8 52%,#C9D8ED 100%);pointer-events:none}
-.works-column{position:relative;z-index:1;min-width:0;display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;transition:none}
+
+/* SERIES TIMELINE */
+.works-track{
+  --work-width:230px;
+  --work-gap:17px;
+  --timeline-line-y:19.5px;
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(4,var(--work-width));
+  column-gap:var(--work-gap);
+  align-items:stretch;
+  width:max-content;
+  min-width:100%;
+  padding:0 2px;
+}
+
+/* เส้นหลักยาวตลอดแนว WORKS */
+.works-track::before{
+  content:"";
+  position:absolute;
+  z-index:1;
+  top:var(--timeline-line-y);
+  left:2px;
+  right:2px;
+  height:1.5px;
+  background:linear-gradient(90deg,#D8CBE8 0%,#D2D4E8 52%,#C9D8ED 100%);
+  pointer-events:none;
+}
+
+/* ปิดเส้นย่อยที่เคยซ้อนกับเส้นหลัก */
+.timeline-line{
+  position:relative;
+  z-index:3;
+  width:100%;
+  height:9px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.timeline-line::before,
+.timeline-line::after{
+  content:none!important;
+  display:none!important;
+}
+
+/* จุดวงกลมวางทับเส้นอย่างชัดเจน */
+.timeline-dot{
+  position:relative;
+  z-index:5;
+  display:block;
+  width:9px;
+  height:9px;
+  flex:0 0 9px;
+  border-radius:50%;
+  background:#AFA0C8;
+  border:1px solid #AFA0C8;
+  box-shadow:
+    0 0 0 3px #fff,
+    0 0 0 4px rgba(175,160,200,.16);
+}
+
+.works-column{position:relative;z-index:2;min-width:0;display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;transition:none}
 .works-column:hover{border-color:transparent;box-shadow:none;transform:none}
 .timeline-cell{position:relative;z-index:3;width:100%;height:83px;min-height:83px;padding-top:15px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.timeline-line{position:relative;z-index:3;width:100%;height:9px;display:flex;align-items:center;justify-content:center}
-.timeline-line::before,.timeline-line::after{content:"";position:absolute;top:50%;width:calc(50% - 9px);height:1.5px;background:linear-gradient(90deg,#D8CBE8,#C9D8ED);transform:translateY(-50%);pointer-events:none}
-.timeline-line::before{left:0}.timeline-line::after{right:0}
-.timeline-dot{position:relative;z-index:4;display:block;width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#AFA0C8;border:1px solid rgba(255,255,255,.95);box-shadow:0 0 0 3px #fff,0 0 0 4px rgba(175,160,200,.16)}
 .timeline-year{display:block;margin-top:8px;color:#92869F;font-family:var(--serif);font-size:16px;line-height:1.35;font-weight:600;letter-spacing:.2px;white-space:nowrap}
 .timeline-year.upcoming{font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:1.3px;color:#8E7BA4}
 .work-card{display:block;width:100%;min-width:0;overflow:visible;border:0;border-radius:0;background:transparent;scroll-snap-align:start;transition:none}
@@ -275,54 +308,12 @@ img{display:block;max-width:100%}
 .award-heading strong{font-family:var(--serif);font-size:19px;font-weight:500}
 .award-area .empty-state{position:relative;border-color:rgba(126,117,145,.3);background:rgba(255,255,255,.35)}
 
-/* JOURNEY — REFINED TIMELINE */
-.journey-line{
-  position:relative;
-  padding-left:26px;
-}
-
-/* ปิดเส้นแนวตั้งเดิม ป้องกันเส้นซ้อน */
-.journey-line::before{
-  content:none!important;
-  display:none!important;
-}
-
-.journey-entry{
-  position:relative;
-  isolation:isolate;
-  padding:0 0 28px 18px;
-}
-
-/* เส้นเชื่อม: จัดให้อยู่กึ่งกลางจุด และอยู่หลังจุด */
-.journey-entry:not(:last-child)::after{
-  content:"";
-  position:absolute;
-  z-index:1;
-  left:-19.5px;
-  top:16px;
-  bottom:-5px;
-  width:1px;
-  background:linear-gradient(to bottom,var(--tee),var(--por));
-  pointer-events:none;
-}
-
-/* วงกลม: ขนาดและตำแหน่งกำหนดตายตัว */
-.journey-entry::before{
-  content:"";
-  position:absolute;
-  z-index:3;
-  left:-25px;
-  top:5px;
-  width:11px;
-  height:11px;
-  box-sizing:border-box;
-  border-radius:50%;
-  background:#BCA8D9;
-  border:2px solid var(--paper);
-  box-shadow:0 0 0 1px #D6CBE3;
-  pointer-events:none;
-}
-
+/* JOURNEY */
+.journey-line{position:relative;padding-left:26px}
+.journey-line::before{content:none!important;display:none!important}
+.journey-entry{position:relative;isolation:isolate;padding:0 0 28px 18px}
+.journey-entry:not(:last-child)::after{content:"";position:absolute;z-index:1;left:-19.5px;top:16px;bottom:-5px;width:1px;background:linear-gradient(to bottom,var(--tee),var(--por));pointer-events:none}
+.journey-entry::before{content:"";position:absolute;z-index:3;left:-25px;top:5px;width:11px;height:11px;box-sizing:border-box;border-radius:50%;background:#BCA8D9;border:2px solid var(--paper);box-shadow:0 0 0 1px #D6CBE3;pointer-events:none}
 .journey-year{font-family:var(--serif);font-size:21px;color:#A99AB8}
 .journey-entry h3{margin:5px 0;font-size:13px}
 .journey-entry p{margin:0;color:var(--muted);font-size:10px;line-height:1.7}
@@ -365,8 +356,7 @@ img{display:block;max-width:100%}
   .social-icon.weibo img{width:25px;height:25px;flex-basis:25px}
   .works-outer-frame{padding:12px 10px 10px;border-radius:20px}
   .works-carousel{margin-right:-10px;width:calc(100% + 10px);padding:5px 10px 12px 2px}
-  .works-track{--work-width:174px;--work-gap:12px;grid-template-columns:repeat(4,var(--work-width));column-gap:var(--work-gap)}
-  .works-track::before{left:calc(var(--work-width)/2 + 2px);right:calc(var(--work-width)/2 + 2px)}
+  .works-track{--work-width:174px;--work-gap:12px;--timeline-line-y:17.5px;grid-template-columns:repeat(4,var(--work-width));column-gap:var(--work-gap)}
   .works-column{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
   .timeline-cell{height:77px;min-height:77px;padding-top:13px}
   .timeline-year{margin-top:7px;font-size:15px}
@@ -389,9 +379,10 @@ img{display:block;max-width:100%}
   .info-row{grid-template-columns:105px 1fr}
   .footer-inner{align-items:flex-start;flex-direction:column}
 }
+
 @media(max-width:420px){
   .works-outer-frame{padding:10px 8px 9px}
-  .works-track{--work-width:158px;--work-gap:10px;grid-template-columns:repeat(4,var(--work-width))}
+  .works-track{--work-width:158px;--work-gap:10px;--timeline-line-y:17.5px;grid-template-columns:repeat(4,var(--work-width))}
   .works-column{padding:0}
   .timeline-cell{height:75px;min-height:75px}
   .timeline-year{font-size:14px}
@@ -405,6 +396,7 @@ img{display:block;max-width:100%}
   .event-panel h3{font-size:12px}
   .channel-socials{gap:8px;padding-left:23px}
 }
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
@@ -596,20 +588,71 @@ img{display:block;max-width:100%}
         <div class="works-carousel" id="worksCarousel" tabindex="0" aria-label="TEETEEPOR works timeline">
           <div class="works-track">
             <div class="works-column">
-              <div class="timeline-cell"><div class="timeline-line"><span class="timeline-dot"></span></div><span class="timeline-year upcoming">UPCOMING</span></div>
-              <article class="work-card"><div class="work-poster friend-benefit"><span class="poster-placeholder">FRIEND<br>BENEFIT</span></div><div class="work-info"><span class="work-type">SERIES</span><div class="work-name">Friend Benefit</div><div class="work-thai">สนิทแค่เพื่อน</div><div class="work-meta" data-th="ซีรีส์ · เร็ว ๆ นี้" data-en="Series · Coming Soon">ซีรีส์ · เร็ว ๆ นี้</div><span class="work-year-label coming-soon">COMING SOON</span></div></article>
+              <div class="timeline-cell">
+                <div class="timeline-line"><span class="timeline-dot"></span></div>
+                <span class="timeline-year upcoming">UPCOMING</span>
+              </div>
+              <article class="work-card">
+                <div class="work-poster friend-benefit"><span class="poster-placeholder">FRIEND<br>BENEFIT</span></div>
+                <div class="work-info">
+                  <span class="work-type">SERIES</span>
+                  <div class="work-name">Friend Benefit</div>
+                  <div class="work-thai">สนิทแค่เพื่อน</div>
+                  <div class="work-meta" data-th="ซีรีส์ · เร็ว ๆ นี้" data-en="Series · Coming Soon">ซีรีส์ · เร็ว ๆ นี้</div>
+                  <span class="work-year-label coming-soon">COMING SOON</span>
+                </div>
+              </article>
             </div>
+
             <div class="works-column">
-              <div class="timeline-cell"><div class="timeline-line"><span class="timeline-dot"></span></div><span class="timeline-year">2026</span></div>
-              <article class="work-card"><div class="work-poster duang"><span class="poster-placeholder">DUANG<br>WITH YOU</span></div><div class="work-info"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><div class="work-name">Duang with You</div><div class="work-thai">ด้วงกับเธอ</div><div class="work-meta" data-th="ซีรีส์ · 2026" data-en="Series · 2026">ซีรีส์ · 2026</div><span class="work-year-label">2026</span></div></article>
+              <div class="timeline-cell">
+                <div class="timeline-line"><span class="timeline-dot"></span></div>
+                <span class="timeline-year">2026</span>
+              </div>
+              <article class="work-card">
+                <div class="work-poster duang"><span class="poster-placeholder">DUANG<br>WITH YOU</span></div>
+                <div class="work-info">
+                  <span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span>
+                  <div class="work-name">Duang with You</div>
+                  <div class="work-thai">ด้วงกับเธอ</div>
+                  <div class="work-meta" data-th="ซีรีส์ · 2026" data-en="Series · 2026">ซีรีส์ · 2026</div>
+                  <span class="work-year-label">2026</span>
+                </div>
+              </article>
             </div>
+
             <div class="works-column">
-              <div class="timeline-cell"><div class="timeline-line"><span class="timeline-dot"></span></div><span class="timeline-year">2025</span></div>
-              <article class="work-card"><div class="work-poster your-sky-of-us"><span class="poster-placeholder">YOUR SKY<br>OF US</span></div><div class="work-info"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><div class="work-name">Your Sky of Us</div><div class="work-thai">กี่หมื่นฟ้า (ตอนพิเศษ)</div><div class="work-meta" data-th="ซีรีส์ตอนพิเศษ · 2025" data-en="Special episodes · 2025">ซีรีส์ตอนพิเศษ · 2025</div><span class="work-year-label">2025</span></div></article>
+              <div class="timeline-cell">
+                <div class="timeline-line"><span class="timeline-dot"></span></div>
+                <span class="timeline-year">2025</span>
+              </div>
+              <article class="work-card">
+                <div class="work-poster your-sky-of-us"><span class="poster-placeholder">YOUR SKY<br>OF US</span></div>
+                <div class="work-info">
+                  <span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span>
+                  <div class="work-name">Your Sky of Us</div>
+                  <div class="work-thai">กี่หมื่นฟ้า (ตอนพิเศษ)</div>
+                  <div class="work-meta" data-th="ซีรีส์ตอนพิเศษ · 2025" data-en="Special episodes · 2025">ซีรีส์ตอนพิเศษ · 2025</div>
+                  <span class="work-year-label">2025</span>
+                </div>
+              </article>
             </div>
+
             <div class="works-column">
-              <div class="timeline-cell"><div class="timeline-line"><span class="timeline-dot"></span></div><span class="timeline-year">2024</span></div>
-              <article class="work-card"><div class="work-poster your-sky"><span class="poster-placeholder">YOUR SKY</span></div><div class="work-info"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><div class="work-name">Your Sky</div><div class="work-thai">กี่หมื่นฟ้า</div><div class="work-meta" data-th="ซีรีส์ · 2024" data-en="Series · 2024">ซีรีส์ · 2024</div><span class="work-year-label">2024</span></div></article>
+              <div class="timeline-cell">
+                <div class="timeline-line"><span class="timeline-dot"></span></div>
+                <span class="timeline-year">2024</span>
+              </div>
+              <article class="work-card">
+                <div class="work-poster your-sky"><span class="poster-placeholder">YOUR SKY</span></div>
+                <div class="work-info">
+                  <span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span>
+                  <div class="work-name">Your Sky</div>
+                  <div class="work-thai">กี่หมื่นฟ้า</div>
+                  <div class="work-meta" data-th="ซีรีส์ · 2024" data-en="Series · 2024">ซีรีส์ · 2024</div>
+                  <span class="work-year-label">2024</span>
+                </div>
+              </article>
             </div>
           </div>
         </div>
