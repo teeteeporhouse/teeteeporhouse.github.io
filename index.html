@@ -426,36 +426,52 @@ body.lang-th .section-heading h2 {
   font-size: 10px;
   letter-spacing: .04em;
 }
-/* INTRO */
+/* INTRO — MINIMAL EDITORIAL */
 .intro {
-  padding: 36px 0 88px;
+  padding: 46px 0 68px;
 }
 .intro-grid {
   display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 70px;
-  align-items: start;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(38px, 6vw, 88px);
+  align-items: center;
+}
+.intro-heading {
+  min-width: 0;
+  padding: 0;
+}
+.intro-heading .eyebrow {
+  margin-bottom: 15px;
 }
 .intro-heading h2 {
-  margin: 12px 0 0;
+  max-width: 470px;
+  margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(34px, 4vw, 47px);
+  font-size: clamp(32px, 3.5vw, 44px);
   font-weight: 500;
   letter-spacing: -.04em;
-  line-height: 1.2;
+  line-height: 1.25;
+  text-wrap: balance;
 }
 .intro-copy {
-  padding-top: 7px;
+  min-width: 0;
+  padding: 3px 0 3px clamp(24px, 3vw, 40px);
+  border-left: 1px solid var(--line);
 }
 .intro-copy p {
-  margin: 0 0 17px;
+  max-width: 590px;
+  margin: 0 0 13px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
+  line-height: 1.9;
 }
 .intro-copy p:first-child {
   color: var(--ink);
-  font-size: 16px;
-  line-height: 1.9;
+  font-size: 15px;
+  line-height: 1.85;
+}
+.intro-copy p:last-child {
+  margin-bottom: 0;
 }
 /* PROFILES */
 .profiles-section {
@@ -501,12 +517,6 @@ body.lang-th .section-heading h2 {
   margin: 2px 0 0;
   color: var(--muted);
   font-size: 12px;
-}
-.profile-more {
-  display: inline-block;
-  margin-top: 7px;
-  font-size: 10px;
-  font-weight: 600;
 }
 /* WORKS */
 .works-section {
@@ -578,19 +588,20 @@ body.lang-th .section-heading h2 {
 }
 .works-list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin-top: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
 }
 .work-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  min-height: 66px;
-  padding: 15px 17px;
-  background: white;
+  min-height: 72px;
+  padding: 14px 15px;
+  background: #fff;
   border: 1px solid var(--line);
+  border-radius: 12px;
   transition: border-color .2s ease, transform .2s ease;
 }
 .work-link:hover {
@@ -609,6 +620,48 @@ body.lang-th .section-heading h2 {
   font-family: var(--font-en);
   font-size: 9px;
   letter-spacing: .08em;
+}
+/* AWARDS */
+.awards-section {
+  background: var(--paper);
+  padding-top: 10px;
+  padding-bottom: 76px;
+}
+.awards-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 25px 28px;
+  background: #F3F0ED;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.awards-panel h3 {
+  margin: 0 0 5px;
+  font-size: 17px;
+  font-weight: 600;
+}
+.awards-panel p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.awards-status {
+  flex: 0 0 auto;
+  color: #817B89;
+  font-family: var(--font-en);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .awards-section { padding-top: 0; padding-bottom: 56px; }
+  .awards-panel { align-items: flex-start; flex-direction: column; gap: 10px; padding: 20px; }
+  .awards-panel h3 { font-size: 15px; }
+  .awards-panel p { font-size: 11px; }
 }
 /* ARCHIVE */
 .archive-section {
@@ -634,14 +687,8 @@ body.lang-th .section-heading h2 {
   transform: translateY(-3px);
   box-shadow: 0 12px 28px rgba(41,39,53,.06);
 }
-.archive-number {
-  color: #B0ABB5;
-  font-family: var(--font-en);
-  font-size: 10px;
-  letter-spacing: .15em;
-}
 .archive-card h3 {
-  margin: 18px 0 3px;
+  margin: 0 0 3px;
   font-size: 19px;
   font-weight: 600;
 }
@@ -659,7 +706,7 @@ body.lang-th .section-heading h2 {
 }
 /* SCHEDULE */
 .schedule-section {
-  padding: 0 0 90px;
+  padding: 0 0 68px;
 }
 .schedule-box {
   padding: 34px;
@@ -801,69 +848,88 @@ body.lang-th .schedule-group-title {
   color: #527A62;
   background: #EAF2EC;
 }
-/* CLOSING */
-.closing-section {
-  padding: 75px 0;
-  background: linear-gradient(120deg, #EDE7F3, #EAF0F7);
-  text-align: center;
-}
-.closing-section h2 {
-  margin: 10px 0;
-  font-family: var(--font-display);
-  font-size: clamp(32px, 5vw, 52px);
-  font-weight: 500;
-  letter-spacing: -.04em;
-}
-.closing-section p {
-  max-width: 460px;
-  margin: 0 auto;
-  color: #696779;
-  font-size: 13px;
-}
 /* FOOTER */
 .site-footer {
-  padding: 35px 0 25px;
+  padding: 20px 0 16px;
   background: var(--paper);
 }
 .footer-top {
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
   gap: 30px;
-  padding-bottom: 30px;
-  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+  text-align: center;
+}
+.footer-top > div {
+  transform: translateY(6px);
 }
 .footer-description {
   max-width: 330px;
-  margin: 12px 0 0;
+  margin: 12px auto 0;
   color: var(--muted);
   font-size: 11px;
 }
-.footer-nav {
+.footer-backtop-rule {
+  position: relative;
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px 22px;
-  font-size: 11px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 18px 0 12px;
+  padding-bottom: 12px;
+}
+.footer-backtop-rule::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-top: 1px solid var(--line);
 }
 .footer-bottom {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding-top: 18px;
+  gap: 14px 20px;
+  padding-top: 0;
   color: var(--muted);
   font-family: var(--font-en);
   font-size: 9px;
   letter-spacing: .04em;
 }
+.footer-bottom > span:nth-child(2) {
+  text-align: right;
+}
 .back-top {
-  padding: 7px 12px;
+  transform: translateY(-8px);
+  position: relative;
+  z-index: 1;
+  background: var(--paper);
+  justify-self: center;
+  margin-bottom: 0;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 148px;
+  padding: 10px 20px;
   color: var(--ink);
   background: transparent;
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 999px;
   cursor: pointer;
   font-size: 10px;
+  transition: background .2s ease, border-color .2s ease;
+}
+.back-top:hover {
+  background: rgba(201,184,232,.12);
+  border-color: #C9B8E8;
+}
+.back-top-arrow {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1;
 }
 /* RESPONSIVE */
 @media (max-width: 900px) {
@@ -873,6 +939,9 @@ body.lang-th .schedule-group-title {
   }
   .works-feature {
     grid-template-columns: 1fr 1fr;
+  }
+  .works-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .intro-grid {
     gap: 38px;
@@ -928,21 +997,15 @@ body.lang-th .schedule-group-title {
     left: 17px;
     font-size: 8px;
   }
-  .hero-caption {
-    right: 14px;
-    bottom: 13px;
-    font-size: 7px;
-  }
-  .hero-bottom {
-    align-items: flex-start;
-    font-size: 9px;
-  }
   .intro {
     padding: 20px 0 60px;
   }
   .intro-grid {
     grid-template-columns: 1fr;
     gap: 18px;
+  }
+  .intro-heading {
+    padding-left: 0;
   }
   .intro-heading h2 {
     font-size: 36px;
@@ -984,6 +1047,7 @@ body.lang-th .schedule-group-title {
   }
   .work-link {
     min-height: 58px;
+    border-radius: 10px;
   }
   .archive-grid {
     grid-template-columns: repeat(2, minmax(0,1fr));
@@ -1032,17 +1096,14 @@ body.lang-th .schedule-group-title {
   .schedule-meta {
     font-size: 9px;
   }
-  .footer-top {
-    flex-direction: column;
-    gap: 24px;
-  }
-  .footer-nav {
-    gap: 12px 17px;
-  }
   .footer-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 12px;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 10px;
+  }
+  .footer-bottom > span,
+  .footer-bottom > span:nth-child(2) {
+    text-align: center;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1085,16 +1146,539 @@ body.lang-th .schedule-group-title {
 
 
 /* DUO PROFILE FEATURE */
-.duo-feature-section{padding-top:64px;padding-bottom:64px}
-.duo-feature-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#fff}
-.duo-feature-image{min-height:300px;background:linear-gradient(135deg,#EDE5F5,#E6EEF8)}
-.duo-feature-image img{width:100%;height:100%;min-height:300px;object-fit:cover}
-.duo-feature-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(25px,5vw,58px)}
-.duo-feature-copy h3{margin:12px 0 8px;font-family:var(--font-en);font-size:clamp(30px,5vw,52px);font-weight:800;letter-spacing:-.06em}
-.duo-feature-copy p{max-width:410px;margin:0;color:var(--muted);font-size:13px;line-height:1.9}
-.duo-feature-cta{display:inline-block;margin-top:22px;padding-bottom:4px;border-bottom:1px solid var(--ink);font-size:11px;font-weight:700}
-@media(max-width:640px){.duo-feature-card{grid-template-columns:1fr}.duo-feature-image,.duo-feature-image img{min-height:0;aspect-ratio:16/9}.duo-feature-copy{padding:25px}}
+.duo-feature-section{padding-top:18px;padding-bottom:58px}
+.duo-feature-section .section-heading{margin-bottom:18px}
+.duo-feature-card{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);align-items:stretch;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#fff}
+.duo-feature-image{min-height:340px;background:linear-gradient(135deg,#EDE5F5,#E6EEF8)}
+.duo-feature-image img{display:block;width:100%;height:100%;min-height:340px;object-fit:cover}
+.duo-feature-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(26px,4.5vw,54px)}
+.duo-feature-copy h3{margin:0;font-family:var(--font-en);font-size:clamp(29px,4.2vw,46px);font-weight:800;letter-spacing:-.055em;line-height:1.08}
+.duo-feature-copy .duo-feature-thai{margin:9px 0 0;color:var(--muted);font-size:14px;letter-spacing:.02em}
+.duo-feature-cta{display:inline-block;margin-top:25px;padding-bottom:5px;border-bottom:1px solid var(--ink);font-size:10px;font-weight:700;letter-spacing:.12em;transition:opacity .2s ease}
+.duo-feature-cta:hover{opacity:.58}
+@media(max-width:640px){.duo-feature-section{padding-top:12px;padding-bottom:44px}.duo-feature-section .section-heading{margin-bottom:14px}.duo-feature-card{grid-template-columns:1fr;border-radius:16px}.duo-feature-image,.duo-feature-image img{min-height:0;aspect-ratio:4/5}.duo-feature-copy{padding:20px 21px 23px}.duo-feature-copy h3{font-size:30px}.duo-feature-copy .duo-feature-thai{margin-top:6px;font-size:12px}.duo-feature-cta{margin-top:17px}}
 
+
+
+/* PROFILE REFINEMENT */
+.profile-grid {
+  width: min(100%, 620px);
+  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 16px;
+}
+.profile-image {
+  aspect-ratio: 4 / 5;
+  border-radius: 15px;
+}
+.profile-image img {
+  border-radius: inherit;
+}
+.profile-info {
+  padding: 11px 2px 0;
+}
+.profile-name {
+  font-size: 14px;
+}
+.profile-thai {
+  margin-top: 1px;
+  font-size: 11px;
+}
+@media (max-width: 900px) {
+  .profile-grid {
+    width: min(100%, 620px);
+    gap: 20px 14px;
+  }
+}
+@media (max-width: 640px) {
+  .profile-grid {
+    width: min(100%, 480px);
+    margin-inline: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 10px;
+  }
+  .profile-card:first-child {
+    grid-column: auto;
+  }
+  .profile-card:first-child .profile-image {
+    aspect-ratio: 4 / 5;
+  }
+  .profile-image {
+    border-radius: 13px;
+  }
+  .profile-name {
+    font-size: 12px;
+  }
+  .profile-thai {
+    font-size: 10px;
+  }
+}
+
+
+
+/* =========================================
+   PAGE-WIDE BALANCE REFINEMENT
+   Consistent rhythm, proportions and responsive spacing
+========================================= */
+:root {
+  --content: 1120px;
+}
+.container {
+  width: min(var(--content), calc(100% - 72px));
+}
+.section {
+  padding-block: 76px;
+}
+.section-heading {
+  margin-bottom: 27px;
+  gap: 20px;
+}
+.section-heading h2 {
+  font-size: clamp(27px, 3.4vw, 38px);
+  line-height: 1.28;
+}
+.section-heading p {
+  max-width: 360px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: .16em;
+}
+.site-header {
+  height: 72px;
+}
+.hero {
+  padding: 24px 0 48px;
+}
+.hero-visual {
+  min-height: 430px;
+}
+.hero-center {
+  width: min(700px, 92%);
+  padding: 58px 20px;
+}
+.hero-center h1 {
+  font-size: clamp(38px, 7vw, 72px);
+}
+.hero-center p {
+  margin-top: 21px;
+}
+.hero-cta {
+  margin-top: 24px;
+}
+.hero-bottom {
+  padding-top: 13px;
+}
+.schedule-section {
+  padding-bottom: 58px;
+}
+.schedule-box {
+  padding: 29px 32px;
+  border-radius: 15px;
+}
+.intro {
+  padding: 28px 0 54px;
+}
+.intro-grid {
+  grid-template-columns: .85fr 1.15fr;
+  gap: 52px;
+}
+.intro-heading h2 {
+  font-size: clamp(31px, 3.6vw, 42px);
+}
+.intro-copy p {
+  font-size: 13px;
+  line-height: 1.85;
+  margin-bottom: 12px;
+}
+.intro-copy p:first-child {
+  font-size: 15px;
+}
+.duo-feature-section {
+  padding-top: 12px;
+  padding-bottom: 48px;
+}
+.duo-feature-section .section-heading {
+  margin-bottom: 14px;
+}
+.duo-feature-card {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  max-width: 1000px;
+  margin-inline: auto;
+  border-radius: 17px;
+}
+.duo-feature-image,
+.duo-feature-image img {
+  min-height: 300px;
+}
+.duo-feature-copy {
+  padding: clamp(26px, 4vw, 46px);
+}
+.duo-feature-copy h3 {
+  font-size: clamp(29px, 3.6vw, 42px);
+}
+.duo-feature-cta {
+  margin-top: 20px;
+}
+.profiles-section {
+  padding-block: 72px;
+}
+.profile-grid {
+  width: min(100%, 600px);
+  gap: 20px 18px;
+}
+.profile-image {
+  border-radius: 13px;
+}
+.profile-info {
+  padding-top: 10px;
+}
+.works-section,
+.awards-section,
+.archive-section {
+  padding-block: 72px;
+}
+.works-list {
+  gap: 12px;
+  margin-top: 12px;
+}
+.work-link {
+  min-height: 68px;
+  padding: 13px 15px;
+}
+.awards-panel {
+  padding: 22px 26px;
+  border-radius: 13px;
+}
+.archive-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.archive-card {
+  min-height: 148px;
+  padding: 20px;
+  border-radius: 12px;
+}
+.archive-card h3 {
+  font-size: 17px;
+}
+.archive-card p {
+  font-size: 11px;
+  line-height: 1.7;
+}
+.support-section {
+  padding: 72px 0;
+}
+.support-intro {
+  margin: -8px 0 25px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.support-grid {
+  gap: 14px;
+}
+.support-card {
+  padding: 24px;
+  border-radius: 16px;
+}
+.support-card h3 {
+  font-size: 19px;
+}
+.site-footer {
+  padding: 18px 0 14px;
+}
+.footer-backtop-rule {
+  margin-top: 14px;
+}
+@media (max-width: 900px) {
+  .container {
+    width: calc(100% - 52px);
+  }
+  .section {
+    padding-block: 64px;
+  }
+  .intro-grid {
+    gap: 32px;
+  }
+  .profile-grid {
+    width: min(100%, 600px);
+    gap: 18px 14px;
+  }
+  .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .archive-card {
+    min-height: 138px;
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+  }
+  .container {
+    width: calc(100% - 36px);
+  }
+  .site-header {
+    height: var(--header-height);
+  }
+  .section,
+  .profiles-section,
+  .works-section,
+  .awards-section,
+  .archive-section {
+    padding-block: 52px;
+  }
+  .section-heading {
+    gap: 9px;
+    margin-bottom: 20px;
+  }
+  .section-heading h2 {
+    margin-top: 6px;
+    font-size: clamp(25px, 7vw, 31px);
+  }
+  .section-heading p {
+    font-size: 11px;
+  }
+  .hero {
+    padding: 14px 0 36px;
+  }
+  .hero-visual {
+    min-height: 370px;
+  }
+  .hero-center {
+    padding: 48px 10px;
+  }
+  .hero-center h1 {
+    font-size: clamp(34px, 10vw, 52px);
+  }
+  .hero-center p {
+    max-width: 300px;
+    margin-top: 17px;
+    font-size: 11px;
+  }
+  .hero-cta {
+    margin-top: 20px;
+    padding: 10px 17px;
+  }
+  .hero-caption {
+    right: 15px;
+    bottom: 13px;
+    font-size: 8px;
+  }
+  .hero-bottom {
+    align-items: flex-start;
+    gap: 8px 14px;
+    font-size: 9px;
+  }
+  .schedule-section {
+    padding-bottom: 42px;
+  }
+  .schedule-box {
+    padding: 20px 16px;
+    border-radius: 13px;
+  }
+  .intro {
+    padding: 14px 0 42px;
+  }
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .intro-heading {
+    padding-left: 0;
+  }
+  .intro-heading h2 {
+    margin-top: 7px;
+    font-size: 31px;
+  }
+  .intro-copy {
+    padding-top: 0;
+  }
+  .intro-copy p,
+  .intro-copy p:first-child {
+    font-size: 12px;
+    line-height: 1.85;
+  }
+  .duo-feature-section {
+    padding-top: 8px;
+    padding-bottom: 38px;
+  }
+  .duo-feature-card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+    border-radius: 14px;
+  }
+  .duo-feature-image,
+  .duo-feature-image img {
+    min-height: 0;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+  }
+  .duo-feature-copy {
+    justify-content: center;
+    padding: 17px 13px;
+  }
+  .duo-feature-copy h3 {
+    font-size: clamp(18px, 5.5vw, 26px);
+    letter-spacing: -.045em;
+    overflow-wrap: anywhere;
+  }
+  .duo-feature-copy .duo-feature-thai {
+    margin-top: 5px;
+    font-size: 11px;
+  }
+  .duo-feature-cta {
+    margin-top: 13px;
+    font-size: 9px;
+  }
+  .profile-grid {
+    width: min(100%, 460px);
+    gap: 17px 10px;
+  }
+  .profile-image {
+    border-radius: 11px;
+  }
+  .profile-name {
+    font-size: 12px;
+  }
+  .profile-thai {
+    font-size: 10px;
+  }
+  .works-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .work-link {
+    min-height: 65px;
+    padding: 11px 10px;
+    border-radius: 10px;
+  }
+  .work-link strong {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  .work-link small {
+    font-size: 8px;
+    letter-spacing: .04em;
+  }
+  .awards-panel {
+    gap: 9px;
+    padding: 18px;
+  }
+  .awards-panel h3 {
+    font-size: 14px;
+  }
+  .awards-panel p {
+    font-size: 10px;
+  }
+  .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .archive-card {
+    min-height: 122px;
+    padding: 14px;
+    border-radius: 10px;
+  }
+  .archive-card h3 {
+    font-size: 14px;
+  }
+  .archive-card p {
+    font-size: 9px;
+    line-height: 1.6;
+  }
+  .support-section {
+    padding: 52px 0;
+  }
+  .support-intro {
+    margin: -5px 0 19px;
+    font-size: 11px;
+  }
+  .support-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .support-card {
+    padding: 19px;
+    border-radius: 13px;
+  }
+  .support-card-top {
+    margin-bottom: 13px;
+  }
+  .support-card h3 {
+    font-size: 17px;
+  }
+  .support-card p {
+    font-size: 11px;
+  }
+  .footer-backtop-rule {
+    margin: 12px 0 10px;
+  }
+  .back-top {
+    min-width: 132px;
+    padding: 8px 16px;
+  }
+}
+@media (max-width: 380px) {
+  .duo-feature-card {
+    grid-template-columns: 1fr;
+  }
+  .duo-feature-image,
+  .duo-feature-image img {
+    aspect-ratio: 16 / 10;
+  }
+  .duo-feature-copy {
+    padding: 17px 18px 19px;
+  }
+  .duo-feature-copy h3 {
+    font-size: 25px;
+  }
+  .works-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* INTRO responsive refinements */
+@media (max-width: 900px) {
+  .intro-grid {
+    gap: 30px;
+  }
+  .intro-copy {
+    padding-left: 24px;
+  }
+}
+@media (max-width: 640px) {
+  .intro {
+    padding: 30px 0 46px;
+  }
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    align-items: start;
+  }
+  .intro-heading .eyebrow {
+    margin-bottom: 9px;
+  }
+  .intro-heading h2 {
+    max-width: 360px;
+    font-size: clamp(29px, 8vw, 34px);
+    line-height: 1.28;
+  }
+  .intro-copy {
+    padding: 0;
+    border-left: 0;
+  }
+  .intro-copy p,
+  .intro-copy p:first-child {
+    font-size: 12px;
+    line-height: 1.85;
+  }
+  .intro-copy p {
+    margin-bottom: 10px;
+  }
+}
 </style>
 </head>
 <body class="lang-th">
@@ -1166,18 +1750,12 @@ body.lang-th .schedule-group-title {
             <span>THE TEEPOR HUB</span>
           </h1>
           <p data-i18n="heroText">
-            พื้นที่สำหรับติดตามเรื่องราว ผลงาน และทุกช่วงเวลาของตี๋ตี๋ป๋อ
+            ติดตามข่าวสารและความเคลื่อนไหวของตี๋ตี๋ป๋อ
           </p>
           <a class="hero-cta" href="profiles.html">
             <span data-i18n="explore">เริ่มสำรวจ</span>
-            <span class="arrow">↗</span>
           </a>
         </div>
-        <div class="hero-caption">A HOME TO SUPPORT, A HUB TO DISCOVER.</div>
-      </div>
-      <div class="hero-bottom">
-        <p data-i18n="heroBottom">พื้นที่รวบรวมเรื่องราวของตี๋ตี๋และป๋อ</p>
-        <strong>TEETEEPOR HOUSE</strong>
       </div>
     </div>
   </section>
@@ -1190,7 +1768,7 @@ body.lang-th .schedule-group-title {
             <h2 data-i18n="scheduleTitle">Upcoming schedule.</h2>
           </div>
           <a class="calendar-link" href="schedule.html" data-i18n="fullSchedule">
-            ตารางงานทั้งหมด ↗
+            ตารางงานทั้งหมด
           </a>
         </div>
         <div id="scheduleContent" aria-live="polite" aria-busy="true">
@@ -1199,52 +1777,43 @@ body.lang-th .schedule-group-title {
       </div>
     </div>
   </section>
-
+  
   <!-- INTRODUCTION -->
-  <section class="intro">
+  <section class="intro" id="our-story">
     <div class="container intro-grid">
       <div class="intro-heading">
         <div class="eyebrow" data-i18n="ourStory">OUR STORY</div>
-        <h2 data-i18n="introTitle">Every story<br>has a place.</h2>
+        <h2 data-i18n="introTitle">พื้นที่ของเรื่องราว<br>และความทรงจำ</h2>
       </div>
       <div class="intro-copy">
         <p data-i18n="introLead">
           จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ DMD Friendship The Reality: It Takes Two
         </p>
         <p data-i18n="introText">
-          TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่ตั้งใจรวบรวมเรื่องราว ผลงาน กิจกรรม และช่วงเวลาที่น่าจดจำของตี๋ตี๋และป๋อ เพื่อให้ทุกคนสามารถติดตามและค้นพบเรื่องราวต่าง ๆ ได้ในที่เดียว
+          TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ ให้ทุกคนติดตามได้ในที่เดียว
         </p>
-        <p data-i18n="introText2">
-          จากจุดเริ่มต้นสู่การเดินทางในแต่ละผลงาน เราอยากเก็บทุกเรื่องราวไว้เป็นความทรงจำที่กลับมาเปิดดูได้เสมอ
+        <p data-i18n="introClosing">
+          เราตั้งใจบันทึกการเดินทางนี้ไว้ เพื่อให้ทุกคนสามารถกลับมาย้อนชมได้เสมอ
         </p>
       </div>
     </div>
   </section>
-
   <!-- TEETEEPOR DUO PROFILE -->
   <section class="section duo-feature-section" id="teeteepor-profile">
     <div class="container">
       <div class="section-heading">
-        <div>
-          <div class="eyebrow">THE DUO</div>
-          <h2 data-i18n="duoProfileTitle">รู้จักตี๋ตี๋ป๋อ</h2>
-        </div>
-        <a class="text-link" href="profiles/teeteepor.html">
-          <span data-i18n="duoProfileLink">อ่านเรื่องราวของทั้งคู่</span><span class="arrow">↗</span>
-        </a>
+        <div class="eyebrow">FEATURED PROFILE</div>
       </div>
-      <a class="duo-feature-card" href="profiles/teeteepor.html">
+      <div class="duo-feature-card">
         <div class="duo-feature-image"><img src="images/profiles/teeteepor/teeteepor-main.jpg" alt="TEETEEPOR — ตี๋ตี๋ป๋อ" loading="lazy"></div>
         <div class="duo-feature-copy">
-          <span class="eyebrow">TEETEEPOR HOUSE · PROFILE</span>
           <h3>TEETEEPOR</h3>
-          <p data-i18n="duoProfileDescription">พื้นที่รวมเรื่องราวและการเดินทางของตี๋ตี๋และป๋อในฐานะคู่</p>
-          <span class="duo-feature-cta" data-i18n="duoProfileLink">อ่านเรื่องราวของทั้งคู่ ↗</span>
+          <p class="duo-feature-thai" data-i18n="duoProfileThai">ตี๋ตี๋ป๋อ</p>
+          <a class="duo-feature-cta" href="profiles/teeteepor.html" data-i18n="viewProfile">ดูโปรไฟล์</a>
         </div>
-      </a>
+      </div>
     </div>
   </section>
-
   <!-- PROFILES -->
   <section class="section profiles-section" id="profiles">
     <div class="container">
@@ -1255,7 +1824,6 @@ body.lang-th .schedule-group-title {
         </div>
         <a class="text-link" href="profiles.html">
           <span data-i18n="allProfiles">ดูโปรไฟล์ทั้งหมด</span>
-          <span class="arrow">↗</span>
         </a>
       </div>
       <div class="profile-grid" id="profileGrid">
@@ -1266,7 +1834,6 @@ body.lang-th .schedule-group-title {
           <div class="profile-info">
             <h3 class="profile-name">TEETEE</h3>
             <p class="profile-thai">ตี๋ตี๋</p>
-            <span class="profile-more" data-i18n="viewProfile">ดูโปรไฟล์ ↗</span>
           </div>
         </a>
         <a class="profile-card" href="profiles/por.html">
@@ -1276,7 +1843,6 @@ body.lang-th .schedule-group-title {
           <div class="profile-info">
             <h3 class="profile-name">POR</h3>
             <p class="profile-thai">ป๋อ</p>
-            <span class="profile-more" data-i18n="viewProfile">ดูโปรไฟล์ ↗</span>
           </div>
         </a>
         <a class="profile-card" href="profiles/bokbear.html">
@@ -1285,8 +1851,7 @@ body.lang-th .schedule-group-title {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">BOKBEAR</h3>
-            <p class="profile-thai">BOKBEAR</p>
-            <span class="profile-more" data-i18n="viewProfile">ดูโปรไฟล์ ↗</span>
+            <p class="profile-thai">บ้อกแบร์</p>
           </div>
         </a>
         <a class="profile-card" href="profiles/dexx.html">
@@ -1295,44 +1860,23 @@ body.lang-th .schedule-group-title {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">DEXX</h3>
-            <p class="profile-thai">DEXX 💙🌌</p>
-            <span class="profile-more" data-i18n="viewProfile">ดูโปรไฟล์ ↗</span>
+            <p class="profile-thai">เด็กซ์</p>
           </div>
         </a>
       </div>
     </div>
   </section>
-
   <!-- WORKS -->
   <section class="section works-section" id="works">
     <div class="container">
       <div class="section-heading">
         <div>
           <div class="eyebrow">ON SCREEN & BEYOND</div>
-          <h2 data-i18n="worksTitle">Every work, every story.</h2>
+          <h2 data-i18n="worksTitle">Selected works.</h2>
         </div>
         <a class="text-link" href="series.html">
           <span data-i18n="allWorks">ดูผลงานทั้งหมด</span>
-          <span class="arrow">↗</span>
         </a>
-      </div>
-      <div class="works-feature">
-        <div class="works-art">
-          <div class="works-art-text">
-            EVERY<br>STORY
-          </div>
-        </div>
-        <div class="works-copy">
-          <div class="eyebrow" data-i18n="featuredCollection">FEATURED COLLECTION</div>
-          <h3 data-i18n="worksFeatureTitle">Stories to remember.</h3>
-          <p data-i18n="worksFeatureText">
-            รวมผลงานและเรื่องราวที่อยากชวนให้กลับมาค้นพบอีกครั้ง
-          </p>
-          <a class="text-link" href="series.html">
-            <span data-i18n="discoverWorks">ค้นพบผลงาน</span>
-            <span class="arrow">↗</span>
-          </a>
-        </div>
       </div>
       <div class="works-list">
         <a class="work-link" href="teeteepor/series/your-sky-series.html">
@@ -1340,33 +1884,46 @@ body.lang-th .schedule-group-title {
             <strong>Your Sky</strong>
             <small>2024 · SERIES</small>
           </span>
-          <span class="arrow">↗</span>
         </a>
         <a class="work-link" href="teeteepor/series/your-sky-of-us-series.html">
           <span>
             <strong>Your Sky of Us</strong>
             <small>2025 · SERIES</small>
           </span>
-          <span class="arrow">↗</span>
-        </a>
-        <a class="work-link" href="teeteepor/series/friend-benefit-series.html">
-          <span>
-            <strong>Friend Benefit</strong>
-            <small>PILOT RELEASED · SERIES</small>
-          </span>
-          <span class="arrow">↗</span>
         </a>
         <a class="work-link" href="teeteepor/series/duang-with-you-series.html">
           <span>
             <strong>Duang with You</strong>
             <small>2026 · SERIES</small>
           </span>
-          <span class="arrow">↗</span>
+        </a>
+        <a class="work-link" href="teeteepor/series/friend-benefit-series.html">
+          <span>
+            <strong>Friend Benefit</strong>
+            <small>COMING SOON · SERIES</small>
+          </span>
         </a>
       </div>
     </div>
   </section>
-
+  <!-- AWARDS -->
+  <section class="section awards-section" id="awards">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">RECOGNITION</div>
+          <h2 data-i18n="awardsTitle">รางวัลและการเข้าชิง</h2>
+        </div>
+      </div>
+      <div class="awards-panel">
+        <div>
+          <h3 data-i18n="awardsPanelTitle">บันทึกความสำเร็จ</h3>
+          <p data-i18n="awardsEmpty">กำลังรวบรวมข้อมูลรางวัลและการเข้าชิงที่ตรวจสอบได้ เพื่อบันทึกทั้งรางวัลส่วนบุคคลและรางวัลจากผลงาน</p>
+        </div>
+        <span class="awards-status" data-i18n="awardsStatus">RECORDS IN PROGRESS</span>
+      </div>
+    </div>
+  </section>
   <!-- ARCHIVE -->
   <section class="section archive-section" id="archive">
     <div class="container">
@@ -1376,62 +1933,50 @@ body.lang-th .schedule-group-title {
           <h2 data-i18n="archiveTitle">The archive.</h2>
         </div>
         <p data-i18n="archiveDescription">
-          พื้นที่เก็บรวบรวมกิจกรรมและช่วงเวลาต่าง ๆ ไว้ในที่เดียว
+          เลือกย้อนชมผ่านอีเวนต์ ภาพถ่าย และคอนเทนต์ต่าง ๆ
         </p>
       </div>
       <div class="archive-grid">
         <a class="archive-card" href="events.html">
-          <span class="archive-number">01 / EVENTS</span>
           <div>
             <h3 data-i18n="events">อีเวนต์</h3>
             <p data-i18n="eventsDesc">กิจกรรมและการปรากฏตัว</p>
           </div>
-          <span class="archive-arrow">↗</span>
         </a>
         <a class="archive-card" href="gallery.html">
-          <span class="archive-number">02 / GALLERY</span>
           <div>
             <h3 data-i18n="gallery">แกลเลอรี</h3>
             <p data-i18n="galleryDesc">ภาพความทรงจำ</p>
           </div>
-          <span class="archive-arrow">↗</span>
         </a>
         <a class="archive-card" href="variety.html">
-          <span class="archive-number">03 / VARIETY</span>
           <div>
             <h3 data-i18n="variety">วาไรตี้</h3>
             <p data-i18n="varietyDesc">รายการและคอนเทนต์</p>
           </div>
-          <span class="archive-arrow">↗</span>
         </a>
         <a class="archive-card" href="concerts.html">
-          <span class="archive-number">04 / CONCERTS</span>
           <div>
             <h3 data-i18n="concerts">คอนเสิร์ต</h3>
             <p data-i18n="concertsDesc">เวทีและการแสดง</p>
           </div>
-          <span class="archive-arrow">↗</span>
         </a>
         <a class="archive-card" href="brands.html">
-          <span class="archive-number">05 / BRANDS</span>
           <div>
             <h3 data-i18n="brands">แบรนด์</h3>
             <p data-i18n="brandsDesc">งานแบรนด์และโปรเจกต์</p>
           </div>
-          <span class="archive-arrow">↗</span>
         </a>
         <a class="archive-card" href="past-events.html">
-          <span class="archive-number">06 / PAST EVENTS</span>
           <div>
             <h3 data-i18n="pastEvents">กิจกรรมที่ผ่านมา</h3>
             <p data-i18n="pastEventsDesc">ย้อนชมช่วงเวลาที่ผ่านมา</p>
           </div>
-          <span class="archive-arrow">↗</span>
         </a>
       </div>
     </div>
   </section>
-
+  
   <!-- TREND & VOTING -->
   <section class="support-section" id="support">
     <div class="container">
@@ -1473,16 +2018,6 @@ body.lang-th .schedule-group-title {
     </div>
   </section>
 <!-- SCHEDULE -->
-<!-- CLOSING -->
-  <section class="closing-section">
-    <div class="container">
-      <div class="eyebrow">TEETEEPOR HOUSE</div>
-      <h2 data-i18n="closingTitle">A place for every story.</h2>
-      <p data-i18n="closingText">
-        A home to support, a hub to discover.
-      </p>
-    </div>
-  </section>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -1492,25 +2027,17 @@ body.lang-th .schedule-group-title {
           <span class="brand-name">TEETEEPOR</span>
           <span class="brand-subtitle">HOUSE</span>
         </a>
-        <p class="footer-description" data-i18n="footerDescription">
-          พื้นที่รวบรวมเรื่องราว ผลงาน และความทรงจำของตี๋ตี๋ป๋อ
-        </p>
-      </div>
-      <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="profiles.html" data-i18n="profiles">โปรไฟล์</a>
-        <a href="series.html" data-i18n="works">ผลงาน</a>
-        <a href="schedule.html" data-i18n="schedule">ตารางงาน</a>
-        <a href="events.html" data-i18n="events">อีเวนต์</a>
-        <a href="gallery.html" data-i18n="gallery">แกลเลอรี</a>
-        <a href="#support" data-i18n="supportNav">Trend & Voting</a>
-      </nav>
+       </div>
+    </div>
+    <div class="footer-backtop-rule">
+      <button class="back-top" id="backToTop" type="button">
+        <span data-i18n="backTop">กลับขึ้นด้านบน</span>
+        <span class="back-top-arrow" aria-hidden="true">↑</span>
+      </button>
     </div>
     <div class="footer-bottom">
       <span>© <span id="currentYear"></span> TEETEEPOR HOUSE</span>
       <span data-i18n="fanmade">FAN-MADE FANBASE · NOT OFFICIAL</span>
-      <button class="back-top" id="backToTop" type="button" data-i18n="backTop">
-        กลับขึ้นด้านบน ↑
-      </button>
     </div>
   </div>
 </footer>
@@ -1535,25 +2062,24 @@ const translations = {
     pastEvents: "กิจกรรมที่ผ่านมา",
     discover: "ค้นพบเพิ่มเติม",
     archive: "คลังเรื่องราว",
-    heroText: "พื้นที่สำหรับติดตามเรื่องราว ผลงาน และทุกช่วงเวลาของตี๋ตี๋ป๋อ",
+    heroText: "ติดตามข่าวสารและความเคลื่อนไหวของตี๋ตี๋ป๋อ",
     explore: "เริ่มสำรวจ",
-    heroBottom: "พื้นที่รวบรวมเรื่องราวของตี๋ตี๋และป๋อ",
     ourStory: "เรื่องราวของเรา",
-    introTitle: "Every story<br>has a place.",
+    introTitle: "พื้นที่ของเรื่องราว<br>และความทรงจำ",
     introLead: "จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ DMD Friendship The Reality: It Takes Two",
-    introText: "TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่ตั้งใจรวบรวมเรื่องราว ผลงาน กิจกรรม และช่วงเวลาที่น่าจดจำของตี๋ตี๋และป๋อ เพื่อให้ทุกคนสามารถติดตามและค้นพบเรื่องราวต่าง ๆ ได้ในที่เดียว",
-    introText2: "จากจุดเริ่มต้นสู่การเดินทางในแต่ละผลงาน เราอยากเก็บทุกเรื่องราวไว้เป็นความทรงจำที่กลับมาเปิดดูได้เสมอ",
+    introText: "TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ ให้ทุกคนติดตามได้ในที่เดียว",
+    introClosing: "เราตั้งใจบันทึกการเดินทางนี้ไว้ เพื่อให้ทุกคนสามารถกลับมาย้อนชมได้เสมอ",
     profilesTitle: "ทำความรู้จักกับพวกเขา",
     allProfiles: "ดูโปรไฟล์ทั้งหมด",
-    viewProfile: "ดูโปรไฟล์ ↗",
-    worksTitle: "ทุกผลงาน ทุกเรื่องราว",
+    viewProfile: "ดูโปรไฟล์",
+    worksTitle: "ผลงาน",
     allWorks: "ดูผลงานทั้งหมด",
-    featuredCollection: "คอลเลกชันแนะนำ",
-    worksFeatureTitle: "เรื่องราวที่อยากเก็บไว้",
-    worksFeatureText: "รวมผลงานและเรื่องราวที่อยากชวนให้กลับมาค้นพบอีกครั้ง",
-    discoverWorks: "ค้นพบผลงาน",
+    awardsTitle: "รางวัลและการเข้าชิง",
+    awardsPanelTitle: "บันทึกความสำเร็จ",
+    awardsEmpty: "กำลังรวบรวมข้อมูลรางวัลและการเข้าชิงที่ตรวจสอบได้ เพื่อบันทึกทั้งรางวัลส่วนบุคคลและรางวัลจากผลงาน",
+    awardsStatus: "กำลังรวบรวมข้อมูล",
     archiveTitle: "คลังเรื่องราว",
-    archiveDescription: "พื้นที่เก็บรวบรวมกิจกรรมและช่วงเวลาต่าง ๆ ไว้ในที่เดียว",
+    archiveDescription: "เลือกย้อนชมผ่านอีเวนต์ ภาพถ่าย และคอนเทนต์ต่าง ๆ",
     eventsDesc: "กิจกรรมและการปรากฏตัว",
     galleryDesc: "ภาพความทรงจำ",
     varietyDesc: "รายการและคอนเทนต์",
@@ -1561,23 +2087,18 @@ const translations = {
     brandsDesc: "งานแบรนด์และโปรเจกต์",
     pastEventsDesc: "ย้อนชมช่วงเวลาที่ผ่านมา",
     scheduleTitle: "ตารางงานที่กำลังจะมาถึง",
-    fullSchedule: "ตารางงานทั้งหมด ↗",
+    fullSchedule: "ตารางงานทั้งหมด",
     loading: "กำลังโหลดตารางงาน...",
     noSchedule: "ยังไม่มีกำหนดการที่กำลังจะมาถึง",
     scheduleError: "ไม่สามารถโหลดตารางงานได้ในขณะนี้ กรุณาไปที่หน้าตารางงานทั้งหมด",
     today: "วันนี้",
     upNext: "เร็ว ๆ นี้",
     time: "เวลา",
-    closingTitle: "A place for every story.",
-    closingText: "A home to support, a hub to discover.",
-    footerDescription: "พื้นที่รวบรวมเรื่องราว ผลงาน และความทรงจำของตี๋ตี๋ป๋อ",
     fanmade: "แฟนเบสจัดทำขึ้น · ไม่ใช่เว็บไซต์ทางการ",
-    backTop: "กลับขึ้นด้านบน ↑",
+    backTop: "กลับขึ้นด้านบน",
     closeMenu: "ปิดเมนูนำทาง",
     openMenu: "เปิดเมนูนำทาง",
-    duoProfileTitle: "รู้จักตี๋ตี๋ป๋อ",
-    duoProfileLink: "อ่านเรื่องราวของทั้งคู่ ↗",
-    duoProfileDescription: "พื้นที่รวมเรื่องราวและการเดินทางของตี๋ตี๋และป๋อในฐานะคู่",
+    duoProfileThai: "ตี๋ตี๋ป๋อ",
     supportNav: "เทรนด์และโหวต",
     supportTitle: "ร่วมสนับสนุนตี๋ตี๋ป๋อ",
     supportIntro: "คู่มือและกิจกรรมสำหรับแฟน ๆ ที่อยากร่วมสนับสนุน สามารถกลับมาติดตามข้อมูลและลิงก์กิจกรรมได้ที่นี่",
@@ -1593,7 +2114,7 @@ const translations = {
     votingSubtitle: "รวมกิจกรรมโหวต",
     votingDescription: "ติดตามกิจกรรมโหวตที่เปิดอยู่ พร้อมรายละเอียดและลิงก์สำหรับเข้าร่วม",
     votingEmpty: "ขณะนี้ยังไม่มีลิงก์โหวตที่ประกาศ สามารถเพิ่มกิจกรรมใหม่ได้เมื่อมีแคมเปญ",
-    voteOpen: "ไปยังหน้าโหวต ↗",
+    voteOpen: "ไปยังหน้าโหวต",
     voteEnds: "สิ้นสุด"
   },
   en: {
@@ -1611,25 +2132,24 @@ const translations = {
     pastEvents: "Past Events",
     discover: "DISCOVER",
     archive: "ARCHIVE",
-    heroText: "A place to discover the stories, works and memorable moments of TeeTee and Por.",
+    heroText: "News and updates about TeeTee and Por.",
     explore: "Explore",
-    heroBottom: "A home for TeeTee and Por's stories.",
     ourStory: "OUR STORY",
-    introTitle: "Every story<br>has a place.",
-    introLead: "The TEETEEPOR journey began on DMD Friendship The Reality: It Takes Two.",
-    introText: "TEETEEPOR HOUSE is a fan-made space dedicated to collecting the stories, works, activities and memorable moments of TeeTee and Por — bringing everything together in one place.",
-    introText2: "From their beginning to every new chapter, we hope to keep these stories as memories that everyone can revisit.",
+    introTitle: "A space for stories<br>and memories.",
+    introLead: "TEETEEPOR’s journey began on DMD Friendship The Reality: It Takes Two.",
+    introText: "TEETEEPOR HOUSE is a fanbase archive of TeeTee and Por’s works, activities and memorable moments, bringing everything together in one place.",
+    introClosing: "We hope to preserve this journey so everyone can look back on it whenever they wish.",
     profilesTitle: "Meet the artists.",
     allProfiles: "View all profiles",
-    viewProfile: "View profile ↗",
-    worksTitle: "Every work, every story.",
+    viewProfile: "View profile",
+    worksTitle: "Selected works.",
     allWorks: "Explore all works",
-    featuredCollection: "FEATURED COLLECTION",
-    worksFeatureTitle: "Stories to remember.",
-    worksFeatureText: "A collection of works and stories waiting to be discovered.",
-    discoverWorks: "Discover works",
+    awardsTitle: "Awards and nominations",
+    awardsPanelTitle: "A record of recognition",
+    awardsEmpty: "Verified award and nomination details are being collected, including individual recognition and awards received for projects.",
+    awardsStatus: "RECORDS IN PROGRESS",
     archiveTitle: "The archive.",
-    archiveDescription: "A collection of activities and memorable moments, all in one place.",
+    archiveDescription: "Explore events, photographs and collected content.",
     eventsDesc: "Events and appearances",
     galleryDesc: "Memorable photographs",
     varietyDesc: "Shows and content",
@@ -1637,23 +2157,18 @@ const translations = {
     brandsDesc: "Brand projects and collaborations",
     pastEventsDesc: "Looking back at past moments",
     scheduleTitle: "Upcoming schedule.",
-    fullSchedule: "Full schedule ↗",
+    fullSchedule: "Full schedule",
     loading: "Loading schedule...",
     noSchedule: "There are no upcoming events at the moment.",
     scheduleError: "Unable to load the schedule. Please visit the full schedule page.",
     today: "TODAY",
     upNext: "UP NEXT",
     time: "Time",
-    closingTitle: "A place for every story.",
-    closingText: "A home to support, a hub to discover.",
-    footerDescription: "A fan-made archive of TeeTee and Por's stories, works and memories.",
     fanmade: "FAN-MADE FANBASE · NOT OFFICIAL",
-    backTop: "Back to top ↑",
+    backTop: "Back to top",
     closeMenu: "Close navigation menu",
     openMenu: "Open navigation menu",
-    duoProfileTitle: "Meet TeeTee and Por",
-    duoProfileLink: "Discover their story ↗",
-    duoProfileDescription: "A dedicated space for the shared story and journey of TeeTee and Por.",
+    duoProfileThai: "TeeTee and Por",
     supportNav: "Trend & Voting",
     supportTitle: "Support TeeTee and Por",
     supportIntro: "Guides and activities for fans who want to show their support. Find campaign information and voting links here.",
@@ -1669,7 +2184,7 @@ const translations = {
     votingSubtitle: "Voting campaigns",
     votingDescription: "Find active voting campaigns, details and links to participate.",
     votingEmpty: "There are no announced voting links at the moment. New campaigns can be added when available.",
-    voteOpen: "Open voting page ↗",
+    voteOpen: "Open voting page",
     voteEnds: "Ends"
   }
 };
