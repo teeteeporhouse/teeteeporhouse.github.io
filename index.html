@@ -1054,6 +1054,47 @@ body.lang-th .schedule-group-title {
     transition-duration: .01ms !important;
   }
 }
+
+/* TREND & VOTING */
+.support-section{padding:82px 0;background:linear-gradient(135deg,#F4F0F7 0%,#F4F6FA 100%)}
+.support-intro{max-width:620px;margin:-12px 0 30px;color:var(--muted);font-size:13px}
+.support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.support-card{min-width:0;padding:27px;border:1px solid rgba(41,39,53,.09);border-radius:20px;background:rgba(255,255,255,.78);box-shadow:0 8px 28px rgba(41,39,53,.035)}
+.support-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.support-index{color:#9A91A5;font-family:var(--font-en);font-size:10px;font-weight:700;letter-spacing:.16em}
+.support-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;font-family:var(--font-en);font-size:17px;font-weight:700}
+.support-card.trend .support-icon{color:#735D91;background:#EDE4F6}
+.support-card.voting .support-icon{color:#55749D;background:#E4EDF8}
+.support-card h3{margin:0;font-family:var(--font-en);font-size:21px;letter-spacing:-.035em}
+.support-card .support-thai-title{margin:5px 0 12px;color:var(--muted);font-size:12px}
+.support-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+.support-action{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:10px 15px;border:1px solid var(--line);border-radius:30px;background:#fff;font-size:11px;font-weight:600;cursor:pointer}
+.support-action:hover{border-color:#BDB2CD}
+.trend-steps{margin:20px 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
+.trend-steps[hidden]{display:none}
+.trend-steps ol{margin:0;padding-left:20px;color:var(--muted);font-size:12px;line-height:1.9}
+.trend-steps li+li{margin-top:7px}
+.support-note{margin-top:15px;padding:12px 14px;border-radius:12px;background:#F7F5F8;color:#777482;font-size:10px;line-height:1.7}
+.voting-list{display:grid;gap:10px;margin-top:18px}
+.voting-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.voting-item strong{display:block;font-size:12px}
+.voting-item small{display:block;margin-top:4px;color:var(--muted);font-size:10px}
+.voting-item a{flex:0 0 auto;color:#55749D;font-size:11px;font-weight:700}
+.voting-empty{margin-top:18px;padding:17px;border:1px dashed #D7D4DC;border-radius:13px;color:var(--muted);font-size:11px;line-height:1.8}
+@media(max-width:640px){.support-section{padding:60px 0}.support-grid{grid-template-columns:1fr;gap:12px}.support-card{padding:22px}.support-card h3{font-size:19px}}
+
+
+/* DUO PROFILE FEATURE */
+.duo-feature-section{padding-top:64px;padding-bottom:64px}
+.duo-feature-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#fff}
+.duo-feature-image{min-height:300px;background:linear-gradient(135deg,#EDE5F5,#E6EEF8)}
+.duo-feature-image img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.duo-feature-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(25px,5vw,58px)}
+.duo-feature-copy h3{margin:12px 0 8px;font-family:var(--font-en);font-size:clamp(30px,5vw,52px);font-weight:800;letter-spacing:-.06em}
+.duo-feature-copy p{max-width:410px;margin:0;color:var(--muted);font-size:13px;line-height:1.9}
+.duo-feature-cta{display:inline-block;margin-top:22px;padding-bottom:4px;border-bottom:1px solid var(--ink);font-size:11px;font-weight:700}
+@media(max-width:640px){.duo-feature-card{grid-template-columns:1fr}.duo-feature-image,.duo-feature-image img{min-height:0;aspect-ratio:16/9}.duo-feature-copy{padding:25px}}
+
 </style>
 </head>
 <body class="lang-th">
@@ -1092,18 +1133,19 @@ body.lang-th .schedule-group-title {
       <a href="profiles.html"><span data-i18n="profiles">โปรไฟล์</span><span>02</span></a>
       <a href="series.html"><span data-i18n="works">ผลงาน</span><span>03</span></a>
       <a href="schedule.html"><span data-i18n="schedule">ตารางงาน</span><span>04</span></a>
+      <a href="#support"><span data-i18n="supportNav">Trend & Voting</span><span>05</span></a>
     </div>
     <div class="menu-group-label" data-i18n="discover">DISCOVER</div>
     <div class="menu-links">
-      <a href="events.html"><span data-i18n="events">อีเวนต์</span><span>05</span></a>
-      <a href="gallery.html"><span data-i18n="gallery">แกลเลอรี</span><span>06</span></a>
-      <a href="variety.html"><span data-i18n="variety">วาไรตี้</span><span>07</span></a>
-      <a href="concerts.html"><span data-i18n="concerts">คอนเสิร์ต</span><span>08</span></a>
-      <a href="brands.html"><span data-i18n="brands">แบรนด์</span><span>09</span></a>
+      <a href="events.html"><span data-i18n="events">อีเวนต์</span><span>06</span></a>
+      <a href="gallery.html"><span data-i18n="gallery">แกลเลอรี</span><span>07</span></a>
+      <a href="variety.html"><span data-i18n="variety">วาไรตี้</span><span>08</span></a>
+      <a href="concerts.html"><span data-i18n="concerts">คอนเสิร์ต</span><span>09</span></a>
+      <a href="brands.html"><span data-i18n="brands">แบรนด์</span><span>10</span></a>
     </div>
     <div class="menu-group-label" data-i18n="archive">ARCHIVE</div>
     <div class="menu-links">
-      <a href="past-events.html"><span data-i18n="pastEvents">กิจกรรมที่ผ่านมา</span><span>10</span></a>
+      <a href="past-events.html"><span data-i18n="pastEvents">กิจกรรมที่ผ่านมา</span><span>11</span></a>
     </div>
   </nav>
 </div>
@@ -1139,6 +1181,25 @@ body.lang-th .schedule-group-title {
       </div>
     </div>
   </section>
+  <section class="schedule-section" id="upcoming-schedule">
+    <div class="container">
+      <div class="schedule-box">
+        <div class="schedule-heading">
+          <div>
+            <div class="eyebrow">SAVE THE DATE</div>
+            <h2 data-i18n="scheduleTitle">Upcoming schedule.</h2>
+          </div>
+          <a class="calendar-link" href="schedule.html" data-i18n="fullSchedule">
+            ตารางงานทั้งหมด ↗
+          </a>
+        </div>
+        <div id="scheduleContent" aria-live="polite" aria-busy="true">
+          <div class="schedule-state" data-i18n="loading">กำลังโหลดตารางงาน...</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- INTRODUCTION -->
   <section class="intro">
     <div class="container intro-grid">
@@ -1159,6 +1220,31 @@ body.lang-th .schedule-group-title {
       </div>
     </div>
   </section>
+
+  <!-- TEETEEPOR DUO PROFILE -->
+  <section class="section duo-feature-section" id="teeteepor-profile">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE DUO</div>
+          <h2 data-i18n="duoProfileTitle">รู้จักตี๋ตี๋ป๋อ</h2>
+        </div>
+        <a class="text-link" href="profiles/teeteepor.html">
+          <span data-i18n="duoProfileLink">อ่านเรื่องราวของทั้งคู่</span><span class="arrow">↗</span>
+        </a>
+      </div>
+      <a class="duo-feature-card" href="profiles/teeteepor.html">
+        <div class="duo-feature-image"><img src="images/profiles/teeteepor/teeteepor-main.jpg" alt="TEETEEPOR — ตี๋ตี๋ป๋อ" loading="lazy"></div>
+        <div class="duo-feature-copy">
+          <span class="eyebrow">TEETEEPOR HOUSE · PROFILE</span>
+          <h3>TEETEEPOR</h3>
+          <p data-i18n="duoProfileDescription">พื้นที่รวมเรื่องราวและการเดินทางของตี๋ตี๋และป๋อในฐานะคู่</p>
+          <span class="duo-feature-cta" data-i18n="duoProfileLink">อ่านเรื่องราวของทั้งคู่ ↗</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
   <!-- PROFILES -->
   <section class="section profiles-section" id="profiles">
     <div class="container">
@@ -1173,16 +1259,6 @@ body.lang-th .schedule-group-title {
         </a>
       </div>
       <div class="profile-grid" id="profileGrid">
-        <a class="profile-card" href="profiles/teeteepor.html">
-          <div class="profile-image">
-            <img src="images/profiles/teeteepor/teeteepor-main.jpg" alt="TEETEEPOR" loading="lazy">
-          </div>
-          <div class="profile-info">
-            <h3 class="profile-name">TEETEEPOR</h3>
-            <p class="profile-thai">ตี๋ตี๋ป๋อ</p>
-            <span class="profile-more" data-i18n="viewProfile">ดูโปรไฟล์ ↗</span>
-          </div>
-        </a>
         <a class="profile-card" href="profiles/teetee.html">
           <div class="profile-image">
             <img src="images/profiles/teetee/teetee-main.jpg" alt="TEETEE" loading="lazy">
@@ -1226,6 +1302,7 @@ body.lang-th .schedule-group-title {
       </div>
     </div>
   </section>
+
   <!-- WORKS -->
   <section class="section works-section" id="works">
     <div class="container">
@@ -1272,6 +1349,13 @@ body.lang-th .schedule-group-title {
           </span>
           <span class="arrow">↗</span>
         </a>
+        <a class="work-link" href="teeteepor/series/friend-benefit-series.html">
+          <span>
+            <strong>Friend Benefit</strong>
+            <small>PILOT RELEASED · SERIES</small>
+          </span>
+          <span class="arrow">↗</span>
+        </a>
         <a class="work-link" href="teeteepor/series/duang-with-you-series.html">
           <span>
             <strong>Duang with You</strong>
@@ -1282,6 +1366,7 @@ body.lang-th .schedule-group-title {
       </div>
     </div>
   </section>
+
   <!-- ARCHIVE -->
   <section class="section archive-section" id="archive">
     <div class="container">
@@ -1346,26 +1431,49 @@ body.lang-th .schedule-group-title {
       </div>
     </div>
   </section>
-  <!-- SCHEDULE -->
-  <section class="schedule-section" id="upcoming-schedule">
+
+  <!-- TREND & VOTING -->
+  <section class="support-section" id="support">
     <div class="container">
-      <div class="schedule-box">
-        <div class="schedule-heading">
-          <div>
-            <div class="eyebrow">SAVE THE DATE</div>
-            <h2 data-i18n="scheduleTitle">Upcoming schedule.</h2>
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">SUPPORT TOGETHER</div>
+          <h2 data-i18n="supportTitle">ร่วมสนับสนุนตี๋ตี๋ป๋อ</h2>
+        </div>
+      </div>
+      <p class="support-intro" data-i18n="supportIntro">คู่มือและกิจกรรมสำหรับแฟน ๆ ที่อยากร่วมสนับสนุน สามารถกลับมาติดตามข้อมูลและลิงก์กิจกรรมได้ที่นี่</p>
+      <div class="support-grid">
+        <article class="support-card trend">
+          <div class="support-card-top"><span class="support-index">01 / GUIDE</span><span class="support-icon" aria-hidden="true">#</span></div>
+          <h3>TREND GUIDE</h3>
+          <p class="support-thai-title" data-i18n="trendSubtitle">คู่มือการเทรนด์แฮชแท็ก</p>
+          <p data-i18n="trendDescription">แนวทางเบื้องต้นในการร่วมเทรนด์อย่างเป็นระเบียบและเคารพกติกาของแต่ละแคมเปญ</p>
+          <button class="support-action" id="trendGuideToggle" type="button" aria-expanded="false" aria-controls="trendGuideDetails"><span data-i18n="readGuide">อ่านวิธีการเทรนด์</span><span aria-hidden="true">＋</span></button>
+          <div class="trend-steps" id="trendGuideDetails" hidden>
+            <ol>
+              <li data-i18n="trendStep1">ตรวจสอบประกาศจากแหล่งจัดกิจกรรม เพื่อดูแฮชแท็ก ข้อความ และช่วงเวลาที่กำหนดให้ถูกต้อง</li>
+              <li data-i18n="trendStep2">โพสต์ข้อความของตัวเองพร้อมใส่แฮชแท็กให้ตรงตามรูปแบบที่ประกาศ</li>
+              <li data-i18n="trendStep3">ร่วมพูดคุย กดถูกใจ และตอบกลับเนื้อหาที่เกี่ยวข้องอย่างเป็นธรรมชาติ</li>
+              <li data-i18n="trendStep4">หลีกเลี่ยงการโพสต์ซ้ำแบบเดิมจำนวนมาก การใช้ข้อความรบกวน หรือการกระทำที่ขัดกับกติกาแพลตฟอร์ม</li>
+              <li data-i18n="trendStep5">ตรวจสอบประกาศล่าสุดเสมอ เพราะแต่ละแคมเปญอาจมีกติกาและเวลาไม่เหมือนกัน</li>
+            </ol>
+            <div class="support-note" data-i18n="trendNote">หมายเหตุ: ให้ยึดกติกาจากผู้จัดแคมเปญและแพลตฟอร์มเป็นหลัก คู่มือนี้เป็นแนวทางทั่วไป</div>
           </div>
-          <a class="calendar-link" href="schedule.html" data-i18n="fullSchedule">
-            ตารางงานทั้งหมด ↗
-          </a>
-        </div>
-        <div id="scheduleContent" aria-live="polite" aria-busy="true">
-          <div class="schedule-state" data-i18n="loading">กำลังโหลดตารางงาน...</div>
-        </div>
+        </article>
+        <article class="support-card voting">
+          <div class="support-card-top"><span class="support-index">02 / CAMPAIGN</span><span class="support-icon" aria-hidden="true">✓</span></div>
+          <h3>VOTING</h3>
+          <p class="support-thai-title" data-i18n="votingSubtitle">รวมกิจกรรมโหวต</p>
+          <p data-i18n="votingDescription">ติดตามกิจกรรมโหวตที่เปิดอยู่ พร้อมรายละเอียดและลิงก์สำหรับเข้าร่วม</p>
+          <div class="voting-list" id="votingList" aria-live="polite">
+            <div class="voting-empty" data-i18n="votingEmpty">ขณะนี้ยังไม่มีลิงก์โหวตที่ประกาศ สามารถเพิ่มกิจกรรมใหม่ได้เมื่อมีแคมเปญ</div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
-  <!-- CLOSING -->
+<!-- SCHEDULE -->
+<!-- CLOSING -->
   <section class="closing-section">
     <div class="container">
       <div class="eyebrow">TEETEEPOR HOUSE</div>
@@ -1394,6 +1502,7 @@ body.lang-th .schedule-group-title {
         <a href="schedule.html" data-i18n="schedule">ตารางงาน</a>
         <a href="events.html" data-i18n="events">อีเวนต์</a>
         <a href="gallery.html" data-i18n="gallery">แกลเลอรี</a>
+        <a href="#support" data-i18n="supportNav">Trend & Voting</a>
       </nav>
     </div>
     <div class="footer-bottom">
@@ -1465,7 +1574,27 @@ const translations = {
     fanmade: "แฟนเบสจัดทำขึ้น · ไม่ใช่เว็บไซต์ทางการ",
     backTop: "กลับขึ้นด้านบน ↑",
     closeMenu: "ปิดเมนูนำทาง",
-    openMenu: "เปิดเมนูนำทาง"
+    openMenu: "เปิดเมนูนำทาง",
+    duoProfileTitle: "รู้จักตี๋ตี๋ป๋อ",
+    duoProfileLink: "อ่านเรื่องราวของทั้งคู่ ↗",
+    duoProfileDescription: "พื้นที่รวมเรื่องราวและการเดินทางของตี๋ตี๋และป๋อในฐานะคู่",
+    supportNav: "เทรนด์และโหวต",
+    supportTitle: "ร่วมสนับสนุนตี๋ตี๋ป๋อ",
+    supportIntro: "คู่มือและกิจกรรมสำหรับแฟน ๆ ที่อยากร่วมสนับสนุน สามารถกลับมาติดตามข้อมูลและลิงก์กิจกรรมได้ที่นี่",
+    trendSubtitle: "คู่มือการเทรนด์แฮชแท็ก",
+    trendDescription: "แนวทางเบื้องต้นในการร่วมเทรนด์อย่างเป็นระเบียบและเคารพกติกาของแต่ละแคมเปญ",
+    readGuide: "อ่านวิธีการเทรนด์",
+    trendStep1: "ตรวจสอบประกาศจากแหล่งจัดกิจกรรม เพื่อดูแฮชแท็ก ข้อความ และช่วงเวลาที่กำหนดให้ถูกต้อง",
+    trendStep2: "โพสต์ข้อความของตัวเองพร้อมใส่แฮชแท็กให้ตรงตามรูปแบบที่ประกาศ",
+    trendStep3: "ร่วมพูดคุย กดถูกใจ และตอบกลับเนื้อหาที่เกี่ยวข้องอย่างเป็นธรรมชาติ",
+    trendStep4: "หลีกเลี่ยงการโพสต์ซ้ำแบบเดิมจำนวนมาก การใช้ข้อความรบกวน หรือการกระทำที่ขัดกับกติกาแพลตฟอร์ม",
+    trendStep5: "ตรวจสอบประกาศล่าสุดเสมอ เพราะแต่ละแคมเปญอาจมีกติกาและเวลาไม่เหมือนกัน",
+    trendNote: "หมายเหตุ: ให้ยึดกติกาจากผู้จัดแคมเปญและแพลตฟอร์มเป็นหลัก คู่มือนี้เป็นแนวทางทั่วไป",
+    votingSubtitle: "รวมกิจกรรมโหวต",
+    votingDescription: "ติดตามกิจกรรมโหวตที่เปิดอยู่ พร้อมรายละเอียดและลิงก์สำหรับเข้าร่วม",
+    votingEmpty: "ขณะนี้ยังไม่มีลิงก์โหวตที่ประกาศ สามารถเพิ่มกิจกรรมใหม่ได้เมื่อมีแคมเปญ",
+    voteOpen: "ไปยังหน้าโหวต ↗",
+    voteEnds: "สิ้นสุด"
   },
   en: {
     skip: "Skip to main content",
@@ -1521,11 +1650,32 @@ const translations = {
     fanmade: "FAN-MADE FANBASE · NOT OFFICIAL",
     backTop: "Back to top ↑",
     closeMenu: "Close navigation menu",
-    openMenu: "Open navigation menu"
+    openMenu: "Open navigation menu",
+    duoProfileTitle: "Meet TeeTee and Por",
+    duoProfileLink: "Discover their story ↗",
+    duoProfileDescription: "A dedicated space for the shared story and journey of TeeTee and Por.",
+    supportNav: "Trend & Voting",
+    supportTitle: "Support TeeTee and Por",
+    supportIntro: "Guides and activities for fans who want to show their support. Find campaign information and voting links here.",
+    trendSubtitle: "Hashtag trending guide",
+    trendDescription: "A simple guide to joining hashtag campaigns respectfully and in an organised way.",
+    readGuide: "Read the trending guide",
+    trendStep1: "Check the campaign organiser's announcement for the exact hashtag, wording and scheduled time.",
+    trendStep2: "Write your own post and use the hashtag exactly as announced.",
+    trendStep3: "Join the conversation by engaging naturally with relevant posts.",
+    trendStep4: "Avoid repetitive spam, disruptive behaviour or actions that violate platform rules.",
+    trendStep5: "Check for updates because each campaign may have different rules and timing.",
+    trendNote: "Note: Always follow the campaign organiser's and platform's rules. This is general guidance only.",
+    votingSubtitle: "Voting campaigns",
+    votingDescription: "Find active voting campaigns, details and links to participate.",
+    votingEmpty: "There are no announced voting links at the moment. New campaigns can be added when available.",
+    voteOpen: "Open voting page ↗",
+    voteEnds: "Ends"
   }
 };
 const LANGUAGE_KEY = "teeteeporhouse-language";
 let currentLanguage = "th";
+let votingItems = [];
 function translate(key) {
   return translations[currentLanguage]?.[key] ??
          translations.th[key] ??
@@ -1556,6 +1706,7 @@ function setLanguage(language) {
   }
   updateMenuAccessibility();
   renderSchedule();
+  if (votingItems.length) renderVoting(votingItems);
 }
 function getSavedLanguage() {
   try {
@@ -1641,6 +1792,7 @@ async function loadProfiles() {
     if (!profiles.length) return;
     const validProfiles = profiles.filter(profile =>
       profile &&
+      profile.id !== "teeteepor" &&
       typeof profile.name === "string" &&
       profile.name.trim()
     );
@@ -1925,6 +2077,65 @@ async function loadSchedule() {
     renderSchedule();
   }
 }
+
+/* =========================================
+   TREND GUIDE & VOTING DATA
+   เพิ่มรายการโหวตใน data/support.json
+========================================= */
+const trendGuideToggle = document.getElementById("trendGuideToggle");
+const trendGuideDetails = document.getElementById("trendGuideDetails");
+if (trendGuideToggle && trendGuideDetails) {
+  trendGuideToggle.addEventListener("click", () => {
+    const isExpanded = trendGuideToggle.getAttribute("aria-expanded") === "true";
+    trendGuideToggle.setAttribute("aria-expanded", String(!isExpanded));
+    trendGuideDetails.hidden = isExpanded;
+    const label = trendGuideToggle.querySelector("span:first-child");
+    const symbol = trendGuideToggle.querySelector("span:last-child");
+    if (label) label.textContent = currentLanguage === "th" ? (isExpanded ? "อ่านวิธีการเทรนด์" : "ซ่อนคู่มือ") : (isExpanded ? "Read the trending guide" : "Hide guide");
+    if (symbol) symbol.textContent = isExpanded ? "＋" : "－";
+  });
+}
+function isSafeExternalUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" || url.protocol === "http:";
+  } catch (_) { return false; }
+}
+function renderVoting(items) {
+  const target = document.getElementById("votingList");
+  if (!target) return;
+  const today = getBangkokTodayKey();
+  const valid = normalizeArray(items, ["voting", "items", "campaigns"]).filter(item => {
+    if (!item || typeof item.title !== "string" || !item.title.trim()) return false;
+    if (!isSafeExternalUrl(item.url)) return false;
+    if (item.status && !["active", "upcoming"].includes(String(item.status).toLowerCase())) return false;
+    if (item.end_date && item.end_date < today) return false;
+    return true;
+  });
+  if (!valid.length) {
+    target.innerHTML = `<div class="voting-empty">${escapeHTML(translate("votingEmpty"))}</div>`;
+    return;
+  }
+  target.innerHTML = valid.map(item => {
+    const title = escapeHTML(item.title);
+    const description = escapeHTML(item.description || "");
+    const endDate = item.end_date ? `<small>${escapeHTML(translate("voteEnds"))}: ${escapeHTML(item.end_date)}</small>` : (description ? `<small>${description}</small>` : "");
+    return `<div class="voting-item"><div><strong>${title}</strong>${endDate}</div><a href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(translate("voteOpen"))}</a></div>`;
+  }).join("");
+}
+async function loadVoting() {
+  try {
+    const response = await fetch("data/support.json", { cache: "no-cache" });
+    if (!response.ok) throw new Error("Support data unavailable");
+    const data = await response.json();
+    votingItems = normalizeArray(data.voting, ["items", "campaigns"]);
+    renderVoting(votingItems);
+  } catch (error) {
+    console.warn("Voting data unavailable:", error);
+    renderVoting([]);
+  }
+}
+
 /* =========================================
    HAMBURGER MENU
 ========================================= */
@@ -2018,6 +2229,7 @@ document.getElementById("backToTop").addEventListener("click", () => {
 setLanguage(getSavedLanguage());
 loadProfiles();
 loadSchedule();
+loadVoting();
 </script>
 </body>
 </html>
