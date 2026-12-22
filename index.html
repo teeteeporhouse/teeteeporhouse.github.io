@@ -461,6 +461,12 @@ body.lang-th .section-heading h2 {
 .intro-copy .story-title-nowrap {
   white-space: nowrap;
 }
+@media (max-width: 640px) {
+  .intro-copy .story-title-nowrap {
+    font-size: 10px;
+    letter-spacing: -.025em;
+  }
+}
 .intro-copy p {
   max-width: 590px;
   margin: 0 0 13px;
@@ -1699,6 +1705,61 @@ body.lang-th .schedule-group-title {
     padding-top: 6px;
   }
 }
+
+/* ARCHIVE — minimal editorial category rows */
+.archive-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+.archive-card {
+  min-height: 0;
+  padding: 17px 2px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  transition: padding .2s ease, background .2s ease;
+}
+.archive-card:hover {
+  padding-left: 8px;
+  padding-right: 8px;
+  background: rgba(255,255,255,.28);
+  box-shadow: none;
+  transform: none;
+}
+.archive-card > div {
+  display: contents;
+}
+.archive-card h3 {
+  margin: 0;
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .09em;
+  line-height: 1.4;
+}
+.archive-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: right;
+}
+@media (max-width: 640px) {
+  .archive-card { padding: 15px 1px; gap: 12px; }
+  .archive-card h3 { font-size: 11px; letter-spacing: .07em; }
+  .archive-card p { font-size: 10px; }
+  .archive-card:hover { padding-left: 5px; padding-right: 5px; }
+}
 </style>
 </head>
 <body class="lang-th">
@@ -1811,9 +1872,6 @@ body.lang-th .schedule-group-title {
         </p>
         <p data-i18n="introText">
           TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ ให้ทุกคนติดตามได้ในที่เดียว
-        </p>
-        <p data-i18n="introClosing">
-          เราตั้งใจบันทึกการเดินทางนี้ไว้ เพื่อให้ทุกคนสามารถกลับมาย้อนชมได้เสมอ
         </p>
       </div>
     </div>
@@ -1959,37 +2017,37 @@ body.lang-th .schedule-group-title {
       <div class="archive-grid">
         <a class="archive-card" href="events.html">
           <div>
-            <h3 data-i18n="events">อีเวนต์</h3>
+            <h3>EVENTS</h3>
             <p data-i18n="eventsDesc">กิจกรรมและการปรากฏตัว</p>
           </div>
         </a>
         <a class="archive-card" href="gallery.html">
           <div>
-            <h3 data-i18n="gallery">แกลเลอรี</h3>
+            <h3>GALLERY</h3>
             <p data-i18n="galleryDesc">ภาพความทรงจำ</p>
           </div>
         </a>
         <a class="archive-card" href="variety.html">
           <div>
-            <h3 data-i18n="variety">วาไรตี้</h3>
+            <h3>VARIETY</h3>
             <p data-i18n="varietyDesc">รายการและคอนเทนต์</p>
           </div>
         </a>
         <a class="archive-card" href="concerts.html">
           <div>
-            <h3 data-i18n="concerts">คอนเสิร์ต</h3>
+            <h3>CONCERTS</h3>
             <p data-i18n="concertsDesc">เวทีและการแสดง</p>
           </div>
         </a>
         <a class="archive-card" href="brands.html">
           <div>
-            <h3 data-i18n="brands">แบรนด์</h3>
+            <h3>BRANDS</h3>
             <p data-i18n="brandsDesc">งานแบรนด์และโปรเจกต์</p>
           </div>
         </a>
         <a class="archive-card" href="past-events.html">
           <div>
-            <h3 data-i18n="pastEvents">กิจกรรมที่ผ่านมา</h3>
+            <h3>PAST EVENTS</h3>
             <p data-i18n="pastEventsDesc">ย้อนชมช่วงเวลาที่ผ่านมา</p>
           </div>
         </a>
@@ -2086,8 +2144,8 @@ const translations = {
     explore: "เริ่มสำรวจ",
     ourStory: "เรื่องราวของเรา",
     introTitle: "พื้นที่ของเรื่องราว<br>และความทรงจำ",
-    introLead: "จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>",
-    introText: "TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ ให้ทุกคนติดตามได้ในที่เดียว",
+    introLead: `จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>`, 
+    introText: "TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ เพื่อให้ทุกคนติดตามและย้อนชมได้ในที่เดียว",
     introClosing: "เราตั้งใจบันทึกการเดินทางนี้ไว้ เพื่อให้ทุกคนสามารถกลับมาย้อนชมได้เสมอ",
     profilesTitle: "ทำความรู้จักกับพวกเขา",
     allProfiles: "ดูโปรไฟล์ทั้งหมด",
@@ -2156,8 +2214,8 @@ const translations = {
     explore: "Explore",
     ourStory: "OUR STORY",
     introTitle: "A space for stories<br>and memories.",
-    introLead: "TEETEEPOR’s journey began on <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>.",
-    introText: "TEETEEPOR HOUSE is a fanbase archive of TeeTee and Por’s works, activities and memorable moments, bringing everything together in one place.",
+    introLead: `TEETEEPOR’s journey began on <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>.`, 
+    introText: "TEETEEPOR HOUSE is a fanbase archive of TeeTee and Por’s works, activities and memorable moments, all gathered in one place for fans to revisit.",
     introClosing: "We hope to preserve this journey so everyone can look back on it whenever they wish.",
     profilesTitle: "Meet the artists.",
     allProfiles: "View all profiles",
