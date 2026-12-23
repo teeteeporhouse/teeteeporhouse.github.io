@@ -1142,6 +1142,10 @@ body.lang-th .schedule-group-title {
 .trend-steps ol{margin:0;padding-left:20px;color:var(--muted);font-size:12px;line-height:1.9}
 .trend-steps li+li{margin-top:7px}
 .support-note{margin-top:15px;padding:12px 14px;border-radius:12px;background:#F7F5F8;color:#777482;font-size:10px;line-height:1.7}
+.trend-sources{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center;margin-top:11px;color:var(--muted);font-size:10px;line-height:1.7}
+.trend-sources a{color:var(--ink);text-decoration:underline;text-decoration-color:#C9B8E8;text-underline-offset:3px}
+.trend-sources a:hover{color:#8068A8}
+
 .voting-list{display:grid;gap:10px;margin-top:18px}
 .voting-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .voting-item strong{display:block;font-size:12px}
@@ -2050,16 +2054,17 @@ body.lang-th .schedule-group-title {
           <h3>TREND GUIDE</h3>
           <p class="support-thai-title" data-i18n="trendSubtitle">คู่มือการเทรนด์แฮชแท็ก</p>
           <p data-i18n="trendDescription">แนวทางร่วมเทรนด์อย่างเหมาะสมและเคารพกติกาแคมเปญ</p>
-          <button class="support-action" id="trendGuideToggle" type="button" aria-expanded="false" aria-controls="trendGuideDetails"><span data-i18n="readGuide">อ่านวิธีการเทรนด์</span><span aria-hidden="true">＋</span></button>
+          <button class="support-action" id="trendGuideToggle" type="button" aria-expanded="false" aria-controls="trendGuideDetails"><span data-i18n="readGuide">อ่านวิธีการเทรนด์</span></button>
           <div class="trend-steps" id="trendGuideDetails" hidden>
             <ol>
-              <li data-i18n="trendStep1">ตรวจสอบประกาศจากแหล่งจัดกิจกรรม เพื่อดูแฮชแท็ก ข้อความ และช่วงเวลาที่กำหนดให้ถูกต้อง</li>
-              <li data-i18n="trendStep2">โพสต์ข้อความของตัวเองพร้อมใส่แฮชแท็กให้ตรงตามรูปแบบที่ประกาศ</li>
-              <li data-i18n="trendStep3">ร่วมพูดคุย กดถูกใจ และตอบกลับเนื้อหาที่เกี่ยวข้องอย่างเป็นธรรมชาติ</li>
-              <li data-i18n="trendStep4">หลีกเลี่ยงการโพสต์ซ้ำแบบเดิมจำนวนมาก การใช้ข้อความรบกวน หรือการกระทำที่ขัดกับกติกาแพลตฟอร์ม</li>
-              <li data-i18n="trendStep5">ตรวจสอบประกาศล่าสุดเสมอ เพราะแต่ละแคมเปญอาจมีกติกาและเวลาไม่เหมือนกัน</li>
+              <li data-i18n="trendStep1">ตรวจสอบประกาศจากผู้จัดแคมเปญก่อนเริ่มกิจกรรม และยืนยันแฮชแท็ก ข้อความ และช่วงเวลาล่าสุด</li>
+              <li data-i18n="trendStep2">เขียนโพสต์ด้วยเนื้อหาของตัวเอง ใช้แฮชแท็กให้ตรงตามประกาศ และแนะนำให้ใช้ไม่เกิน 2 แฮชแท็กต่อโพสต์</li>
+              <li data-i18n="trendStep3">ร่วมสนทนาและมีส่วนร่วมกับโพสต์ที่เกี่ยวข้องอย่างจริงใจ โดยคำนึงถึงบริบทของบทสนทนา</li>
+              <li data-i18n="trendStep4">หลีกเลี่ยงการโพสต์ข้อความเดิมหรือใกล้เคียงซ้ำ ๆ การประสานหลายบัญชีหรือชักชวนเพื่อปั่นยอด และการใช้ระบบอัตโนมัติหรือส่งรีพลายจำนวนมากเพื่อเพิ่มการมองเห็น</li>
+              <li data-i18n="trendStep5">ตรวจสอบการแสดงผลและประกาศจากผู้จัดเป็นระยะ ไม่มีสูตรจำนวนโพสต์หรือวิธีใดรับประกันว่าจะติดเทรนด์</li>
             </ol>
-            <div class="support-note" data-i18n="trendNote">หมายเหตุ: ให้ยึดกติกาจากผู้จัดแคมเปญและแพลตฟอร์มเป็นหลัก คู่มือนี้เป็นแนวทางทั่วไป</div>
+            <div class="support-note" data-i18n="trendNote">หมายเหตุ: X ตรวจจับและจัดอันดับเทรนด์จากหลายสัญญาณ เช่น เนื้อหาโพสต์ บริบทของบัญชี และความเคลื่อนไหวในช่วงเวลา เทรนด์ที่แสดงอาจแตกต่างตามความสนใจและตำแหน่งที่ตั้งของผู้ใช้ จำนวนโพสต์เป็นเพียงหนึ่งในปัจจัย จึงไม่มีสูตรหรือจำนวนโพสต์ที่รับประกันผล โปรดปฏิบัติตามกฎ X และกติกาของผู้จัดแคมเปญ</div>
+            <div class="trend-sources"><span data-i18n="trendSourcesLabel">อ่านข้อมูลจาก X:</span> <a href="https://help.x.com/en/resources/recommender-systems/trends-recommendations" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceTrends">การทำงานของเทรนด์</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/using-x/how-to-use-hashtags" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceHashtags">การใช้แฮชแท็ก</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/rules-and-policies/authenticity" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceRules">นโยบายพฤติกรรมที่ไม่เป็นธรรม</a></div>
           </div>
         </article>
         <article class="support-card voting">
@@ -2162,12 +2167,16 @@ const translations = {
     trendSubtitle: "คู่มือการเทรนด์แฮชแท็ก",
     trendDescription: "แนวทางร่วมเทรนด์อย่างเหมาะสมและเคารพกติกาแคมเปญ",
     readGuide: "อ่านวิธีการเทรนด์",
-    trendStep1: "ตรวจสอบประกาศจากแหล่งจัดกิจกรรม เพื่อดูแฮชแท็ก ข้อความ และช่วงเวลาที่กำหนดให้ถูกต้อง",
-    trendStep2: "โพสต์ข้อความของตัวเองพร้อมใส่แฮชแท็กให้ตรงตามรูปแบบที่ประกาศ",
-    trendStep3: "ร่วมพูดคุย กดถูกใจ และตอบกลับเนื้อหาที่เกี่ยวข้องอย่างเป็นธรรมชาติ",
-    trendStep4: "หลีกเลี่ยงการโพสต์ซ้ำแบบเดิมจำนวนมาก การใช้ข้อความรบกวน หรือการกระทำที่ขัดกับกติกาแพลตฟอร์ม",
-    trendStep5: "ตรวจสอบประกาศล่าสุดเสมอ เพราะแต่ละแคมเปญอาจมีกติกาและเวลาไม่เหมือนกัน",
-    trendNote: "หมายเหตุ: ให้ยึดกติกาจากผู้จัดแคมเปญและแพลตฟอร์มเป็นหลัก คู่มือนี้เป็นแนวทางทั่วไป",
+    trendStep1: "ตรวจสอบประกาศจากผู้จัดแคมเปญก่อนเริ่มกิจกรรม และยืนยันแฮชแท็ก ข้อความ และช่วงเวลาล่าสุด",
+    trendStep2: "เขียนโพสต์ด้วยเนื้อหาของตัวเอง ใช้แฮชแท็กให้ตรงตามประกาศ และแนะนำให้ใช้ไม่เกิน 2 แฮชแท็กต่อโพสต์",
+    trendStep3: "ร่วมสนทนาและมีส่วนร่วมกับโพสต์ที่เกี่ยวข้องอย่างจริงใจ โดยคำนึงถึงบริบทของบทสนทนา",
+    trendStep4: "หลีกเลี่ยงการโพสต์ข้อความเดิมหรือใกล้เคียงซ้ำ ๆ การประสานหลายบัญชีหรือชักชวนเพื่อปั่นยอด และการใช้ระบบอัตโนมัติหรือส่งรีพลายจำนวนมากเพื่อเพิ่มการมองเห็น",
+    trendStep5: "ตรวจสอบการแสดงผลและประกาศจากผู้จัดเป็นระยะ ไม่มีสูตรหรือจำนวนโพสต์ที่รับประกันว่าจะติดเทรนด์",
+    trendNote: "หมายเหตุ: X ตรวจจับและจัดอันดับเทรนด์จากหลายสัญญาณ เช่น เนื้อหาโพสต์ บริบทของบัญชี และความเคลื่อนไหวในช่วงเวลา เทรนด์ที่แสดงอาจแตกต่างตามความสนใจและตำแหน่งที่ตั้งของผู้ใช้ จำนวนโพสต์เป็นเพียงหนึ่งในปัจจัย จึงไม่มีสูตรหรือจำนวนโพสต์ที่รับประกันผล โปรดปฏิบัติตามกฎ X และกติกาของผู้จัดแคมเปญ",
+    trendSourcesLabel: "อ่านข้อมูลจาก X:",
+    trendSourceTrends: "การทำงานของเทรนด์",
+    trendSourceHashtags: "การใช้แฮชแท็ก",
+    trendSourceRules: "นโยบายพฤติกรรมที่ไม่เป็นธรรม",
     votingSubtitle: "รวมกิจกรรมโหวต",
     votingDescription: "รวมกิจกรรมโหวตที่เปิดให้เข้าร่วม พร้อมลิงก์และรายละเอียด",
     votingEmpty: "ขณะนี้ยังไม่มีลิงก์โหวตที่ประกาศ สามารถเพิ่มกิจกรรมใหม่ได้เมื่อมีแคมเปญ",
@@ -2232,12 +2241,16 @@ const translations = {
     trendSubtitle: "Hashtag trending guide",
     trendDescription: "A guide to joining hashtag campaigns respectfully and following campaign rules.",
     readGuide: "Read the trending guide",
-    trendStep1: "Check the campaign organiser's announcement for the exact hashtag, wording and scheduled time.",
-    trendStep2: "Write your own post and use the hashtag exactly as announced.",
-    trendStep3: "Join the conversation by engaging naturally with relevant posts.",
-    trendStep4: "Avoid repetitive spam, disruptive behaviour or actions that violate platform rules.",
-    trendStep5: "Check for updates because each campaign may have different rules and timing.",
-    trendNote: "Note: Always follow the campaign organiser's and platform's rules. This is general guidance only.",
+    trendStep1: "Check the organiser's latest announcement for the exact hashtag, wording and campaign period.",
+    trendStep2: "Write an original, relevant post and use the hashtag exactly as announced. X recommends no more than two hashtags per post.",
+    trendStep3: "Take part in relevant conversations genuinely and keep your replies connected to the discussion.",
+    trendStep4: "Avoid repeatedly posting identical or near-identical content, coordinating accounts or people to inflate metrics, and using automation or high-volume replies to gain visibility.",
+    trendStep5: "Check campaign updates regularly. No formula or posting volume guarantees a place in Trends.",
+    trendNote: "Note: X detects and ranks Trends using multiple signals, including post text, account context and activity over time. The Trends shown can vary with a user's interests and location. Post volume is only one factor, so no formula or posting count guarantees a result. Follow X Rules and the campaign organiser's instructions.",
+    trendSourcesLabel: "Read X's guidance:",
+    trendSourceTrends: "How Trends work",
+    trendSourceHashtags: "Using hashtags",
+    trendSourceRules: "Authenticity policy",
     votingSubtitle: "Voting campaigns",
     votingDescription: "Explore active voting campaigns and participation links.",
     votingEmpty: "There are no announced voting links at the moment. New campaigns can be added when available.",
@@ -2669,9 +2682,7 @@ if (trendGuideToggle && trendGuideDetails) {
     trendGuideToggle.setAttribute("aria-expanded", String(!isExpanded));
     trendGuideDetails.hidden = isExpanded;
     const label = trendGuideToggle.querySelector("span:first-child");
-    const symbol = trendGuideToggle.querySelector("span:last-child");
     if (label) label.textContent = currentLanguage === "th" ? (isExpanded ? "อ่านวิธีการเทรนด์" : "ซ่อนคู่มือ") : (isExpanded ? "Read the trending guide" : "Hide guide");
-    if (symbol) symbol.textContent = isExpanded ? "＋" : "－";
   });
 }
 function isSafeExternalUrl(value) {
