@@ -1125,17 +1125,14 @@ body.lang-th .schedule-group-title {
   }
 }
 
-/* TREND & VOTING */
-.support-section{padding:82px 0;background:linear-gradient(135deg,#F4F0F7 0%,#F4F6FA 100%)}
-.support-intro{max-width:620px;margin:-12px 0 30px;color:var(--muted);font-size:13px}
-.support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.support-card{min-width:0;padding:27px;border:1px solid rgba(41,39,53,.09);border-radius:20px;background:rgba(255,255,255,.78);box-shadow:0 8px 28px rgba(41,39,53,.035)}
-.support-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
-.support-index{color:#9A91A5;font-family:var(--font-en);font-size:10px;font-weight:700;letter-spacing:.16em}
-.support-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;font-family:var(--font-en);font-size:17px;font-weight:700}
-.support-card.trend .support-icon{color:#735D91;background:#EDE4F6}
-.support-card.voting .support-icon{color:#55749D;background:#E4EDF8}
-.support-card h3{margin:0;font-family:var(--font-en);font-size:21px;letter-spacing:-.035em}
+/* TREND & VOTING — quiet editorial cards */
+.support-section{padding:78px 0;background:linear-gradient(135deg,#F4F0F7 0%,#F4F6FA 100%)}
+.support-intro{max-width:620px;margin:0 0 28px;color:var(--muted);font-size:13px;line-height:1.85}
+.support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.support-card{display:flex;flex-direction:column;min-width:0;padding:27px;border:1px solid rgba(41,39,53,.09);border-radius:20px;background:rgba(255,255,255,.82);box-shadow:0 8px 28px rgba(41,39,53,.035)}
+.support-card-top{display:flex;align-items:center;justify-content:flex-start;gap:12px;margin-bottom:17px;padding-bottom:12px;border-bottom:1px solid rgba(41,39,53,.08)}
+.support-index{color:#8E8799;font-family:var(--font-en);font-size:9px;font-weight:700;letter-spacing:.19em}
+.support-card h3{margin:0;font-family:var(--font-en);font-size:21px;letter-spacing:-.035em;line-height:1.25}
 .support-card .support-thai-title{margin:5px 0 12px;color:var(--muted);font-size:12px}
 .support-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
 .support-action{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:10px 15px;border:1px solid var(--line);border-radius:30px;background:#fff;font-size:11px;font-weight:600;cursor:pointer}
@@ -1151,7 +1148,7 @@ body.lang-th .schedule-group-title {
 .voting-item small{display:block;margin-top:4px;color:var(--muted);font-size:10px}
 .voting-item a{flex:0 0 auto;color:#55749D;font-size:11px;font-weight:700}
 .voting-empty{margin-top:18px;padding:17px;border:1px dashed #D7D4DC;border-radius:13px;color:var(--muted);font-size:11px;line-height:1.8}
-@media(max-width:640px){.support-section{padding:60px 0}.support-grid{grid-template-columns:1fr;gap:12px}.support-card{padding:22px}.support-card h3{font-size:19px}}
+@media(max-width:640px){.support-section{padding:58px 0}.support-grid{grid-template-columns:1fr;gap:12px}.support-card{padding:22px}.support-card h3{font-size:19px}.support-intro{margin-bottom:22px}}
 
 
 /* DUO PROFILE FEATURE */
@@ -2049,7 +2046,7 @@ body.lang-th .schedule-group-title {
       <p class="support-intro" data-i18n="supportIntro">รวมแนวทางการเทรนด์และลิงก์กิจกรรมโหวตสำหรับแฟน ๆ</p>
       <div class="support-grid">
         <article class="support-card trend">
-          <div class="support-card-top"><span class="support-index">GUIDE</span><span class="support-icon" aria-hidden="true">#</span></div>
+          <div class="support-card-top"><span class="support-index">GUIDE</span></div>
           <h3>TREND GUIDE</h3>
           <p class="support-thai-title" data-i18n="trendSubtitle">คู่มือการเทรนด์แฮชแท็ก</p>
           <p data-i18n="trendDescription">แนวทางร่วมเทรนด์อย่างเหมาะสมและเคารพกติกาแคมเปญ</p>
@@ -2066,7 +2063,7 @@ body.lang-th .schedule-group-title {
           </div>
         </article>
         <article class="support-card voting">
-          <div class="support-card-top"><span class="support-index">CAMPAIGN</span><span class="support-icon" aria-hidden="true">✓</span></div>
+          <div class="support-card-top"><span class="support-index">CAMPAIGN</span></div>
           <h3>VOTING</h3>
           <p class="support-thai-title" data-i18n="votingSubtitle">รวมกิจกรรมโหวต</p>
           <p data-i18n="votingDescription">รวมกิจกรรมโหวตที่เปิดให้เข้าร่วม พร้อมลิงก์และรายละเอียด</p>
