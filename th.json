@@ -1,0 +1,77 @@
+{
+  "site": {
+    "name": "TEETEEPOR HOUSE",
+    "tagline": "พื้นที่รวบรวมเรื่องราวและการเดินทาง",
+    "description": "พื้นที่สนับสนุนและบันทึกเรื่องราวของตี๋ตี๋ป๋อ"
+  },
+  "navigation": {
+    "home": "หน้าแรก",
+    "profiles": "โปรไฟล์",
+    "works": "ผลงาน",
+    "schedule": "ตารางงาน",
+    "events": "กิจกรรม",
+    "gallery": "แกลเลอรี",
+    "brands": "แบรนด์",
+    "variety": "รายการ",
+    "concerts": "คอนเสิร์ต",
+    "menu": "เปิดเมนู",
+    "language": "ภาษา"
+  },
+  "home": {
+    "eyebrow": "A PLACE TO KEEP EVERY STORY",
+    "title": "ทุกเรื่องราวมีพื้นที่ให้จดจำ",
+    "description": "รวบรวมโปรไฟล์ ผลงาน กิจกรรม และช่วงเวลาสำคัญไว้ในที่เดียว",
+    "discover": "ค้นพบเรื่องราว",
+    "aboutTitle": "เกี่ยวกับ TEETEEPOR HOUSE",
+    "aboutText": "พื้นที่สำหรับติดตาม สนับสนุน และบันทึกทุกการเดินทางของตี๋ตี๋ป๋อ",
+    "profilesTitle": "ทำความรู้จัก",
+    "profilesDescription": "โปรไฟล์และเรื่องราวของศิลปิน",
+    "scheduleTitle": "ตารางงาน",
+    "scheduleDescription": "กำหนดการและกิจกรรมที่กำลังจะมาถึง",
+    "worksTitle": "ผลงาน",
+    "worksDescription": "ซีรีส์ รายการ และผลงานต่าง ๆ",
+    "archiveTitle": "คลังเรื่องราว",
+    "events": "กิจกรรม",
+    "gallery": "แกลเลอรี",
+    "viewAll": "ดูทั้งหมด"
+  },
+  "profile": {
+    "artist": "ศิลปิน",
+    "duo": "คู่",
+    "group": "กลุ่ม",
+    "viewProfile": "ดูโปรไฟล์",
+    "biography": "ประวัติ",
+    "socials": "ช่องทางติดตาม",
+    "works": "ผลงาน",
+    "highlights": "ช่วงเวลาสำคัญ"
+  },
+  "schedule": {
+    "upcoming": "กำลังจะมาถึง",
+    "today": "วันนี้",
+    "time": "เวลา",
+    "location": "สถานที่",
+    "noEvents": "ยังไม่มีการประกาศกำหนดการ",
+    "viewSchedule": "ดูตารางงานทั้งหมด"
+  },
+  "works": {
+    "series": "ซีรีส์",
+    "variety": "รายการวาไรตี้",
+    "music": "ผลงานเพลง",
+    "concerts": "คอนเสิร์ต",
+    "completed": "จบแล้ว",
+    "upcoming": "กำลังจะมาถึง",
+    "ongoing": "กำลังออกอากาศ",
+    "pilotReleased": "เผยแพร่ Pilot แล้ว"
+  },
+  "common": {
+    "loading": "กำลังโหลดข้อมูล",
+    "error": "ไม่สามารถโหลดข้อมูลได้ในขณะนี้",
+    "learnMore": "ดูเพิ่มเติม",
+    "back": "ย้อนกลับ",
+    "close": "ปิด",
+    "open": "เปิด",
+    "official": "ช่องทางทางการ",
+    "fanMade": "เว็บไซต์แฟนเมด ไม่ใช่เว็บไซต์ทางการ",
+    "copyright": "สงวนลิขสิทธิ์"
+  }
+}

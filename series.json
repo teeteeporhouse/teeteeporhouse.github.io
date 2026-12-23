@@ -1,0 +1,15 @@
+[
+  {
+    "id": "series-000001",
+    "title": "[ชื่อซีรีส์]",
+    "thai_title": "[ชื่อภาษาไทย]",
+    "year": "2026",
+    "artists": ["TEETEE", "POR"],
+    "genre": ["Romance", "Comedy"],
+    "description": "[เรื่องย่อ]",
+    "poster": "images/series/series-000001.jpg",
+    "url": "[ลิงก์รายละเอียดซีรีส์]",
+    "platform": "[ช่องทางรับชม]",
+    "status": "completed"
+  }
+]

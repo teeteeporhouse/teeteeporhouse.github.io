@@ -1,0 +1,40 @@
+
+[
+  {
+    "id": "gallery-000001",
+    "category": "teetee",
+    "image": "images/gallery/teetee/teetee-000001.jpg",
+    "alt": "TeeTee"
+  },
+  {
+    "id": "gallery-000002",
+    "category": "por",
+    "image": "images/gallery/por/por-000001.jpg",
+    "alt": "Por"
+  },
+  {
+    "id": "gallery-000003",
+    "category": "bokbear",
+    "image": "images/gallery/bokbear/bokbear-000001.jpg",
+    "alt": "BOKBEAR"
+  },
+  {
+    "id": "gallery-000004",
+    "category": "dexx",
+    "image": "images/gallery/dexx/dexx-000001.jpg",
+    "alt": "DEXX"
+  },
+  {
+    "id": "gallery-000005",
+    "category": "teeteepor",
+    "image": "images/gallery/teeteepor/teeteepor-000001.jpg",
+    "alt": "TEETEEPOR"
+  },
+  {
+    "id": "gallery-000006",
+    "category": "events",
+    "image": "images/gallery/events/events-000001.jpg",
+    "alt": "Event"
+  }
+]
+

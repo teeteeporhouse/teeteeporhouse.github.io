@@ -1,0 +1,21 @@
+{
+  "default": "th",
+  "languages": [
+    {
+      "code": "th",
+      "name": "ไทย",
+      "nativeName": "ไทย",
+      "locale": "th-TH",
+      "direction": "ltr",
+      "file": "th.json"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "locale": "en-GB",
+      "direction": "ltr",
+      "file": "en.json"
+    }
+  ]
+}

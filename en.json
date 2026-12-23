@@ -1,0 +1,77 @@
+{
+  "site": {
+    "name": "TEETEEPOR HOUSE",
+    "tagline": "A place to keep every story",
+    "description": "A fan-made archive celebrating TeeTee and Por"
+  },
+  "navigation": {
+    "home": "Home",
+    "profiles": "Profiles",
+    "works": "Works",
+    "schedule": "Schedule",
+    "events": "Events",
+    "gallery": "Gallery",
+    "brands": "Brands",
+    "variety": "Variety",
+    "concerts": "Concerts",
+    "menu": "Open menu",
+    "language": "Language"
+  },
+  "home": {
+    "eyebrow": "A PLACE TO KEEP EVERY STORY",
+    "title": "Every Story Deserves a Place",
+    "description": "A home for profiles, works, events and memorable moments.",
+    "discover": "Explore Their Stories",
+    "aboutTitle": "About TEETEEPOR HOUSE",
+    "aboutText": "A fan-made space to follow, support and document TeeTee and Por's journey.",
+    "profilesTitle": "Get to Know Them",
+    "profilesDescription": "Artist profiles and personal stories",
+    "scheduleTitle": "Schedule",
+    "scheduleDescription": "Upcoming appearances and activities",
+    "worksTitle": "Works",
+    "worksDescription": "Series, programmes and other projects",
+    "archiveTitle": "The Archive",
+    "events": "Events",
+    "gallery": "Gallery",
+    "viewAll": "View All"
+  },
+  "profile": {
+    "artist": "Artist",
+    "duo": "Duo",
+    "group": "Group",
+    "viewProfile": "View Profile",
+    "biography": "Biography",
+    "socials": "Socials",
+    "works": "Works",
+    "highlights": "Highlights"
+  },
+  "schedule": {
+    "upcoming": "Upcoming",
+    "today": "Today",
+    "time": "Time",
+    "location": "Location",
+    "noEvents": "No schedule announcements yet.",
+    "viewSchedule": "View Full Schedule"
+  },
+  "works": {
+    "series": "Series",
+    "variety": "Variety Shows",
+    "music": "Music",
+    "concerts": "Concerts",
+    "completed": "Completed",
+    "upcoming": "Upcoming",
+    "ongoing": "Ongoing",
+    "pilotReleased": "Pilot Released"
+  },
+  "common": {
+    "loading": "Loading",
+    "error": "Unable to load the information at the moment.",
+    "learnMore": "Learn More",
+    "back": "Back",
+    "close": "Close",
+    "open": "Open",
+    "official": "Official Channels",
+    "fanMade": "This is a fan-made website and is not official.",
+    "copyright": "All rights reserved."
+  }
+}
