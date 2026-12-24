@@ -1828,7 +1828,7 @@ body.lang-th .schedule-group-title {
 .series-carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 16px;scrollbar-width:thin;scrollbar-color:#c9c1d4 transparent}
 .series-card{flex:0 0 calc((100% - 54px)/4);min-width:0;color:inherit;text-decoration:none;scroll-snap-align:start;display:flex;flex-direction:column;gap:7px}
 .series-poster{aspect-ratio:2/3;overflow:hidden;border-radius:13px;background:#e9e5ec;border:1px solid var(--line);box-shadow:0 5px 18px rgba(30,20,40,.06)}
-.series-poster img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.series-poster img{width:100%;height:100%;display:block;object-fit:contain;transition:transform .35s ease}
 .series-card:hover .series-poster img{transform:scale(1.035)}
 .series-card strong{font-size:14px;font-weight:600;line-height:1.35;margin-top:4px}
 .series-card small{color:var(--muted);font-family:var(--font-en);font-size:10px;letter-spacing:.08em}
@@ -2056,21 +2056,21 @@ body.lang-th .schedule-group-title {
       </div>
       <div class="series-carousel-wrap">
         <div class="series-carousel" id="seriesCarousel" tabindex="0" aria-label="Series posters">
-          <a class="series-card" href="teeteepor/series/your-sky-series.html">
-            <div class="series-poster"><img src="images/series/your-sky.jpg" alt="Your Sky poster" loading="lazy"></div>
-            <strong>Your Sky</strong><small>2024 · SERIES</small>
-          </a>
-          <a class="series-card" href="teeteepor/series/your-sky-of-us-series.html">
-            <div class="series-poster"><img src="images/series/your-sky-of-us.jpg" alt="Your Sky of Us poster" loading="lazy"></div>
-            <strong>Your Sky of Us</strong><small>2025 · SERIES</small>
+          <a class="series-card" href="teeteepor/series/friend-benefit-series.html">
+            <div class="series-poster"><img src="images/series/friend-benefit.jpg" alt="Friend Benefit poster" loading="lazy"></div>
+            <strong>Friend Benefit</strong><small>COMING SOON · SERIES</small>
           </a>
           <a class="series-card" href="teeteepor/series/duang-with-you-series.html">
             <div class="series-poster"><img src="images/series/duang-with-you.jpg" alt="Duang with You poster" loading="lazy"></div>
             <strong>Duang with You</strong><small>2026 · SERIES</small>
           </a>
-          <a class="series-card" href="teeteepor/series/friend-benefit-series.html">
-            <div class="series-poster"><img src="images/series/friend-benefit.jpg" alt="Friend Benefit poster" loading="lazy"></div>
-            <strong>Friend Benefit</strong><small>COMING SOON · SERIES</small>
+          <a class="series-card" href="teeteepor/series/your-sky-of-us-series.html">
+            <div class="series-poster"><img src="images/series/your-sky-of-us.jpg" alt="Your Sky of Us poster" loading="lazy"></div>
+            <strong>Your Sky of Us</strong><small>2025 · SERIES</small>
+          </a>
+          <a class="series-card" href="teeteepor/series/your-sky-series.html">
+            <div class="series-poster"><img src="images/series/your-sky.jpg" alt="Your Sky poster" loading="lazy"></div>
+            <strong>Your Sky</strong><small>2024 · SERIES</small>
           </a>
         </div>
       </div>
@@ -2505,7 +2505,6 @@ async function loadProfiles() {
           <div class="profile-info">
             <h3 class="profile-name">${name}</h3>
             <p class="profile-thai">${thaiName}</p>
-            <span class="profile-more">${escapeHTML(translate("viewProfile"))}</span>
           </div>
         </a>
       `;
