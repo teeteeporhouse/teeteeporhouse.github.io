@@ -166,7 +166,9 @@ body.lang-th .section-heading h2 {
 }
 .brand {
   display: inline-flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 7px;
   line-height: 1.1;
 }
 .brand-name {
@@ -178,12 +180,13 @@ body.lang-th .section-heading h2 {
   white-space: nowrap;
 }
 .brand-subtitle {
-  margin-top: 5px;
-  color: var(--muted);
+  margin-top: 0;
+  color: var(--ink);
   font-family: var(--font-en);
-  font-size: 8px;
-  font-weight: 600;
-  letter-spacing: .2em;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
 }
 .header-actions {
   display: flex;
@@ -1007,7 +1010,8 @@ body.lang-th .schedule-group-title {
   .section-heading p {
     font-size: 12px;
   }
-  .brand-name {
+  .brand-name,
+  .brand-subtitle {
     font-size: 17px;
   }
   .header-actions {
