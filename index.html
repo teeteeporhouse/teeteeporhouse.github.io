@@ -303,9 +303,8 @@ body.lang-th .section-heading h2 {
   min-height: 490px;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 15% 20%, rgba(201,184,232,.58), transparent 38%),
-    radial-gradient(ellipse at 85% 78%, rgba(175,196,232,.65), transparent 40%),
-    linear-gradient(125deg, #F0EBF5 0%, #F6F2F2 50%, #EAF0F8 100%);
+    linear-gradient(180deg, rgba(12,12,16,.28) 0%, rgba(12,12,16,.42) 48%, rgba(12,12,16,.66) 100%),
+    url("images/hero-teeteepor.jpg") center 42% / cover no-repeat;
 }
 .hero-visual::before,
 .hero-visual::after {
@@ -329,7 +328,7 @@ body.lang-th .section-heading h2 {
   position: absolute;
   top: 28px;
   left: 32px;
-  color: rgba(41,39,53,.5);
+  color: rgba(255,255,255,.78);
   font-family: var(--font-en);
   font-size: 9px;
   letter-spacing: .18em;
@@ -370,15 +369,23 @@ body.lang-th .section-heading h2 {
 .hero-center h1 span {
   display: block;
   margin-top: 14px;
-  color: #55546B;
+  color: rgba(255,255,255,.88);
   font-size: .31em;
   font-weight: 500;
   letter-spacing: .3em;
 }
+.hero-center .hero-tagline {
+  max-width: 650px;
+  margin: 24px auto 0;
+  color: rgba(255,255,255,.9);
+  font-family: var(--font-en);
+  font-size: clamp(13px, 1.8vw, 17px);
+  letter-spacing: .025em;
+}
 .hero-center p {
   max-width: 470px;
   margin: 26px auto 0;
-  color: #5F5D6B;
+  color: rgba(255,255,255,.82);
   font-size: 13px;
 }
 .hero-cta {
@@ -388,16 +395,17 @@ body.lang-th .section-heading h2 {
   margin-top: 28px;
   padding: 12px 20px;
   color: white;
-  background: var(--ink);
-  border: 1px solid var(--ink);
+  background: rgba(255,255,255,.95);
+  color: #24232A;
+  border: 1px solid rgba(255,255,255,.95);
   border-radius: 30px;
   font-size: 12px;
   font-weight: 600;
   transition: background .2s ease, color .2s ease;
 }
 .hero-cta:hover {
-  color: var(--ink);
-  background: transparent;
+  color: white;
+  background: rgba(255,255,255,.12);
 }
 .hero-caption {
   position: absolute;
@@ -1922,7 +1930,7 @@ body.lang-th .schedule-group-title {
   <section class="hero">
     <div class="container">
       <div class="hero-visual">
-        <div class="hero-decoration">A FANBASE ARCHIVE · EST. TEETEEPOR HOUSE</div>
+        <div class="hero-decoration" data-i18n="heroKicker">TEETEEPOR HOUSE PRESENTS</div>
         <div class="hero-center">
           <div class="hero-symbol">
             <span></span>
@@ -1933,11 +1941,12 @@ body.lang-th .schedule-group-title {
             TEETEEPOR
             <span>THE TEEPOR HUB</span>
           </h1>
+          <p class="hero-tagline" data-i18n="heroTagline">Every story. Every moment. All in one place.</p>
           <p data-i18n="heroText">
-            ติดตามข่าวสารและความเคลื่อนไหวของตี๋ตี๋ป๋อ
+            พื้นที่แห่งการค้นพบ ร่วมยินดี และเก็บรักษาทุกเรื่องราวของตี๋ตี๋ป๋อ
           </p>
-          <a class="hero-cta" href="profiles.html">
-            <span data-i18n="explore">เริ่มสำรวจ</span>
+          <a class="hero-cta" href="#main-content">
+            <span data-i18n="explore">สำรวจพื้นที่แห่งนี้</span>
           </a>
         </div>
       </div>
@@ -2218,8 +2227,10 @@ const translations = {
     pastEvents: "กิจกรรมที่ผ่านมา",
     discover: "ค้นพบเพิ่มเติม",
     archive: "คลังเรื่องราว",
-    heroText: "ติดตามข่าวสารและความเคลื่อนไหวของตี๋ตี๋ป๋อ",
-    explore: "เริ่มสำรวจ",
+    heroKicker: "TEETEEPOR HOUSE ภูมิใจนำเสนอ",
+    heroTagline: "ทุกเรื่องราว ทุกช่วงเวลา รวบรวมไว้ในที่เดียว",
+    heroText: "พื้นที่แห่งการค้นพบ ร่วมยินดี และเก็บรักษาทุกเรื่องราวของตี๋ตี๋ป๋อ",
+    explore: "สำรวจพื้นที่แห่งนี้",
     ourStory: "เรื่องราวของเรา",
     introTitle: "พื้นที่ของเรื่องราว<br>และความทรงจำ",
     introLead: `จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>`, 
@@ -2292,8 +2303,10 @@ const translations = {
     pastEvents: "Past Events",
     discover: "DISCOVER",
     archive: "ARCHIVE",
-    heroText: "News and updates about TeeTee and Por.",
-    explore: "Explore",
+    heroKicker: "TEETEEPOR HOUSE PRESENTS",
+    heroTagline: "Every story. Every moment. All in one place.",
+    heroText: "A place to discover, celebrate and keep every story of TeeTeePor.",
+    explore: "Explore the Hub",
     ourStory: "",
     introTitle: "A space for stories<br>and memories.",
     introLead: `TEETEEPOR’s journey began on <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>.`, 
