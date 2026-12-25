@@ -1998,6 +1998,26 @@ body.lang-th .schedule-group-title {
   }
 }
 
+/* MOBILE HERO COPY — move the full text group into the open upper-center area */
+@media (max-width: 700px) {
+  .hero-center {
+    width: 88%;
+    margin: 0 auto;
+    padding: 0;
+    transform: translateY(-72px);
+    text-align: center;
+  }
+  .hero-center h1,
+  .hero-center p,
+  .hero-center .hero-cta {
+    text-align: center;
+  }
+  .hero-center p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 /* HERO ARCHIVE LABEL — restore original top-left inset */
 .hero-visual .hero-decoration {
   top: 22px !important;
