@@ -989,6 +989,12 @@ body.lang-th .schedule-group-title {
   line-height: 1;
 }
 /* RESPONSIVE */
+@media (max-width: 767px) {
+  /* Lift the complete Hero text group into the visual center of the open space */
+  .hero-center {
+    transform: translateY(-78px);
+  }
+}
 @media (max-width: 900px) {
   .profile-grid {
     grid-template-columns: repeat(3, minmax(0,1fr));
