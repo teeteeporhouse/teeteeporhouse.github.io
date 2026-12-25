@@ -2175,7 +2175,6 @@ body.lang-th .schedule-group-title {
         <div class="duo-feature-image"><img src="images/profiles/teeteepor/teeteepor-main.jpg" alt="TEETEEPOR — ตี๋ตี๋ป๋อ" loading="lazy"></div>
         <div class="duo-feature-copy">
           <h3>TEETEEPOR</h3>
-          <p class="duo-feature-thai" data-i18n="duoProfileThai">ตี๋ตี๋ป๋อ</p>
         </div>
       </div>
     </div>
@@ -2196,7 +2195,6 @@ body.lang-th .schedule-group-title {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">TEETEE</h3>
-            <p class="profile-thai">ตี๋ตี๋</p>
           </div>
         </a>
         <a class="profile-card" href="profiles/por.html">
@@ -2205,7 +2203,6 @@ body.lang-th .schedule-group-title {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">POR</h3>
-            <p class="profile-thai">ป๋อ</p>
           </div>
         </a>
         <a class="profile-card" href="profiles/bokbear.html">
@@ -2214,7 +2211,6 @@ body.lang-th .schedule-group-title {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">BOKBEAR</h3>
-            <p class="profile-thai">บ้อกแบร์</p>
           </div>
         </a>
         <a class="profile-card" href="profiles/dexx.html">
@@ -2223,7 +2219,6 @@ body.lang-th .schedule-group-title {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">DEXX</h3>
-            <p class="profile-thai">เด็กซ์</p>
           </div>
         </a>
       </div>
@@ -2669,7 +2664,6 @@ async function loadProfiles() {
     if (!validProfiles.length) return;
     profileGrid.innerHTML = validProfiles.map(profile => {
       const name = escapeHTML(profile.name);
-      const thaiName = escapeHTML(profile.thai_name || ({ bokbear: "บ้อกแบร์", dexx: "เด็กซ์" }[String(profile.id || profile.name).toLowerCase()] || ""));
       const image = escapeHTML(safeImagePath(
         profile.image,
         "images/profiles/teeteepor/teeteepor-main.jpg"
@@ -2690,7 +2684,6 @@ async function loadProfiles() {
           </div>
           <div class="profile-info">
             <h3 class="profile-name">${name}</h3>
-            <p class="profile-thai">${thaiName}</p>
           </div>
         </a>
       `;
