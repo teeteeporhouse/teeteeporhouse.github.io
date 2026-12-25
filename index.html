@@ -1043,6 +1043,10 @@ body.lang-th .schedule-group-title {
     margin-top: 20px;
     line-height: 1.65;
   }
+  .hero-cta {
+    margin-top: 36px;
+    padding: 11px 19px;
+  }
   .hero-decoration {
     top: 26px;
     left: 30px;
@@ -1052,21 +1056,44 @@ body.lang-th .schedule-group-title {
     letter-spacing: .12em;
     text-align: left;
   }
+  .schedule-box {
+    padding: 24px 22px;
+  }
+  .schedule-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 20px;
+  }
+  .schedule-heading h2 {
+    max-width: 100%;
+    font-size: clamp(25px, 7.2vw, 32px);
+  }
   .intro {
-    padding: 20px 0 60px;
+    padding: 38px 0 54px;
   }
   .intro-grid {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 24px;
   }
   .intro-heading {
     padding-left: 0;
+    transform: none;
   }
   .intro-heading h2 {
-    font-size: 36px;
+    max-width: 340px;
+    font-size: clamp(30px, 8vw, 34px);
+    line-height: 1.25;
+  }
+  .intro-copy {
+    padding-top: 20px;
   }
   .intro-copy p:first-child {
     font-size: 14px;
+    line-height: 1.8;
+  }
+  .intro-copy p:last-child {
+    line-height: 1.85;
   }
   .profile-grid {
     grid-template-columns: repeat(2, minmax(0,1fr));
