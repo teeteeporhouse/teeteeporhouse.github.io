@@ -2071,6 +2071,46 @@ body.lang-th .schedule-group-title {
   .intro { padding-top: 24px !important; }
 }
 </style>
+<style id="language-typography-hierarchy">
+
+/* LANGUAGE TYPOGRAPHY HIERARCHY — English headings larger, Thai text more compact */
+body.lang-en .section-heading h2 {
+  font-size: clamp(34px, 4.6vw, 49px);
+  line-height: 1.18;
+}
+body.lang-th .section-heading h2 {
+  font-size: clamp(25px, 3.4vw, 35px);
+  line-height: 1.4;
+}
+body.lang-th .section-heading p,
+body.lang-th .hero-description,
+body.lang-th .archive-intro,
+body.lang-th .support-description {
+  font-size: 12px;
+  line-height: 1.75;
+}
+body.lang-en .section-heading p {
+  font-size: 14px;
+  line-height: 1.65;
+}
+@media (max-width: 700px) {
+  body.lang-en .section-heading h2 {
+    font-size: clamp(29px, 7.2vw, 36px);
+  }
+  body.lang-th .section-heading h2 {
+    font-size: clamp(23px, 5.8vw, 29px);
+  }
+  body.lang-th .section-heading p,
+  body.lang-th .hero-description,
+  body.lang-th .archive-intro,
+  body.lang-th .support-description {
+    font-size: 11px;
+  }
+  body.lang-en .section-heading p {
+    font-size: 12px;
+  }
+}
+</style>
 </head>
 <body class="lang-th">
 <a class="skip-link" href="#main-content" data-i18n="skip">ข้ามไปยังเนื้อหาหลัก</a>
