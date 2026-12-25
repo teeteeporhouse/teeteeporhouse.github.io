@@ -462,7 +462,9 @@ body.lang-th .section-heading h2 {
   justify-content: center;
 }
 .intro-copy .story-title-nowrap {
-  white-space: nowrap;
+  display: block;
+  white-space: normal;
+  margin-top: 3px;
 }
 @media (max-width: 640px) {
   .intro-grid {
@@ -482,9 +484,11 @@ body.lang-th .section-heading h2 {
     border-top: 1px solid rgba(120, 108, 98, .2);
   }
   .intro-copy .story-title-nowrap {
+    display: block;
     white-space: normal;
     font-size: inherit;
     letter-spacing: inherit;
+    margin-top: 3px;
   }
 }
 .intro-copy p {
@@ -1043,10 +1047,6 @@ body.lang-th .schedule-group-title {
     margin-top: 20px;
     line-height: 1.65;
   }
-  .hero-cta {
-    margin-top: 36px;
-    padding: 11px 19px;
-  }
   .hero-decoration {
     top: 26px;
     left: 30px;
@@ -1056,44 +1056,21 @@ body.lang-th .schedule-group-title {
     letter-spacing: .12em;
     text-align: left;
   }
-  .schedule-box {
-    padding: 24px 22px;
-  }
-  .schedule-heading {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 16px;
-    padding-bottom: 20px;
-  }
-  .schedule-heading h2 {
-    max-width: 100%;
-    font-size: clamp(25px, 7.2vw, 32px);
-  }
   .intro {
-    padding: 38px 0 54px;
+    padding: 20px 0 60px;
   }
   .intro-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 18px;
   }
   .intro-heading {
     padding-left: 0;
-    transform: none;
   }
   .intro-heading h2 {
-    max-width: 340px;
-    font-size: clamp(30px, 8vw, 34px);
-    line-height: 1.25;
-  }
-  .intro-copy {
-    padding-top: 20px;
+    font-size: 36px;
   }
   .intro-copy p:first-child {
     font-size: 14px;
-    line-height: 1.8;
-  }
-  .intro-copy p:last-child {
-    line-height: 1.85;
   }
   .profile-grid {
     grid-template-columns: repeat(2, minmax(0,1fr));
@@ -1950,7 +1927,7 @@ body.lang-th .schedule-group-title {
   line-height: 1.55;
 }
 .hero-cta {
-  margin-top: 20px;
+  margin-top: 12px;
   color: #fff;
   background: transparent;
   border-color: rgba(255,255,255,.8);
@@ -1996,7 +1973,7 @@ body.lang-th .schedule-group-title {
     line-height: 1.5;
   }
   .hero-cta {
-    margin-top: 16px;
+    margin-top: 10px;
   }
 }
 
@@ -2032,48 +2009,15 @@ body.lang-th .schedule-group-title {
   .hero-archive-note { margin: -34px auto 30px; padding: 0 18px; font-size: 8px; letter-spacing: .12em; }
 }
 
-
-/* PROFILE IMAGE CONSISTENCY — same crop box for every artist, including POR */
-.profile-grid .profile-card .profile-image {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  height: auto;
-  overflow: hidden;
-  position: relative;
+/* PROFILE THAI SUBTITLES — ensure both BOKBEAR and DEXX show Thai names below */
+.profile-info .profile-thai {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.6;
 }
-.profile-grid .profile-card .profile-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 100%;
-  object-fit: cover;
-  object-position: center center;
-}
-@media (max-width: 640px) {
-  .profile-grid .profile-card .profile-image {
-    aspect-ratio: 1 / 1.12;
-  }
-}
-
-/* Mobile layout refinements based on the supplied screenshot */
-@media (max-width: 640px) {
-  .hero-cta { margin-top: 48px; transform: translateY(10px); }
-  .hero { padding-bottom: 54px; }
-  .intro { padding-top: 28px; padding-bottom: 62px; } /* Lift the story heading and its text together for a more balanced mobile layout */
-  .intro-grid { gap: 20px; }
-  .intro-heading h2 { max-width: 310px; margin-inline: auto; font-size: clamp(29px, 7.4vw, 33px); line-height: 1.18; letter-spacing: -.045em; }
-  .intro-copy { padding-top: 16px; text-align: left; }
-  .intro-copy p:first-child { font-size: 13.5px; line-height: 1.7; }
-  .intro-copy p:last-child { font-size: 12.5px; line-height: 1.75; }
-  .profiles-section { padding-top: 54px; }
-  .profile-grid { gap: 18px 14px; align-items: stretch; }
-  .profile-card { display: flex; flex-direction: column; height: 100%; }
-  .profile-image { width: 100%; aspect-ratio: 1 / 1.12; height: auto; }
-  .profile-info { min-height: 72px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 12px 8px 14px; text-align: center; }
-  .profile-name { margin: 0; line-height: 1.35; }
-  .profile-thai { margin-top: 5px; line-height: 1.35; }
-}
-
 </style>
 </head>
 <body class="lang-th">
