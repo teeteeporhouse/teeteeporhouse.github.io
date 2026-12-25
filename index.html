@@ -2033,11 +2033,33 @@ body.lang-th .schedule-group-title {
 }
 
 
+/* PROFILE IMAGE CONSISTENCY — same crop box for every artist, including POR */
+.profile-grid .profile-card .profile-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  overflow: hidden;
+  position: relative;
+}
+.profile-grid .profile-card .profile-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+@media (max-width: 640px) {
+  .profile-grid .profile-card .profile-image {
+    aspect-ratio: 1 / 1.12;
+  }
+}
+
 /* Mobile layout refinements based on the supplied screenshot */
 @media (max-width: 640px) {
   .hero-cta { margin-top: 48px; transform: translateY(10px); }
   .hero { padding-bottom: 54px; }
-  .intro { padding-top: 46px; padding-bottom: 62px; }
+  .intro { padding-top: 28px; padding-bottom: 62px; } /* Lift the story heading and its text together for a more balanced mobile layout */
   .intro-grid { gap: 20px; }
   .intro-heading h2 { max-width: 310px; margin-inline: auto; font-size: clamp(29px, 7.4vw, 33px); line-height: 1.18; letter-spacing: -.045em; }
   .intro-copy { padding-top: 16px; text-align: left; }
