@@ -2027,6 +2027,16 @@ body.lang-th .schedule-group-title {
 @media (max-width: 640px) {
   .intro { padding-top: 12px !important; margin-top: -10px !important; }
 }
+
+/* Mobile-only balance for the one-line story section heading */
+@media (max-width: 640px) {
+  .intro-heading h2 {
+    font-size: clamp(16px, 4.5vw, 22px);
+    max-width: 100%;
+    white-space: nowrap;
+    letter-spacing: -.045em;
+  }
+}
 </style>
 </head>
 <body class="lang-th">
