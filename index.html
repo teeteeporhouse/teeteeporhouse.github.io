@@ -2130,7 +2130,7 @@ body.lang-th .schedule-group-title {
   <section class="intro" id="our-story">
     <div class="container intro-grid">
       <div class="intro-heading">
-        <h2 data-i18n="introTitle">พื้นที่ของเรื่องราว<br>และความทรงจำ</h2>
+        <h2 data-i18n="introTitle">พื้นที่ของเรื่องราวและความทรงจำ</h2>
       </div>
       <div class="intro-copy">
         <p data-i18n="introLead">
@@ -2387,7 +2387,7 @@ const translations = {
     heroText: "ทุกเรื่องราว ทุกช่วงเวลา รวมไว้ในที่เดียว",
     explore: "ค้นพบเรื่องราว",
     ourStory: "เรื่องราวของเรา",
-    introTitle: "พื้นที่ของเรื่องราว<br>และความทรงจำ",
+    introTitle: "พื้นที่ของเรื่องราวและความทรงจำ",
     introLead: `จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>`, 
     introText: "TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ เพื่อให้ทุกคนติดตามและย้อนชมได้ในที่เดียว",
     introClosing: "เราตั้งใจบันทึกการเดินทางนี้ไว้ เพื่อให้ทุกคนสามารถกลับมาย้อนชมได้เสมอ",
@@ -2463,7 +2463,7 @@ const translations = {
     heroText: "A place to discover, celebrate and keep every story of TeeTeePor.",
     explore: "Discover the Archive",
     ourStory: "",
-    introTitle: "A space for stories<br>and memories.",
+    introTitle: "A space for stories and memories.",
     introLead: `TEETEEPOR’s journey began on <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>.`, 
     introText: "TEETEEPOR HOUSE is a fanbase archive of TeeTee and Por’s works, activities and memorable moments, all gathered in one place for fans to revisit.",
     introClosing: "We hope to preserve this journey so everyone can look back on it whenever they wish.",
@@ -3092,3 +3092,27 @@ loadVoting();
 
 </body>
 </html>
+
+<style>
+/* Story section heading: one line, scaled and centered in its available area. */
+.intro-heading {
+  transform: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  text-align: center;
+}
+.intro-heading h2 {
+  max-width: 100%;
+  white-space: nowrap;
+  font-size: clamp(18px, 2.35vw, 30px);
+  line-height: 1.2;
+  text-align: center;
+}
+@media (max-width: 640px) {
+  .intro-heading h2 {
+    font-size: clamp(15px, 4.6vw, 22px);
+  }
+}
+</style>
