@@ -2015,7 +2015,7 @@ body.lang-th .schedule-group-title {
   text-align: right;
 }
 @media (max-width: 700px) {
-  .hero-archive-note { margin: -34px auto 30px; padding: 0 18px; font-size: 8px; letter-spacing: .12em; }
+  .hero-archive-note { margin: -24px auto 30px; padding: 0 18px; font-size: 8px; letter-spacing: .12em; }
 }
 
 /* PROFILE THAI SUBTITLES — ensure both BOKBEAR and DEXX show Thai names below */
@@ -2126,22 +2126,7 @@ body.lang-th .schedule-group-title {
     </div>
   </section>
   
-  <!-- INTRODUCTION -->
-  <section class="intro" id="our-story">
-    <div class="container intro-grid">
-      <div class="intro-heading">
-        <h2 data-i18n="introTitle">พื้นที่ของเรื่องราวและความทรงจำ</h2>
-      </div>
-      <div class="intro-copy">
-        <p data-i18n="introLead">
-          จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>
-        </p>
-        <p data-i18n="introText">
-          TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ ให้ทุกคนติดตามได้ในที่เดียว
-        </p>
-      </div>
-    </div>
-  </section>
+
   <!-- TEETEEPOR DUO PROFILE -->
   <section class="section duo-feature-section" id="teeteepor-profile">
     <div class="container">
@@ -3094,25 +3079,15 @@ loadVoting();
 </html>
 
 <style>
-/* Story section heading: one line, scaled and centered in its available area. */
-.intro-heading {
-  transform: none !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  align-self: stretch;
-  text-align: center;
+/* Story section: copy fills the full width after removing the heading. */
+.intro-grid {
+  grid-template-columns: minmax(0, 1fr);
 }
-.intro-heading h2 {
-  max-width: 100%;
-  white-space: nowrap;
-  font-size: clamp(18px, 2.35vw, 30px);
-  line-height: 1.2;
-  text-align: center;
+.intro-copy {
+  padding-left: 0;
+  border-left: 0;
 }
 @media (max-width: 640px) {
-  .intro-heading h2 {
-    font-size: clamp(15px, 4.6vw, 22px);
-  }
+  .intro-grid { grid-template-columns: 1fr; }
 }
 </style>
