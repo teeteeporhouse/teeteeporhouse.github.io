@@ -472,15 +472,24 @@ body.lang-th .section-heading h2 {
     gap: 22px;
     padding: 0;
   }
-  .intro-heading { padding: 0; transform: none; align-items: center; }
+  .intro-heading { padding: 0; transform: translateY(-12px); align-items: center; }
   .intro-heading h2 {
     max-width: 100%;
     text-align: center;
     font-size: clamp(28px, 8vw, 34px);
   }
   .intro-copy {
+    position: relative;
     padding: 18px 0 0;
     border-left: 0;
+    border-top: 0;
+  }
+  .intro-copy::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 0;
+    right: 0;
     border-top: 1px solid rgba(120, 108, 98, .2);
   }
   .intro-copy .story-title-nowrap {
