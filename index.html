@@ -3171,8 +3171,8 @@ loadVoting();
 .support-heading-row { display:flex; align-items:flex-end; justify-content:space-between; gap:28px; }
 .support-heading-row .support-intro { width:auto; max-width:520px; margin:0 0 5px auto; text-align:right; }
 @media (max-width:640px) {
-  .support-heading-row { align-items:flex-start; gap:12px; }
-  .support-heading-row .support-intro { max-width:48%; font-size:11px; line-height:1.65; margin:0 0 3px auto; }
+  .support-heading-row { flex-direction:column; align-items:flex-start; gap:8px; }
+  .support-heading-row .support-intro { width:100%; max-width:100%; font-size:11px; line-height:1.65; margin:0 0 20px; text-align:left; }
 }
 /* Story section: copy fills the full width after removing the heading. */
 .intro-grid {
