@@ -2018,6 +2018,11 @@ body.lang-th .schedule-group-title {
   font-size: 12px;
   line-height: 1.6;
 }
+/* FINAL BALANCE: lift the entire story section, heading and paragraphs together */
+.intro { padding-top: 12px !important; }
+@media (max-width: 640px) {
+  .intro { padding-top: 12px !important; }
+}
 </style>
 </head>
 <body class="lang-th">
@@ -2632,7 +2637,7 @@ async function loadProfiles() {
     if (!validProfiles.length) return;
     profileGrid.innerHTML = validProfiles.map(profile => {
       const name = escapeHTML(profile.name);
-      const thaiName = escapeHTML(profile.thai_name || "");
+      const thaiName = escapeHTML(profile.thai_name || ({ bokbear: "บ้อกแบร์", dexx: "เด็กซ์" }[String(profile.id || profile.name).toLowerCase()] || ""));
       const image = escapeHTML(safeImagePath(
         profile.image,
         "images/profiles/teeteepor/teeteepor-main.jpg"
