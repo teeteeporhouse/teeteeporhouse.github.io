@@ -443,10 +443,11 @@ body.lang-th .section-heading h2 {
   letter-spacing: .16em;
 }
 .intro-heading h2 {
-  max-width: 460px;
+  max-width: none;
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(30px, 3.25vw, 42px);
+  font-size: clamp(20px, 2.35vw, 30px);
+  white-space: nowrap;
   font-weight: 500;
   letter-spacing: -.04em;
   line-height: 1.3;
@@ -476,7 +477,8 @@ body.lang-th .section-heading h2 {
   .intro-heading h2 {
     max-width: 100%;
     text-align: center;
-    font-size: clamp(28px, 8vw, 34px);
+    font-size: clamp(18px, 5.3vw, 26px);
+    white-space: nowrap;
   }
   .intro-copy {
     padding: 18px 0 0;
@@ -1067,7 +1069,8 @@ body.lang-th .schedule-group-title {
     padding-left: 0;
   }
   .intro-heading h2 {
-    font-size: 36px;
+    font-size: clamp(18px, 5.3vw, 26px);
+    white-space: nowrap;
   }
   .intro-copy p:first-child {
     font-size: 14px;
@@ -1566,7 +1569,8 @@ body.lang-th .schedule-group-title {
   }
   .intro-heading h2 {
     margin-top: 7px;
-    font-size: 31px;
+    font-size: clamp(18px, 5.3vw, 25px);
+    white-space: nowrap;
   }
   .intro-copy {
     padding-top: 0;
@@ -2121,7 +2125,7 @@ body.lang-th .schedule-group-title {
   <section class="intro" id="our-story">
     <div class="container intro-grid">
       <div class="intro-heading">
-        <h2 data-i18n="introTitle">พื้นที่ของเรื่องราว<br>และความทรงจำ</h2>
+        <h2 data-i18n="introTitle">พื้นที่ของเรื่องราวและความทรงจำ</h2>
       </div>
       <div class="intro-copy">
         <p data-i18n="introLead">
@@ -2378,7 +2382,7 @@ const translations = {
     heroText: "ทุกเรื่องราว ทุกช่วงเวลา รวมไว้ในที่เดียว",
     explore: "ค้นพบเรื่องราว",
     ourStory: "เรื่องราวของเรา",
-    introTitle: "พื้นที่ของเรื่องราว<br>และความทรงจำ",
+    introTitle: "พื้นที่ของเรื่องราวและความทรงจำ",
     introLead: `จุดเริ่มต้นของตี๋ตี๋ป๋อเกิดขึ้นในรายการ <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>`, 
     introText: "TEETEEPOR HOUSE คือพื้นที่แฟนเบสที่รวบรวมผลงาน กิจกรรม และช่วงเวลาสำคัญของตี๋ตี๋และป๋อ เพื่อให้ทุกคนติดตามและย้อนชมได้ในที่เดียว",
     introClosing: "เราตั้งใจบันทึกการเดินทางนี้ไว้ เพื่อให้ทุกคนสามารถกลับมาย้อนชมได้เสมอ",
@@ -2454,7 +2458,7 @@ const translations = {
     heroText: "A place to discover, celebrate and keep every story of TeeTeePor.",
     explore: "Discover the Archive",
     ourStory: "",
-    introTitle: "A space for stories<br>and memories.",
+    introTitle: "A space for stories and memories.",
     introLead: `TEETEEPOR’s journey began on <span class="story-title-nowrap">DMD Friendship The Reality: It Takes Two</span>.`, 
     introText: "TEETEEPOR HOUSE is a fanbase archive of TeeTee and Por’s works, activities and memorable moments, all gathered in one place for fans to revisit.",
     introClosing: "We hope to preserve this journey so everyone can look back on it whenever they wish.",
