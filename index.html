@@ -1228,6 +1228,10 @@ body.lang-th .schedule-group-title {
 
 
 
+/* SUPPORT INTRO — text aligned to the right only; cards stay in place */
+.support-intro{width:min(620px,52%);margin:0 0 28px auto;text-align:right}
+@media(max-width:640px){.support-intro{width:100%;margin:0 0 22px;text-align:right}}
+
 /* SUPPORT TOGETHER — paired, balanced cards */
 .support-grid{gap:16px;align-items:stretch}
 .support-card{position:relative;overflow:hidden;min-height:250px;border:1px solid rgba(143,128,178,.20);border-radius:22px;background:linear-gradient(155deg,rgba(255,255,255,.97),rgba(247,245,251,.92));box-shadow:0 10px 30px rgba(73,65,94,.055)}
@@ -2070,6 +2074,11 @@ body.lang-th .schedule-group-title {
 @media (max-width: 640px) {
   .intro { padding-top: 24px !important; }
 }
+
+/* SUPPORT INTRO — slight adjustment down and left */
+.support-intro{position:relative;left:-8px;top:4px}
+@media(max-width:640px){.support-intro{left:-4px;top:3px}}
+
 </style>
 <style id="language-typography-hierarchy">
 
@@ -2110,6 +2119,11 @@ body.lang-en .section-heading p {
     font-size: 12px;
   }
 }
+
+/* SUPPORT INTRO — slight adjustment down and left */
+.support-intro{position:relative;left:-8px;top:4px}
+@media(max-width:640px){.support-intro{left:-4px;top:3px}}
+
 </style>
 </head>
 <body class="lang-th">
@@ -2357,13 +2371,13 @@ body.lang-en .section-heading p {
   <!-- TREND & VOTING -->
   <section class="support-section" id="support">
     <div class="container">
-      <div class="section-heading">
+      <div class="section-heading support-heading-row">
         <div>
           <div class="eyebrow">SUPPORT TOGETHER</div>
           <h2 data-i18n="supportTitle">ร่วมสนับสนุนตี๋ตี๋ป๋อ</h2>
         </div>
+        <p class="support-intro" data-i18n="supportIntro">รวมแนวทางการเทรนด์และลิงก์กิจกรรมโหวตสำหรับแฟน ๆ</p>
       </div>
-      <p class="support-intro" data-i18n="supportIntro">รวมแนวทางการเทรนด์และลิงก์กิจกรรมโหวตสำหรับแฟน ๆ</p>
       <div class="support-grid">
         <article class="support-card trend">
           <div class="support-card-top"><span class="support-index">GUIDE</span></div>
@@ -3150,6 +3164,13 @@ loadVoting();
 </html>
 
 <style>
+/* Support heading: keep the intro on the same row, aligned to the far right. */
+.support-heading-row { display:flex; align-items:flex-end; justify-content:space-between; gap:28px; }
+.support-heading-row .support-intro { width:auto; max-width:520px; margin:0 0 5px auto; text-align:right; }
+@media (max-width:640px) {
+  .support-heading-row { align-items:flex-start; gap:12px; }
+  .support-heading-row .support-intro { max-width:48%; font-size:11px; line-height:1.65; margin:0 0 3px auto; }
+}
 /* Story section: copy fills the full width after removing the heading. */
 .intro-grid {
   grid-template-columns: minmax(0, 1fr);
@@ -3161,4 +3182,9 @@ loadVoting();
 @media (max-width: 640px) {
   .intro-grid { grid-template-columns: 1fr; }
 }
+
+/* SUPPORT INTRO — slight adjustment down and left */
+.support-intro{position:relative;left:-8px;top:4px}
+@media(max-width:640px){.support-intro{left:-4px;top:3px}}
+
 </style>
