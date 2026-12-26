@@ -1,0 +1,2540 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#D7E5E5">
+<meta name="description" content="เรื่องราวความรักของด้วงและฉิน จากความรู้สึกแรกพบ สู่การเดินทางที่ทำให้หัวใจของทั้งสองค่อย ๆ ใกล้ชิดกันมากขึ้น">
+<meta property="og:description" content="เรื่องราวความรักของด้วงและฉิน จากความรู้สึกแรกพบ สู่การเดินทางที่ทำให้หัวใจของทั้งสองค่อย ๆ ใกล้ชิดกันมากขึ้น">
+<title>TEETEEPOR HOUSE | Duang with You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#F2F6F5;
+  --white:#FFFFFF;
+  --ink:#315E60;
+  --muted:#718A88;
+  --line:#D9E5E3;
+  --forest:#315E60;
+  --olive:#648987;
+  --gold:#D9D1C3;
+  --denim:#527C7D;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'IBM Plex Sans Thai',sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+}
+
+a { color:inherit; text-decoration:none; }
+button { font-family:inherit; }
+
+/* HEADER */
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#FAF9F7;
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid #D9E5E3;
+}
+
+.header-inner {
+  width:min(1280px,92%);
+  min-height:76px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo {
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:2px;
+  color:#292735;
+  white-space:nowrap;
+}
+
+.logo span { color:#9688b5; }
+
+.header-actions {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.language-btn {
+  min-width:42px;
+  height:42px;
+  padding:0 12px;
+  border:1px solid #D3E0DE;
+  border-radius:30px;
+  background:#fff;
+  color:var(--forest);
+  font-size:12px;
+  cursor:pointer;
+}
+
+.menu-toggle {
+  width:42px;
+  height:42px;
+  border:1px solid #D3E0DE;
+  border-radius:50%;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:5px;
+  cursor:pointer;
+}
+
+.menu-toggle span {
+  display:block;
+  width:17px;
+  height:1.5px;
+  background:var(--forest);
+  border-radius:5px;
+  transition:.25s;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform:translateY(6.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) { opacity:0; }
+
+.menu-toggle.active span:nth-child(3) {
+  transform:translateY(-6.5px) rotate(-45deg);
+}
+
+.menu-panel {
+  position:absolute;
+  top:calc(100% + 10px);
+  right:4%;
+  width:min(260px,88vw);
+  padding:12px;
+  background:#fff;
+  border:1px solid #D9E5E3;
+  border-radius:15px;
+  box-shadow:0 12px 35px rgba(49,94,96,.13);
+  display:none;
+}
+
+.menu-panel.open { display:block; }
+
+.menu-panel a {
+  display:block;
+  padding:11px 13px;
+  border-radius:9px;
+  color:var(--forest);
+  font-size:12px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.menu-panel a:hover { background:#E8F0EF; }
+
+/* BACK LINK */
+.back-area {
+  width:min(1180px,90%);
+  margin:0 auto;
+  padding:20px 0 16px;
+  background:var(--paper);
+}
+
+.back-btn {
+  position:relative;
+  left:-10px;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:8px 16px;
+  border:1px solid #B8CECC;
+  border-radius:30px;
+  background:#E2ECEB;
+  color:#315E60;
+  font-size:11px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.back-btn:hover {
+  background:#D3E3E1;
+  transform:translateX(-3px);
+}
+
+/* POSTER BANNER */
+.poster-banner {
+  width:100%;
+  position:relative;
+  overflow:hidden;
+  background:var(--forest);
+}
+
+.poster-banner img {
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  object-position:center;
+}
+
+/* SERIES INFORMATION */
+.series-info {
+  background:var(--forest);
+  color:var(--white);
+  padding:25px 0 30px;
+}
+
+.series-info-inner {
+  width:min(1180px,88%);
+  margin:auto;
+}
+
+.series-meta {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+
+.status {
+  display:inline-block;
+  padding:4px 12px;
+  border-radius:5px;
+  background:var(--gold);
+  color:var(--forest);
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.8px;
+}
+
+.series-category {
+  color:#D9E5E2;
+  font-size:12px;
+}
+
+.detail-title-en {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(29px,4vw,43px);
+  font-weight:600;
+  line-height:1.2;
+  color:#FFFFFF;
+  letter-spacing:.3px;
+}
+
+.detail-title-en .highlight { color:#D9D1C3; }
+
+.detail-title-th {
+  margin-top:5px;
+  font-size:clamp(21px,3vw,29px);
+  font-weight:500;
+  line-height:1.5;
+  color:#FFFFFF;
+}
+
+.detail-description {
+  margin-top:12px;
+  color:#D9E5E2;
+  font-size:13px;
+  line-height:1.9;
+  max-width:760px;
+}
+
+/* STREAMING PLATFORMS */
+.streaming-links {
+  display:flex;
+  align-items:flex-start;
+  flex-wrap:wrap;
+  gap:22px;
+  margin-top:22px;
+}
+
+/* iQIYI WATCH BUTTON — MATCHES THE YOUR SKY OF US PAGE */
+.streaming-link.iqiyi-button {
+  display:inline-flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  min-height:43px;
+  padding:10px 25px;
+  border:1px solid var(--gold);
+  border-radius:30px;
+  background:transparent;
+  color:var(--gold);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  text-align:center;
+  transition:background .25s,color .25s,transform .25s;
+}
+
+.streaming-link.iqiyi-button:hover {
+  transform:translateY(-2px);
+  background:var(--gold);
+  color:var(--forest);
+}
+
+.streaming-link.iqiyi-button .streaming-name {
+  line-height:1.5;
+  letter-spacing:1.5px;
+}
+
+/* ADDITIONAL STREAMING PLATFORMS */
+.additional-platforms {
+  margin-top:28px;
+  padding:22px 26px;
+  border:1px solid #D9E5E3;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.additional-platform-links {
+  display:flex;
+  align-items:flex-start;
+  gap:22px;
+  margin-top:15px;
+}
+
+.additional-platform-links .streaming-link {
+  color:var(--forest);
+}
+
+.additional-platform-note {
+  margin-top:13px;
+    color:#718A88;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.streaming-link {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  gap:7px;
+  min-width:66px;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:#FFFFFF;
+  font-size:11px;
+  font-weight:500;
+  text-align:center;
+  transition:transform .2s;
+}
+
+.streaming-link:hover { transform:translateY(-3px); }
+
+.streaming-icon {
+  width:48px;
+  height:48px;
+  flex:0 0 48px;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:transparent;
+  box-shadow:none;
+  transition:transform .2s;
+}
+
+.streaming-link:hover .streaming-icon {
+  transform:scale(1.06);
+  box-shadow:none;
+}
+
+.streaming-icon img {
+  display:block;
+  width:100%;
+  height:100%;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.streaming-icon img.netflix-icon-image {
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover;
+  transform:scale(1.16);
+}
+
+/* X APP ICON */
+.streaming-icon.x-icon {
+  background:#000000;
+}
+
+.x-logo {
+  display:block;
+  width:24px;
+  height:24px;
+  fill:#FFFFFF;
+}
+  
+.streaming-name {
+  white-space:nowrap;
+  line-height:1.5;
+}
+
+/* OFFICIAL X ACCOUNT */
+.social-section {
+  margin-top:25px;
+  padding:22px 28px;
+  border:1px solid #D9E5E3;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.social-title {
+  color:var(--forest);
+  font-size:15px;
+  font-weight:500;
+  margin-bottom:12px;
+}
+
+.social-link {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  transition:color .2s;
+}
+
+.social-link:hover {
+  color:var(--olive);
+}
+
+.social-link .x-logo {
+  width:19px;
+  height:19px;
+  display:block;
+  flex:0 0 19px;
+  fill:currentColor;
+}
+
+.social-description {
+  margin-top:8px;
+  color:#718A88;
+  font-size:12px;
+  line-height:1.8;
+}
+
+/* NAVIGATION TABS */
+.content-tabs {
+  position:sticky;
+  top:76px;
+  z-index:50;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  background:#FFFFFF;
+  border-bottom:1px solid #D9E5E3;
+}
+
+.tab-button {
+  position:relative;
+  min-width:0;
+  min-height:62px;
+  padding:12px 10px;
+  border:0;
+  border-bottom:4px solid transparent;
+  background:#FFFFFF;
+  color:#777482;
+  font-size:13px;
+  font-weight:400;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.tab-button:hover {
+  background:#F8FAF9;
+  color:var(--forest);
+}
+
+.tab-button.active {
+  color:var(--forest);
+  font-weight:600;
+  border-bottom-color:var(--olive);
+}
+
+/* MAIN CONTENT */
+.content-section {
+  background:var(--paper);
+  min-height:450px;
+  padding:45px 0 75px;
+}
+
+.container {
+  width:min(1180px,90%);
+  margin:auto;
+}
+
+.content-panel[hidden] { display:none; }
+
+.section-kicker {
+  color:var(--olive);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.section-title {
+  margin-top:5px;
+  margin-bottom:22px;
+  color:var(--forest);
+  font-size:23px;
+  font-weight:500;
+}
+
+/* SYNOPSIS */
+.synopsis-text {
+  color:#4F6663;
+  font-size:clamp(13px,1.15vw,14px);
+  line-height:2;
+  overflow-wrap:break-word;
+  word-break:normal;
+  white-space:pre-line;
+}
+
+.work-information { margin-top:42px; }
+
+.info-card {
+  padding:24px 28px;
+  border:1px solid #D9E5E3;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.info-row {
+  display:grid;
+  grid-template-columns:155px minmax(0,1fr);
+  gap:20px;
+  padding:14px 0;
+  border-bottom:1px solid #E8EFED;
+}
+
+.info-row:last-child { border-bottom:0; }
+
+.info-label {
+  color:var(--olive);
+  font-size:12px;
+}
+
+.info-value {
+  color:var(--forest);
+  font-size:13px;
+}
+
+/* CAST & CHARACTERS */
+.cast-heading { margin-bottom:24px; }
+
+.cast-list {
+  display:flex;
+  align-items:stretch;
+  gap:16px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:4px 2px 16px;
+  scroll-behavior:smooth;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:#B8CECC transparent;
+}
+
+.cast-list::-webkit-scrollbar { height:6px; }
+.cast-list::-webkit-scrollbar-track { background:transparent; }
+
+.cast-list::-webkit-scrollbar-thumb {
+  background:#B8CECC;
+  border-radius:10px;
+}
+
+.cast-card {
+  flex:0 0 190px;
+  min-width:190px;
+  min-height:215px;
+  padding:20px 13px 18px;
+  border:1px solid #D9E5E3;
+  border-radius:18px;
+  background:#FFFFFF;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  scroll-snap-align:start;
+  transition:transform .25s,box-shadow .25s;
+}
+
+.cast-card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px rgba(49,94,96,.08);
+}
+
+.cast-avatar {
+  width:96px;
+  height:96px;
+  flex:0 0 auto;
+  margin:0 auto 13px;
+  border-radius:50%;
+  background:#E2ECEB;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--olive);
+  font-family:'Playfair Display',serif;
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+.cast-name {
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+}
+
+.cast-role {
+  margin-top:5px;
+  color:#718A88;
+  font-size:11px;
+  line-height:1.7;
+}
+
+/* MEDIA GALLERY */
+.related-heading { margin-bottom:25px; }
+
+.related-intro {
+  margin-top:-10px;
+  margin-bottom:25px;
+  color:#718A88;
+  font-size:13px;
+  line-height:1.9;
+}
+  .gallery-heading {
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:15px;
+  margin:30px 0 18px;
+}
+
+.gallery-heading h3 {
+  color:var(--forest);
+  font-size:16px;
+  font-weight:600;
+}
+
+.gallery-count {
+  color:var(--muted);
+  font-size:11px;
+  white-space:nowrap;
+}
+
+.soundtrack-list {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px 16px;
+}
+
+.soundtrack-item {
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+}
+
+.track-card-link {
+  display:block;
+  min-width:0;
+  color:inherit;
+}
+
+.track-artwork {
+  position:relative;
+  width:100%;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  border-radius:9px;
+  background:#E2ECEB;
+  isolation:isolate;
+}
+
+.track-artwork img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .35s ease;
+}
+
+.track-card-link:hover .track-artwork img {
+  transform:scale(1.045);
+}
+
+/* PLAY BUTTON REMOVED */
+.track-play {
+  display:none;
+}
+
+.track-information {
+  min-width:0;
+  padding:10px 1px 0;
+}
+
+.track-category {
+  display:inline-block;
+  margin-bottom:6px;
+  padding:3px 8px;
+  border-radius:3px;
+  background:#E2ECEB;
+  color:#527C7D;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.1px;
+  line-height:1.5;
+}
+
+.track-title {
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
+.track-artist {
+  margin-top:3px;
+  color:#718A88;
+  font-size:10px;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
+.media-date {
+  display:block;
+  margin-top:4px;
+  color:#718A88;
+  font-size:10px;
+}
+
+/* RELATED FILTERS */
+.related-filters {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  overflow-x:auto;
+  padding:3px 1px 12px;
+  margin:0 0 25px;
+  scrollbar-width:thin;
+  scrollbar-color:#B8CECC transparent;
+  -webkit-overflow-scrolling:touch;
+}
+
+.related-filters::-webkit-scrollbar { height:4px; }
+.related-filters::-webkit-scrollbar-track { background:transparent; }
+.related-filters::-webkit-scrollbar-thumb {
+  background:#B8CECC;
+  border-radius:10px;
+}
+
+.related-filter {
+  flex:0 0 auto;
+  min-height:36px;
+  padding:8px 15px;
+  border:1px solid #C9DAD7;
+  border-radius:30px;
+  background:#FFFFFF;
+  color:#648987;
+  font-size:11px;
+  font-weight:500;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+
+.related-filter:hover {
+  border-color:#648987;
+  background:#E8F0EF;
+  color:#315E60;
+}
+
+.related-filter.active {
+  border-color:#315E60;
+  background:#315E60;
+  color:#FFFFFF;
+}
+
+/* RELATED GROUPS — SAME STRUCTURE AS YOUR SKY OF US */
+.related-group { margin-top:30px; }
+.related-group[hidden] { display:none !important; }
+
+.related-group-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin:0 0 16px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--line);
+}
+
+.related-group-title {
+  margin:0;
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.08em;
+}
+
+.related-group-description {
+  margin:5px 0 0;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.6;
+}
+
+.related-group-count {
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:.08em;
+  white-space:nowrap;
+}
+
+.related-video-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px 16px;
+  width:100%;
+}
+
+.related-video-grid .soundtrack-item { min-width:0; }
+
+.related-empty {
+  display:none;
+  padding:30px 15px;
+  border:1px dashed #B8CECC;
+  border-radius:12px;
+  color:#718A88;
+  font-size:13px;
+  text-align:center;
+}
+
+.related-empty.show { display:block; }
+
+@media(max-width:900px) {
+  .related-video-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+
+@media(max-width:600px) {
+  .related-video-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 12px; }
+  .related-group-title { font-size:12px; }
+  .related-group-description { font-size:10px; }
+}
+
+/* FOOTER */
+.footer {
+  padding:35px 0 22px;
+  background:var(--forest);
+  text-align:center;
+}
+
+.footer-logo {
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:2px;
+  color:var(--paper);
+}
+
+.footer-logo span { color:inherit; }
+
+.footer-tagline {
+  margin-top:7px;
+  color:#D9E5E2;
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.copyright {
+  margin-top:20px;
+  color:#C2D4D1;
+  font-size:10px;
+}
+
+/* TABLET */
+@media(min-width:701px) and (max-width:1000px) {
+  .container { width:90%; }
+
+  .cast-card {
+    flex-basis:180px;
+    min-width:180px;
+  }
+
+  .soundtrack-list {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:21px 14px;
+  }
+
+  .track-title { font-size:12px; }
+  .track-artist { font-size:10px; }
+}
+
+/* MOBILE */
+@media(max-width:700px) {
+  .header-inner { min-height:64px; }
+
+  .logo {
+    font-size:15px;
+    letter-spacing:1.3px;
+  }
+
+  .header-actions { gap:8px; }
+
+  .language-btn,
+  .menu-toggle {
+    height:39px;
+    min-width:39px;
+    width:39px;
+  }
+
+  .menu-toggle { gap:4.5px; }
+
+  .back-area { padding:16px 0 13px; }
+
+  .series-info { padding:22px 0 25px; }
+  .series-info-inner { width:86%; }
+
+  .detail-title-en { font-size:clamp(27px,7.5vw,39px); }
+  .detail-title-th { font-size:clamp(20px,5.8vw,27px); }
+  .detail-description { font-size:12px; }
+
+  .streaming-links {
+    gap:17px;
+    margin-top:18px;
+  }
+
+  .streaming-link.iqiyi-button {
+    min-height:41px;
+    padding:9px 22px;
+    font-size:10px;
+  }
+
+  .streaming-link {
+    min-width:57px;
+    gap:6px;
+    font-size:10px;
+  }
+
+  .streaming-icon {
+    width:44px;
+    height:44px;
+        flex-basis:44px;
+  }
+
+  .additional-platforms {
+    margin-top:22px;
+    padding:18px;
+  }
+
+  .additional-platform-links {
+    gap:17px;
+  }
+
+  .additional-platform-note { font-size:10px; }
+
+  .social-section {
+    margin-top:18px;
+    padding:18px;
+  }
+
+  .social-title { font-size:14px; }
+  .social-description { font-size:11px; }
+
+  .content-tabs { top:64px; }
+
+  .tab-button {
+    min-height:58px;
+    padding:10px 5px;
+    font-size:12px;
+    line-height:1.5;
+  }
+
+  .content-section { padding:32px 0 55px; }
+  .container { width:90%; }
+  .section-title { font-size:21px; }
+
+  .synopsis-text {
+    font-size:clamp(13px,3.5vw,14px);
+    line-height:2;
+  }
+
+  .info-card { padding:15px 18px; }
+
+  .info-row {
+    grid-template-columns:1fr;
+    gap:3px;
+    padding:12px 0;
+  }
+
+  .cast-list { gap:12px; }
+
+  .cast-card {
+    flex:0 0 155px;
+    min-width:155px;
+    min-height:195px;
+    padding:17px 10px;
+    border-radius:16px;
+  }
+
+  .cast-avatar {
+    width:78px;
+    height:78px;
+    margin-bottom:11px;
+    font-size:10px;
+  }
+
+  .cast-name { font-size:11px; }
+  .cast-role { font-size:10px; }
+
+  .gallery-heading {
+    align-items:flex-start;
+    flex-direction:row;
+    gap:10px;
+  }
+
+  .soundtrack-list {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px 12px;
+  }
+
+  .track-artwork { border-radius:8px; }
+
+  .track-information { padding:8px 1px 0; }
+
+  .track-category {
+    margin-bottom:5px;
+    padding:3px 7px;
+    font-size:8px;
+  }
+
+  .track-title {
+    font-size:11px;
+    line-height:1.55;
+  }
+
+  .track-artist { font-size:9px; }
+
+  .related-filters {
+    gap:7px;
+    margin-right:-5%;
+    padding-right:5%;
+  }
+
+  .related-filter {
+    min-height:34px;
+    padding:7px 12px;
+    font-size:10px;
+  }
+}
+
+/* SMALL MOBILE */
+@media(max-width:380px) {
+  .header-inner { width:92%; }
+
+  .logo {
+    font-size:13px;
+    letter-spacing:1px;
+  }
+
+  .header-actions { gap:6px; }
+  .detail-title-en { font-size:25px; }
+  .detail-title-th { font-size:19px; }
+
+  .streaming-link.iqiyi-button {
+    padding:9px 19px;
+    font-size:9px;
+  }
+  .series-info-inner { width:88%; }
+
+  .streaming-links { gap:13px; }
+
+  .streaming-link {
+    min-width:51px;
+    gap:5px;
+    font-size:9px;
+  }
+
+  .streaming-icon {
+    width:40px;
+    height:40px;
+    flex-basis:40px;
+  }
+
+  .content-tabs { top:64px; }
+
+  .tab-button {
+    min-height:55px;
+    padding:8px 3px;
+    font-size:10px;
+  }
+
+  .cast-list { gap:10px; }
+
+  .cast-card {
+    flex-basis:145px;
+    min-width:145px;
+    min-height:185px;
+    padding:15px 8px;
+  }
+
+  .cast-avatar {
+    width:70px;
+    height:70px;
+    font-size:9px;
+  }
+
+  .cast-name { font-size:10px; }
+  .cast-role { font-size:10px; }
+
+  .soundtrack-list { gap:16px 9px; }
+  .track-title { font-size:10px; }
+  .track-artist { font-size:9px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+  }
+}
+
+
+/* RELATED PANEL — KEEP THE SAME SIDE SPACING AS OTHER TABS */
+#relatedPanel {
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+
+#relatedPanel .related-heading,
+#relatedPanel .related-filters,
+#relatedPanel .related-group,
+#relatedPanel .related-group-heading,
+#relatedPanel .related-video-grid,
+#relatedPanel .related-empty {
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+}
+
+#relatedPanel .related-filters {
+  width:100%;
+  margin-left:0;
+  margin-right:0;
+  padding-left:1px;
+  padding-right:1px;
+}
+
+#relatedPanel .related-group-heading {
+  flex-wrap:wrap;
+}
+
+#relatedPanel .related-group-title {
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+#relatedPanel .related-group-description {
+  overflow-wrap:anywhere;
+}
+
+#relatedPanel .related-video-grid {
+  width:100%;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+
+#relatedPanel .related-video-grid .soundtrack-item,
+#relatedPanel .related-video-grid .track-card-link {
+  min-width:0;
+  max-width:100%;
+}
+
+@media(max-width:900px) {
+  #relatedPanel .related-video-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+
+@media(max-width:600px) {
+  #relatedPanel .related-filters {
+    margin-right:0;
+    padding-right:1px;
+  }
+
+  #relatedPanel .related-video-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="logo">
+      TEETEEPOR <span>HOUSE</span>
+    </a>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageBtn" type="button">EN</button>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="menu-panel" id="menuPanel">
+    <a href="../index.html" data-th="หน้าแรก" data-en="HOME">หน้าแรก</a>
+    <a href="../index.html#about" data-th="เกี่ยวกับ TEETEEPOR" data-en="ABOUT TEETEEPOR">เกี่ยวกับ TEETEEPOR</a>
+    <a href="../index.html#profile" data-th="ทำความรู้จัก TEETEEPOR" data-en="OUR PROFILES">ทำความรู้จัก TEETEEPOR</a>
+    <a href="../index.html#journey" data-th="เส้นทางผลงาน" data-en="OUR JOURNEY">เส้นทางผลงาน</a>
+    <a href="../index.html#schedule" data-th="ตารางงาน" data-en="SCHEDULE">ตารางงาน</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="back-area">
+  <a href="../index.html#journey" class="back-btn">
+    ←
+    <span data-th="กลับไปเส้นทางผลงาน" data-en="BACK TO THE JOURNEY">กลับไปเส้นทางผลงาน</span>
+  </a>
+</div>
+
+<section class="poster-banner">
+  <img
+    src="../../images/series/duang-with-you-banner.jpg"
+    alt="Duang with You"
+    loading="eager"
+    fetchpriority="high"
+  >
+</section>
+
+<section class="series-info">
+  <div class="series-info-inner">
+
+    <div class="series-meta">
+      <span class="status" data-th="จบแล้ว" data-en="COMPLETED">จบแล้ว</span>
+<span class="series-category">2026 • 12 ตอน</span>
+    </div>
+
+    <div class="detail-title-en">DUANG WITH YOU</div>
+
+    <h1 class="detail-title-th">ด้วงกับเธอ</h1>
+
+    <p
+      class="detail-description"
+            data-th="เรื่องราวความรักของด้วงและฉิน จากความรู้สึกแรกพบ สู่การเดินทางที่ทำให้หัวใจของทั้งสองค่อย ๆ ใกล้ชิดกันมากขึ้น"
+      data-en="The love story of Duang and Qin, from their first encounter to a journey that gradually brings their hearts closer together."
+    >เรื่องราวความรักของด้วงและฉิน จากความรู้สึกแรกพบ สู่การเดินทางที่ทำให้หัวใจของทั้งสองค่อย ๆ ใกล้ชิดกันมากขึ้น</p>
+
+    <div class="streaming-links" aria-label="Streaming platforms">
+
+      <a class="streaming-link iqiyi-button" href="https://www.iq.com/play/1i3zcr5hiek?sh_pltf=4&lang=th_th" target="_blank" rel="noopener noreferrer" aria-label="Watch on iQIYI">
+        <span class="streaming-name" data-th="รับชมบน iQIYI" data-en="WATCH ON iQIYI">รับชมบน iQIYI</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- NAVIGATION TABS -->
+<nav class="content-tabs" aria-label="Series information tabs">
+
+  <button class="tab-button active" id="overviewTab" type="button" aria-selected="true" aria-controls="overviewPanel" data-th="ภาพรวม" data-en="Overview">ภาพรวม</button>
+
+  <button class="tab-button" id="castTab" type="button" aria-selected="false" aria-controls="castPanel" data-th="นักแสดง" data-en="Cast">นักแสดง</button>
+
+  <button class="tab-button" id="soundtrackTab" type="button" aria-selected="false" aria-controls="soundtrackPanel" data-th="เพลงประกอบ" data-en="Soundtrack">เพลงประกอบ</button>
+
+  <button class="tab-button" id="relatedTab" type="button" aria-selected="false" aria-controls="relatedPanel" data-th="ที่เกี่ยวข้อง" data-en="Related">ที่เกี่ยวข้อง</button>
+
+</nav>
+
+<section class="content-section">
+<div class="container">
+
+<!-- OVERVIEW -->
+<div class="content-panel" id="overviewPanel">
+
+  <div class="section-kicker">SYNOPSIS</div>
+
+  <h2 class="section-title" data-th="เรื่องย่อ" data-en="Synopsis">เรื่องย่อ</h2>
+
+  <p
+    class="synopsis-text"
+    data-th="ด้วง นักศึกษามัณฑนศิลป์ ตกหลุมรักฉิน หนุ่มดุริยางค์ ตั้งแต่วันแรกที่ได้พบกัน ความรู้สึกนั้นเกิดขึ้นอย่างไม่ทันตั้งตัว แต่กลับชัดเจนในหัวใจ
+ด้วงเลือกที่จะเดินหน้าอย่างจริงจัง พยายามทุกวิถีทางเพื่อเข้าไปอยู่ในโลกของฉิน จนกระทั่งคืนงานลอยกระทง ด้วงตัดสินใจรวบรวมความกล้า สารภาพความรู้สึกทั้งหมดที่มีให้ฉิน และคำตอบที่ได้รับกลับมาไม่ใช่การปฏิเสธ หากแต่เป็นประโยคเรียบง่ายที่เปิดประตูหัวใจของฉินว่า
+“จีบให้ติดละกัน”
+จากวันนั้น ด้วงเดินหน้าเต็มกำลัง เพราะหัวใจของเขาได้เตรียมพร้อมที่จะรักฉินอย่างหมดใจแล้ว ความใกล้ชิดค่อย ๆ ทำให้ฉินเริ่มเปิดใจ ด้วงกลายเป็นความสุขเพียงหนึ่งเดียวในชีวิตของฉิน ขณะเดียวกัน ฉินก็กลายเป็นที่พักใจของด้วงในวันที่เหนื่อยล้า"
+    data-en="Duang, a Decorative Arts student, falls in love with Qin, a music student, from the very first day they meet. The feeling takes him by surprise, yet it is unmistakably clear in his heart.
+Duang decides to pursue Qin seriously, doing everything he can to become part of Qin's world. Then, on the night of the Loy Krathong festival, Duang gathers his courage and confesses all his feelings to Qin. The answer he receives is not a rejection, but a simple sentence that opens the door to Qin's heart:
+“Well, try to win me over, then.”
+From that day on, Duang gives it his all, ready to love Qin with his whole heart. Their growing closeness gradually leads Qin to open up. Duang becomes the one source of happiness in Qin's life, while Qin becomes Duang's safe haven on his exhausting days."
+  >ด้วง นักศึกษามัณฑนศิลป์ ตกหลุมรักฉิน หนุ่มดุริยางค์ ตั้งแต่วันแรกที่ได้พบกัน ความรู้สึกนั้นเกิดขึ้นอย่างไม่ทันตั้งตัว แต่กลับชัดเจนในหัวใจ
+  ด้วงเลือกที่จะเดินหน้าอย่างจริงจัง พยายามทุกวิถีทางเพื่อเข้าไปอยู่ในโลกของฉิน จนกระทั่งคืนงานลอยกระทง ด้วงตัดสินใจรวบรวมความกล้า สารภาพความรู้สึกทั้งหมดที่มีให้ฉิน และคำตอบที่ได้รับกลับมาไม่ใช่การปฏิเสธ หากแต่เป็นประโยคเรียบง่ายที่เปิดประตูหัวใจของฉินว่า
+  “จีบให้ติดละกัน”
+  จากวันนั้น ด้วงเดินหน้าเต็มกำลัง เพราะหัวใจของเขาได้เตรียมพร้อมที่จะรักฉินอย่างหมดใจแล้ว ความใกล้ชิดค่อย ๆ ทำให้ฉินเริ่มเปิดใจ ด้วงกลายเป็นความสุขเพียงหนึ่งเดียวในชีวิตของฉิน ขณะเดียวกัน ฉินก็กลายเป็นที่พักใจของด้วงในวันที่เหนื่อยล้า</p>
+
+  <div class="work-information">
+    <div class="section-kicker">SERIES INFORMATION</div>
+
+    <h2 class="section-title" data-th="รายละเอียดผลงาน" data-en="Series Information">รายละเอียดผลงาน</h2>
+
+    <div class="info-card">
+
+      <div class="info-row">
+        <div class="info-label" data-th="ชื่อเรื่อง" data-en="TITLE">ชื่อเรื่อง</div>
+        <div class="info-value" data-th="ด้วงกับเธอ | Duang with You" data-en="Duang with You">ด้วงกับเธอ | Duang with You</div>
+      </div>
+
+<div class="info-row">
+  <div class="info-label" data-th="ประเภท" data-en="CATEGORY">ประเภท</div>
+  <div class="info-value" data-th="โรแมนติก / คอมเมดี้" data-en="ROMANCE / COMEDY">โรแมนติก / คอมเมดี้</div>
+</div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="วันออกอากาศ" data-en="RELEASE DATE">วันออกอากาศ</div>
+        <div class="info-value" data-th="31 มกราคม 2026" data-en="31 January 2026">31 มกราคม 2026</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="เวลาออกอากาศ" data-en="BROADCAST TIME">เวลาออกอากาศ</div>
+        <div class="info-value" data-th="ทุกวันเสาร์ เวลา 21:30 น. ทางช่อง one31" data-en="Every Saturday at 9:30 PM (ICT) on one31">ทุกวันเสาร์ เวลา 21:30 น. ทางช่อง one31</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="รับชม UNCUT" data-en="UNCUT VERSION">รับชม UNCUT</div>
+        <div class="info-value" data-th="เวลา 22:30 น. ทาง iQIYI และ IQ.com" data-en="The UNCUT version is available at 10:30 PM (ICT) on iQIYI and iQ.com.">เวลา 22:30 น. ทาง iQIYI และ IQ.com</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="นักแสดง" data-en="CAST">นักแสดง</div>
+        <div class="info-value" data-th="ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ และ ป๋อ ศุภการ จิรโชติกุล" data-en="TeeTee Wanpichit Nimitparkpoom and Por Suppakarn Jirachotikul">ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ และ ป๋อ ศุภการ จิรโชติกุล</div>
+      </div>
+
+    </div>
+
+    <!-- OTHER STREAMING PLATFORMS -->
+    <div class="additional-platforms">
+      <div class="section-kicker" data-th="ช่องทางรับชมอื่น ๆ" data-en="OTHER STREAMING PLATFORMS">ช่องทางรับชมอื่น ๆ</div>
+
+      <div class="additional-platform-links" aria-label="Other streaming platforms">
+        <a class="streaming-link" href="https://www.viu.com/ott/th/th/vod/3407516/Trailer-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%98%E0%B8%AD-Duang-with-You-UNCUT" target="_blank" rel="noopener noreferrer" aria-label="Watch on Viu">
+          <span class="streaming-icon">
+            <img src="https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/4e/cc/26/4ecc2670-ce93-037e-ea56-cbd1400f197a/AppIcon-0-1x_U007emarketing-0-85-220-0-4.png/512x512bb.png" alt="Viu" loading="lazy">
+          </span>
+          <span class="streaming-name">Viu</span>
+        </a>
+
+        <a class="streaming-link" href="https://www.netflix.com/title/82755495" target="_blank" rel="noopener noreferrer" aria-label="Watch on Netflix">
+          <span class="streaming-icon">
+            <img class="netflix-icon-image" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/c6/6a/32c66aca-fb60-4d0e-46fb-8e861d280d6a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg" alt="Netflix" loading="lazy">
+          </span>
+          <span class="streaming-name">Netflix</span>
+        </a>
+
+        <a class="streaming-link" href="https://www.disneyplus.com/th-th/browse/entity-b114b0da-45d2-4e9e-828d-82a901a4c561" target="_blank" rel="noopener noreferrer" aria-label="Watch on Disney Plus">
+          <span class="streaming-icon">
+            <img src="https://iconsdb.app/api/v1/icon/app-icons/disney.png?size=512" alt="Disney+" loading="lazy">
+          </span>
+          <span class="streaming-name">Disney+</span>
+        </a>
+      </div>
+
+      <p class="additional-platform-note" data-th="การรับชมขึ้นอยู่กับเงื่อนไขและการสมัครสมาชิกของแต่ละแพลตฟอร์ม" data-en="Viewing is subject to each platform's terms and subscription requirements.">การรับชมขึ้นอยู่กับเงื่อนไขและการสมัครสมาชิกของแต่ละแพลตฟอร์ม</p>
+    </div>
+
+    <!-- OFFICIAL X ACCOUNT -->
+    <div class="social-section">
+
+      <h3
+        class="social-title"
+        data-th="ติดตามข่าวสาร ด้วงกับเธอ"
+        data-en="FOLLOW DUANG WITH YOU"
+      >ติดตามข่าวสาร ด้วงกับเธอ</h3>
+
+      <a
+        href="https://x.com/duangwithyou?s=11"
+        class="social-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Official X account of Duang with You"
+      >
+        <svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.901 1.153h3.68l-8.04 9.19 9.46 12.504h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.153h7.594l5.243 6.932zm-1.291 19.49h2.039L6.486 3.24H4.298z"/>
+        </svg>
+        <span>@duangwithyou</span>
+      </a>
+
+      <p
+        class="social-description"
+        data-th="ติดตามข่าวสารและความเคลื่อนไหวของซีรีส์ได้ที่บัญชี X อย่างเป็นทางการ"
+        data-en="Follow the official X account for series updates and news."
+      >ติดตามข่าวสารและความเคลื่อนไหวของซีรีส์ได้ที่บัญชี X อย่างเป็นทางการ</p>
+
+    </div>
+  </div>
+</div>
+
+<!-- CAST & CHARACTERS -->
+<div class="content-panel" id="castPanel" hidden>
+
+  <div class="cast-heading">
+    <div class="section-kicker">CAST &amp; CHARACTERS</div>
+    <h2 class="section-title" data-th="นักแสดงและบทบาท" data-en="Cast & Characters">นักแสดงและบทบาท</h2>
+  </div>
+
+  <div class="cast-list">
+
+    <div class="cast-card">
+      <div class="cast-avatar">TEETEE</div>
+      <div class="cast-name" data-th="ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ" data-en="TeeTee Wanpichit Nimitparkpoom">ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ</div>
+      <div class="cast-role" data-th="รับบท ด้วง" data-en="as Duang">รับบท ด้วง</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">POR</div>
+      <div class="cast-name" data-th="ป๋อ ศุภการ จิรโชติกุล" data-en="Por Suppakarn Jirachotikul">ป๋อ ศุภการ จิรโชติกุล</div>
+      <div class="cast-role" data-th="รับบท ฉิน" data-en="as Qin">รับบท ฉิน</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">NORTH</div>
+      <div class="cast-name" data-th="นอร์ท ชัชพล ประณตพงศ์" data-en="North Chatchapon Pranotphong">นอร์ท ชัชพล ประณตพงศ์</div>
+      <div class="cast-role" data-th="รับบท เจมี่" data-en="as Jamie">รับบท เจมี่</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">WAVE</div>
+      <div class="cast-name" data-th="เวฟ ธนภัทร ตันสกุล" data-en="Wave Thanaphat Tansakul">เวฟ ธนภัทร ตันสกุล</div>
+      <div class="cast-role" data-th="รับบท แปะ" data-en="as Pae">รับบท แปะ</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">THIRATI</div>
+      <div class="cast-name" data-th="ธีร์ ธีรติ เอกเสถียร" data-en="Thirati Eksathian">ธีร์ ธีรติ เอกเสถียร</div>
+      <div class="cast-role" data-th="รับบท โต้ง" data-en="as Tong">รับบท โต้ง</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">HUGH</div>
+      <div class="cast-name" data-th="ฮิวจ์ ภูวิชญ์ ชาน" data-en="Hugh Phoovitch Chan">ฮิวจ์ ภูวิชญ์ ชาน</div>
+      <div class="cast-role" data-th="รับบท คิม" data-en="as Kim">รับบท คิม</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">OTTO</div>
+      <div class="cast-name" data-th="อ๊อตโต้ สรนันท์ สุขสวัสดิ์" data-en="Otto Sorranan Suksawat">อ๊อตโต้ สรนันท์ สุขสวัสดิ์</div>
+      <div class="cast-role" data-th="รับบท มาร์วิส" data-en="as Marvis">รับบท มาร์วิส</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SOUNDTRACK -->
+<div class="content-panel" id="soundtrackPanel" hidden>
+
+  <div class="related-heading">
+    <div class="section-kicker">SOUNDTRACK</div>
+    <h2 class="section-title" data-th="เพลงประกอบซีรีส์" data-en="Series Soundtrack">เพลงประกอบซีรีส์</h2>
+    <p class="related-intro" data-th="รวมบทเพลงจากซีรีส์ด้วงกับเธอ ทั้งเพลงประกอบและเพลงที่เกี่ยวข้องกับเรื่องราว" data-en="A collection of songs from Duang with You, including its soundtrack and other songs connected to the series.">รวมบทเพลงจากซีรีส์ด้วงกับเธอ ทั้งเพลงประกอบและเพลงที่เกี่ยวข้องกับเรื่องราว</p>
+  </div>
+
+  <div class="gallery-heading">
+    <div>
+      <div class="section-kicker">ORIGINAL SOUNDTRACK</div>
+      <h3>DUANG WITH YOU</h3>
+    </div>
+    <span class="gallery-count" data-th="14 เพลง" data-en="14 TRACKS">14 เพลง</span>
+  </div>
+
+  <div class="soundtrack-list">
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/hCRaPqvGWSk" target="_blank" rel="noopener noreferrer" aria-label="Watch จีบไม่จบ (Someday, Say Yes) by PROXIE on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/hCRaPqvGWSk/hqdefault.jpg" alt="จีบไม่จบ (Someday, Say Yes) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">จีบไม่จบ (Someday, Say Yes)</div>
+          <div class="track-artist">PROXIE</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/F1FBfE47Myk" target="_blank" rel="noopener noreferrer" aria-label="Watch เวลา (Time) by Por Suppakarn on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/F1FBfE47Myk/hqdefault.jpg" alt="เวลา (Time) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">COVER</span>
+          <div class="track-title">เวลา (Time)</div>
+          <div class="track-artist">Por Suppakarn (Qin)</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/wG27OFU3cgk" target="_blank" rel="noopener noreferrer" aria-label="Watch Take Our Time by JINWOOK and PHUTATCHAI OF BUS on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/wG27OFU3cgk/hqdefault.jpg" alt="Take Our Time official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">Take Our Time</div>
+          <div class="track-artist">JINWOOK &amp; PHUTATCHAI OF BUS</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/TKkSBWUVH2c" target="_blank" rel="noopener noreferrer" aria-label="Watch ไม่ชูสแต่ไม่ท้อ (Don't Give Up) by TEETEE on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/TKkSBWUVH2c/hqdefault.jpg" alt="ไม่ชูสแต่ไม่ท้อ (Don't Give Up) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">ไม่ชูสแต่ไม่ท้อ (Don't Give Up)</div>
+          <div class="track-artist">TEETEE</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/A96US_eOzWw" target="_blank" rel="noopener noreferrer" aria-label="Watch BOOM 1000% on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/A96US_eOzWw/hqdefault.jpg" alt="BOOM 1000% official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">BOOM 1000%</div>
+          <div class="track-artist">TEETEE, North Chatchapon &amp; Wave Thanaphat</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/k4KQWVIGF3Y" target="_blank" rel="noopener noreferrer" aria-label="Watch จังหวะยอมรัก (Heart's Timing) by Por Suppakarn on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/k4KQWVIGF3Y/hqdefault.jpg" alt="จังหวะยอมรัก (Heart's Timing) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">จังหวะยอมรัก (Heart's Timing)</div>
+          <div class="track-artist">Por Suppakarn</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/G4N8-TGMGGY" target="_blank" rel="noopener noreferrer" aria-label="Watch It Had To Be You by COPPER OF BUS on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/G4N8-TGMGGY/hqdefault.jpg" alt="It Had To Be You official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">It Had To Be You</div>
+                    <div class="track-artist">COPPER OF BUS</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/LfqCHB7cN1c" target="_blank" rel="noopener noreferrer" aria-label="Watch สิ่งที่แสนดี by TEETEE and Por Suppakarn on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/LfqCHB7cN1c/hqdefault.jpg" alt="สิ่งที่แสนดี official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">COVER</span>
+          <div class="track-title">สิ่งที่แสนดี</div>
+          <div class="track-artist">TEETEE &amp; Por Suppakarn</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/2Rv8nZ-YgZ4" target="_blank" rel="noopener noreferrer" aria-label="Watch Not The Best But Still Good by TEETEE and Por Suppakarn on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/2Rv8nZ-YgZ4/hqdefault.jpg" alt="Not The Best But Still Good official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">Not The Best But Still Good</div>
+          <div class="track-artist">TEETEE &amp; Por Suppakarn</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/ysC2f831O7o" target="_blank" rel="noopener noreferrer" aria-label="Watch รักได้แล้ว (NEXT STATUS) by DEXX on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/ysC2f831O7o/hqdefault.jpg" alt="รักได้แล้ว (NEXT STATUS) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">รักได้แล้ว (NEXT STATUS)</div>
+          <div class="track-artist">DEXX</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/UKUraJsUkk0" target="_blank" rel="noopener noreferrer" aria-label="Watch เตรียมใจไว้รักเธอ (101% Love) by TEETEE on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/UKUraJsUkk0/hqdefault.jpg" alt="เตรียมใจไว้รักเธอ (101% Love) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">เตรียมใจไว้รักเธอ (101% Love)</div>
+          <div class="track-artist">TEETEE</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/r7b5j6e8PFs" target="_blank" rel="noopener noreferrer" aria-label="Watch After The Grey by Por Suppakarn on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/r7b5j6e8PFs/hqdefault.jpg" alt="After The Grey official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">After The Grey</div>
+          <div class="track-artist">Por Suppakarn (Qin)</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/8SRAlmWoWe8" target="_blank" rel="noopener noreferrer" aria-label="Watch ขอ (Only You) by TEETEE on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/8SRAlmWoWe8/hqdefault.jpg" alt="ขอ (Only You) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">COVER</span>
+          <div class="track-title">ขอ (Only You)</div>
+          <div class="track-artist">TEETEE</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item">
+      <a class="track-card-link" href="https://youtu.be/AM_Evqbua10" target="_blank" rel="noopener noreferrer" aria-label="Watch บทเพลงที่ตามหา (Found) by Por Suppakarn on YouTube">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/AM_Evqbua10/hqdefault.jpg" alt="บทเพลงที่ตามหา (Found) official MV cover" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">บทเพลงที่ตามหา (Found)</div>
+          <div class="track-artist">Por Suppakarn</div>
+        </div>
+      </a>
+    </article>
+
+  </div>
+</div>
+
+<!-- RELATED -->
+<div class="content-panel" id="relatedPanel" hidden>
+
+  <div class="related-heading">
+    <div class="section-kicker">RELATED</div>
+    <h2 class="section-title" data-th="วิดีโอที่เกี่ยวข้อง" data-en="Related Videos">วิดีโอที่เกี่ยวข้อง</h2>
+    <p class="related-intro" data-th="รวมวิดีโอและคอนเทนต์พิเศษจากซีรีส์ด้วงกับเธอ" data-en="A collection of videos and special content related to Duang with You.">รวมวิดีโอและคอนเทนต์พิเศษจากซีรีส์ด้วงกับเธอ</p>
+  </div>
+
+  <!-- RELATED FILTERS -->
+  <div class="related-filters" role="group" aria-label="Filter related videos" data-th-aria-label="ตัวกรองวิดีโอที่เกี่ยวข้อง" data-en-aria-label="Filter related videos">
+
+ <button class="related-filter active" type="button" data-filter="all" aria-pressed="true">
+
+    <span data-th="ทั้งหมด" data-en="ALL">ทั้งหมด</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="pilot" aria-pressed="false">
+
+    <span data-th="ตัวอย่างซีรีส์" data-en="PILOT & TRAILER">ตัวอย่างซีรีส์</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="documentary" aria-pressed="false">
+
+    <span data-th="สารคดี" data-en="DOCUMENTARY">สารคดี</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="behind" aria-pressed="false">
+
+    <span data-th="เบื้องหลัง" data-en="BEHIND THE SCENES">เบื้องหลัง</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="reaction" aria-pressed="false">
+
+    <span data-th="รีแอค" data-en="REACTION">รีแอค</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="event" aria-pressed="false">
+
+    <span data-th="ไลฟ์" data-en="LIVE">ไลฟ์</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="special" aria-pressed="false">
+
+    <span data-th="คอนเทนต์พิเศษ" data-en="SPECIAL CONTENT">คอนเทนต์พิเศษ</span>
+
+  </button>
+
+  <button class="related-filter" type="button" data-filter="side-story" aria-pressed="false">
+
+    <span data-th="เรื่องราวเสริม" data-en="SIDE STORY">เรื่องราวเสริม</span>
+
+  </button>
+
+</div>
+
+  <div class="related-video-groups" id="relatedVideoGrid">
+
+    <section class="related-group" data-related-category="pilot">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="ตัวอย่างซีรีส์" data-en="PILOT & TRAILER">PILOT & TRAILER</h3>
+          <p class="related-group-description" data-th="ตัวอย่างซีรีส์" data-en="Series previews and trailers">ตัวอย่างซีรีส์</p>
+        </div>
+        <span class="related-group-count" data-th="2 วิดีโอ" data-en="2 VIDEOS">2 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+    <article class="soundtrack-item" data-category="pilot">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=G7ExYljjGoo" target="_blank" rel="noopener noreferrer" aria-label="Watch Official Pilot Duang With You">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/G7ExYljjGoo/hqdefault.jpg" alt="Official Pilot Duang With You thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">PILOT</span>
+          <div class="track-title">OFFICIAL PILOT | ด้วงกับเธอ</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="pilot">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=oyzFXVWqotQ" target="_blank" rel="noopener noreferrer" aria-label="Watch Official Trailer Duang With You">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/oyzFXVWqotQ/hqdefault.jpg" alt="Official Trailer Duang With You thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">OFFICIAL TRAILER</span>
+          <div class="track-title">Official Trailer | ด้วงกับเธอ</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+      </div>
+    </section>
+
+    <section class="related-group" data-related-category="documentary">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="สารคดี" data-en="DOCUMENTARY">DOCUMENTARY</h3>
+          <p class="related-group-description" data-th="สารคดี" data-en="Documentary features">สารคดี</p>
+        </div>
+        <span class="related-group-count" data-th="1 วิดีโอ" data-en="1 VIDEO">1 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+    <article class="soundtrack-item" data-category="documentary">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=Ovs7T1m_IQo" target="_blank" rel="noopener noreferrer" aria-label="Watch Documentary Diary Duang With You">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/Ovs7T1m_IQo/hqdefault.jpg" alt="Documentary Diary Duang With You thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">DOCUMENTARY</span>
+          <div class="track-title">Documentary : Diary ของด้วงกับเธอ</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+      </div>
+    </section>
+
+    <section class="related-group" data-related-category="behind">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="เบื้องหลัง" data-en="BEHIND THE SCENES">BEHIND THE SCENES</h3>
+          <p class="related-group-description" data-th="เบื้องหลังการถ่ายทำ" data-en="Behind-the-scenes footage">เบื้องหลังการถ่ายทำ</p>
+        </div>
+        <span class="related-group-count" data-th="14 วิดีโอ" data-en="14 VIDEOS">14 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=Ab5uFmoWlYU" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.1">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/Ab5uFmoWlYU/hqdefault.jpg" alt="Duang With You BTS EP.1 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.1</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.1</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=xcHcLN2yfDo" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.2">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/xcHcLN2yfDo/hqdefault.jpg" alt="Duang With You BTS EP.2 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.2</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.2</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=Awo7r60V1GE" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.3">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/Awo7r60V1GE/hqdefault.jpg" alt="Duang With You BTS EP.3 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.3</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.3</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=_AHEcGlc844" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.4">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/_AHEcGlc844/hqdefault.jpg" alt="Duang With You BTS EP.4 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.4</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.4</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=tOVOD0fM6zg" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.5">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/tOVOD0fM6zg/hqdefault.jpg" alt="Duang With You BTS EP.5 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.5</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.5</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=vjrSvCh6mAI" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.6">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/vjrSvCh6mAI/hqdefault.jpg" alt="Duang With You BTS EP.6 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.6</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.6</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=4wnk_hlgQhc" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.7">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/4wnk_hlgQhc/hqdefault.jpg" alt="Duang With You BTS EP.7 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.7</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.7</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=2h34N7gu5nw" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.8">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/2h34N7gu5nw/hqdefault.jpg" alt="Duang With You BTS EP.8 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.8</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.8</div>
+          <div class="track-artist">Mandee Channel</div>
+                  </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=hf7DJFbhwfo" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.9">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/hf7DJFbhwfo/hqdefault.jpg" alt="Duang With You BTS EP.9 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.9</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.9</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=C8QWlRtZvts" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.10">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/C8QWlRtZvts/hqdefault.jpg" alt="Duang With You BTS EP.10 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.10</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.10</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=fnTLKIpUV20" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.11">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/fnTLKIpUV20/hqdefault.jpg" alt="Duang With You BTS EP.11 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.11</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.11</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=BVjw5lNFzwg" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You BTS EP.12">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/BVjw5lNFzwg/hqdefault.jpg" alt="Duang With You BTS EP.12 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">BTS · EP.12</span>
+          <div class="track-title">BTS | ด้วงกับเธอ EP.12</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=UcB4FmWnS80" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You When We Met EP.1 Behind the Scenes">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/UcB4FmWnS80/hqdefault.jpg" alt="Duang With You When We Met EP.1 Behind the Scenes thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">SPECIAL BEHIND</span>
+          <div class="track-title">When We Met EP.1</div>
+          <div class="track-artist">Duang With You</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="behind">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=qaSbUNdki54" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Busking Behind the Scenes">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/qaSbUNdki54/hqdefault.jpg" alt="Duang With You Busking Behind the Scenes thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">SPECIAL BEHIND</span>
+          <div class="track-title">Duang With You Series Busking</div>
+          <div class="track-artist">Behind The Scenes</div>
+        </div>
+      </a>
+    </article>
+      </div>
+    </section>
+
+    <section class="related-group" data-related-category="reaction">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="รีแอค" data-en="REACTION">REACTION</h3>
+          <p class="related-group-description" data-th="รีแอค" data-en="Reactions to the series">รีแอค</p>
+        </div>
+        <span class="related-group-count" data-th="13 วิดีโอ" data-en="13 VIDEOS">13 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=zDZCOwtR02c" target="_blank" rel="noopener noreferrer" aria-label="Watch Reaction Trailer Duang With You">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/zDZCOwtR02c/hqdefault.jpg" alt="Reaction Trailer Duang With You thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION TRAILER</span>
+          <div class="track-title">Reaction Trailer | ด้วงกับเธอ</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=0AmlykXVRlU" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.1">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/0AmlykXVRlU/hqdefault.jpg" alt="Duang With You Reaction EP.1 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.1</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=hRlLOJ44UL0" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.2">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/hRlLOJ44UL0/hqdefault.jpg" alt="Duang With You Reaction EP.2 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.2</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=aXMCp6ujRSs" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.3">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/aXMCp6ujRSs/hqdefault.jpg" alt="Duang With You Reaction EP.3 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.3</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=8qVdeV0v-o0" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.4">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/8qVdeV0v-o0/hqdefault.jpg" alt="Duang With You Reaction EP.4 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.4</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=EguDTYNQVKY" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.5">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/EguDTYNQVKY/hqdefault.jpg" alt="Duang With You Reaction EP.5 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.5</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=SUo9RAkzNQo" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.6">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/SUo9RAkzNQo/hqdefault.jpg" alt="Duang With You Reaction EP.6 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.6</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=RBG4eHEyLGE" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.7">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/RBG4eHEyLGE/hqdefault.jpg" alt="Duang With You Reaction EP.7 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.7</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=L0xbiJZByJs" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.8">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/L0xbiJZByJs/hqdefault.jpg" alt="Duang With You Reaction EP.8 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.8</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=UZ3ZORK2p9c" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.9">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/UZ3ZORK2p9c/hqdefault.jpg" alt="Duang With You Reaction EP.9 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.9</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=w3h2GsZ_8wE" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.10">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/w3h2GsZ_8wE/hqdefault.jpg" alt="Duang With You Reaction EP.10 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.10</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=8gfjh0ts07s" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.11">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/8gfjh0ts07s/hqdefault.jpg" alt="Duang With You Reaction EP.11 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.11</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="reaction">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=ln_5EqI2Ors" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Reaction EP.12">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/ln_5EqI2Ors/hqdefault.jpg" alt="Duang With You Reaction EP.12 thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">REACTION</span>
+          <div class="track-title">Duang With You Series EP.12</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+      </div>
+    </section>
+
+    <section class="related-group" data-related-category="side-story">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="เรื่องราวเสริม" data-en="SIDE STORY">SIDE STORY</h3>
+          <p class="related-group-description" data-th="เรื่องราวเสริม" data-en="Additional stories and related content">เรื่องราวเสริม</p>
+        </div>
+        <span class="related-group-count" data-th="6 วิดีโอ" data-en="6 VIDEOS">6 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+        <article class="soundtrack-item" data-category="side-story">
+          <a class="track-card-link" href="https://youtu.be/8swcxvnLVo4?si=K8DakX4NDHtK8Jip" target="_blank" rel="noopener noreferrer" aria-label="Watch ด้วงกับเธอ X DUMBLE">
+            <div class="track-artwork">
+              <img src="https://img.youtube.com/vi/8swcxvnLVo4/hqdefault.jpg" alt="ด้วงกับเธอ X DUMBLE thumbnail" loading="lazy">
+              <span class="track-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="track-information">
+              <span class="track-category">SIDE STORY</span>
+              <div class="track-title">ด้วงกับเธอ X DUMBLE</div>
+            </div>
+          </a>
+        </article>
+
+        <article class="soundtrack-item" data-category="side-story">
+          <a class="track-card-link" href="https://youtu.be/IMGNSquVKgk?si=xugvr_35s-vXC-mh" target="_blank" rel="noopener noreferrer" aria-label="Watch ด้วงกับเธอ X Gangnam Clinic">
+            <div class="track-artwork">
+              <img src="https://img.youtube.com/vi/IMGNSquVKgk/hqdefault.jpg" alt="ด้วงกับเธอ X Gangnam Clinic thumbnail" loading="lazy">
+              <span class="track-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="track-information">
+              <span class="track-category">SIDE STORY</span>
+              <div class="track-title">ด้วงกับเธอ X Gangnam Clinic</div>
+            </div>
+          </a>
+        </article>
+
+        <article class="soundtrack-item" data-category="side-story">
+          <a class="track-card-link" href="https://youtu.be/nM9-9aiKpZo?si=NMt6A_EWZN4XK8i7" target="_blank" rel="noopener noreferrer" aria-label="Watch ด้วงกับเธอ X Gangnam Clinic EP.2">
+            <div class="track-artwork">
+              <img src="https://img.youtube.com/vi/nM9-9aiKpZo/hqdefault.jpg" alt="ด้วงกับเธอ X Gangnam Clinic EP.2 thumbnail" loading="lazy">
+              <span class="track-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="track-information">
+              <span class="track-category">SIDE STORY</span>
+              <div class="track-title">ด้วงกับเธอ X Gangnam Clinic EP.2</div>
+            </div>
+          </a>
+        </article>
+
+        <article class="soundtrack-item" data-category="side-story">
+          <a class="track-card-link" href="https://youtu.be/uQRlhLneNhw?si=7GV_RYSzzeecyFAN" target="_blank" rel="noopener noreferrer" aria-label="Watch ด้วงกับเธอ X Gangnam Clinic EP.3">
+            <div class="track-artwork">
+              <img src="https://img.youtube.com/vi/uQRlhLneNhw/hqdefault.jpg" alt="ด้วงกับเธอ X Gangnam Clinic EP.3 thumbnail" loading="lazy">
+              <span class="track-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="track-information">
+              <span class="track-category">SIDE STORY</span>
+              <div class="track-title">ด้วงกับเธอ X Gangnam Clinic EP.3</div>
+            </div>
+          </a>
+        </article>
+
+        <article class="soundtrack-item" data-category="side-story">
+          <a class="track-card-link" href="https://youtu.be/j1FXwcEfgfY?si=B35WwtdSdG_1HHIJ" target="_blank" rel="noopener noreferrer" aria-label="Watch ด้วงกับเธอ X iQIYI">
+            <div class="track-artwork">
+              <img src="https://img.youtube.com/vi/j1FXwcEfgfY/hqdefault.jpg" alt="ด้วงกับเธอ X iQIYI thumbnail" loading="lazy">
+              <span class="track-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="track-information">
+              <span class="track-category">SIDE STORY</span>
+              <div class="track-title">ด้วงกับเธอ X iQIYI</div>
+            </div>
+          </a>
+        </article>
+
+        <article class="soundtrack-item" data-category="side-story">
+          <a class="track-card-link" href="https://youtu.be/59wzZBg59mU?si=wrwJQPZo4RQMvk11" target="_blank" rel="noopener noreferrer" aria-label="Watch ด้วงกับเธอ X SKIN EDITOR">
+            <div class="track-artwork">
+              <img src="https://img.youtube.com/vi/59wzZBg59mU/hqdefault.jpg" alt="ด้วงกับเธอ X SKIN EDITOR thumbnail" loading="lazy">
+              <span class="track-play" aria-hidden="true">▶</span>
+            </div>
+            <div class="track-information">
+              <span class="track-category">SIDE STORY</span>
+              <div class="track-title">ด้วงกับเธอ X SKIN EDITOR</div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="related-group" data-related-category="special">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="คอนเทนต์พิเศษ" data-en="SPECIAL CONTENT">SPECIAL CONTENT</h3>
+          <p class="related-group-description" data-th="มินิเกมและคอนเทนต์พิเศษ" data-en="Mini games and special content">มินิเกมและคอนเทนต์พิเศษ</p>
+        </div>
+        <span class="related-group-count" data-th="1 วิดีโอ" data-en="1 VIDEO">1 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+    <article class="soundtrack-item" data-category="special">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=Y073AFuAKi8" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You Mini Game Make a Move ขอจีบเธอ">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/Y073AFuAKi8/hqdefault.jpg" alt="Duang With You Mini Game Make a Move ขอจีบเธอ thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">MINI GAME</span>
+          <div class="track-title">Duang With You : Mini Game ‘Make a move ขอจีบเธอ’</div>
+          <div class="track-artist">มินิเกม “ขอจีบเธอ”</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+      </div>
+    </section>
+
+    <section class="related-group" data-related-category="event">
+      <div class="related-group-heading">
+        <div>
+          <h3 class="related-group-title" data-th="ไลฟ์" data-en="LIVE">LIVE</h3>
+          <p class="related-group-description" data-th="ไลฟ์และกิจกรรม" data-en="Live streams and events">ไลฟ์และกิจกรรม</p>
+        </div>
+        <span class="related-group-count" data-th="2 วิดีโอ" data-en="2 VIDEOS">2 วิดีโอ</span>
+      </div>
+
+      <div class="related-video-grid">
+    <article class="soundtrack-item" data-category="event">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=7LeixJHniDQ" target="_blank" rel="noopener noreferrer" aria-label="Watch Live Fitting Duang With You">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/7LeixJHniDQ/hqdefault.jpg" alt="Live Fitting Duang With You thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">LIVE</span>
+          <div class="track-title">Live! Fitting ซีรี่ย์ด้วงกับเธอ</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+
+    <article class="soundtrack-item" data-category="event">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=2hiqV65Oad0" target="_blank" rel="noopener noreferrer" aria-label="Watch Duang With You When We Met Press Conference">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/2hiqV65Oad0/hqdefault.jpg" alt="Duang With You When We Met Press Conference thumbnail" loading="lazy">
+          <span class="track-play" aria-hidden="true">▶</span>
+        </div>
+        <div class="track-information">
+          <span class="track-category">LIVE</span>
+          <div class="track-title">LIVE! Duang With You - When WE Met Press Conference</div>
+          <div class="track-artist">Mandee Channel</div>
+        </div>
+      </a>
+    </article>
+      </div>
+    </section>
+
+  </div>
+
+  <p class="related-empty" id="relatedEmpty" data-th="ยังไม่มีวิดีโอในหมวดนี้" data-en="No videos in this category yet.">ยังไม่มีวิดีโอในหมวดนี้</p>
+
+</div>
+
+</div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">TEETEEPOR <span>HOUSE</span></div>
+  <div class="footer-tagline">THE TEEPOR HUB</div>
+  <div class="footer-tagline">A HOME TO SUPPORT, A HUB TO DISCOVER</div>
+  <div class="copyright">© 2026 TEETEEPOR HOUSE. ALL RIGHTS RESERVED.</div>
+</footer>
+
+<script>
+const languageBtn = document.getElementById("languageBtn");
+const menuToggle = document.getElementById("menuToggle");
+const menuPanel = document.getElementById("menuPanel");
+
+const tabs = {
+  overview:document.getElementById("overviewTab"),
+  cast:document.getElementById("castTab"),
+  soundtrack:document.getElementById("soundtrackTab"),
+  related:document.getElementById("relatedTab")
+};
+
+const panels = {
+  overview:document.getElementById("overviewPanel"),
+  cast:document.getElementById("castPanel"),
+  soundtrack:document.getElementById("soundtrackPanel"),
+  related:document.getElementById("relatedPanel")
+};
+
+/* LANGUAGE */
+function setLanguage(language) {
+  const selected = language === "en" ? "en" : "th";
+
+  document.documentElement.lang = selected;
+
+  document.querySelectorAll("[data-th][data-en]").forEach(element => {
+    element.textContent = element.dataset[selected];
+  });
+
+  document.querySelectorAll("[data-th-aria-label][data-en-aria-label]").forEach(element => {
+    element.setAttribute("aria-label",element.dataset[selected + "AriaLabel"]);
+  });
+
+  languageBtn.textContent = selected === "th" ? "EN" : "TH";
+
+  menuToggle.setAttribute(
+    "aria-label",
+    selected === "th" ? "เปิดเมนู" : "Open menu"
+  );
+
+  try {
+    localStorage.setItem("teeteepor-language",selected);
+  } catch(error) {}
+}
+
+let savedLanguage = "th";
+
+try {
+  savedLanguage = localStorage.getItem("teeteepor-language") || "th";
+} catch(error) {}
+
+setLanguage(savedLanguage);
+
+languageBtn.addEventListener("click",() => {
+  setLanguage(document.documentElement.lang === "th" ? "en" : "th");
+});
+
+/* MENU */
+menuToggle.addEventListener("click",() => {
+  const isOpen = menuPanel.classList.toggle("open");
+
+  menuToggle.classList.toggle("active",isOpen);
+  menuToggle.setAttribute("aria-expanded",String(isOpen));
+});
+
+menuPanel.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click",() => {
+    menuPanel.classList.remove("open");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded","false");
+  });
+});
+
+document.addEventListener("click",event => {
+  if (
+    !menuPanel.contains(event.target) &&
+    !menuToggle.contains(event.target)
+  ) {
+    menuPanel.classList.remove("open");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded","false");
+  }
+});
+
+/* CONTENT TABS */
+function showTab(selectedTab) {
+  Object.keys(tabs).forEach(tab => {
+    const isActive = tab === selectedTab;
+
+    panels[tab].hidden = !isActive;
+    tabs[tab].classList.toggle("active",isActive);
+    tabs[tab].setAttribute("aria-selected",String(isActive));
+  });
+}
+
+Object.keys(tabs).forEach(tab => {
+  tabs[tab].addEventListener("click",() => showTab(tab));
+});
+
+/* RELATED VIDEO FILTERS */
+const relatedFilters = document.querySelectorAll(".related-filter");
+const relatedGroups = document.querySelectorAll(".related-group");
+const relatedEmpty = document.getElementById("relatedEmpty");
+
+relatedFilters.forEach(button => {
+  button.addEventListener("click",() => {
+    const selectedCategory = button.dataset.filter;
+    let visibleGroups = 0;
+
+    relatedFilters.forEach(filterButton => {
+      const isActive = filterButton === button;
+      filterButton.classList.toggle("active",isActive);
+      filterButton.setAttribute("aria-pressed",String(isActive));
+    });
+
+    relatedGroups.forEach(group => {
+      const shouldShow = selectedCategory === "all" ||
+        group.dataset.relatedCategory === selectedCategory;
+      group.hidden = !shouldShow;
+      if (shouldShow) visibleGroups++;
+    });
+
+    relatedEmpty.classList.toggle("show",visibleGroups === 0);
+  });
+});
+</script>
+
+</body>
+</html>

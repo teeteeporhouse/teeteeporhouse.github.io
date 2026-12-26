@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F7F5EF">
+<title>TEETEEPOR HOUSE | Friend Benefit</title>
+<meta name="description" content="A story of two close friends whose feelings may be more than friendship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#F7F5EF;
+  --white:#FFFFFF;
+  --ink:#344638;
+  --muted:#78816F;
+  --line:#E5E4D9;
+  --forest:#344638;
+  --olive:#78845A;
+  --gold:#E6B91E;
+  --denim:#526879;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:'IBM Plex Sans Thai',sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button {
+  font-family:inherit;
+}
+
+/* HEADER */
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#FAF9F7;
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid #DDE1D4;
+}
+
+.header-inner {
+  width:min(1280px,92%);
+  min-height:76px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo {
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:2px;
+  color:#292735;
+  white-space:nowrap;
+}
+
+.logo span {
+  color:#9688b5;
+}
+
+.header-actions {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.language-btn {
+  min-width:42px;
+  height:42px;
+  padding:0 12px;
+  border:1px solid #D9DDCF;
+  border-radius:30px;
+  background:#fff;
+  color:var(--forest);
+  font-size:12px;
+  cursor:pointer;
+}
+
+.menu-toggle {
+  width:42px;
+  height:42px;
+  border:1px solid #D9DDCF;
+  border-radius:50%;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:5px;
+  cursor:pointer;
+}
+
+.menu-toggle span {
+  display:block;
+  width:17px;
+  height:1.5px;
+  background:var(--forest);
+  border-radius:5px;
+  transition:.25s;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform:translateY(6.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity:0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform:translateY(-6.5px) rotate(-45deg);
+}
+
+.menu-panel {
+  position:absolute;
+  top:calc(100% + 10px);
+  right:4%;
+  width:min(260px,88vw);
+  padding:12px;
+  background:#fff;
+  border:1px solid #E2E4D9;
+  border-radius:15px;
+  box-shadow:0 12px 35px rgba(52,70,56,.13);
+  display:none;
+}
+
+.menu-panel.open {
+  display:block;
+}
+
+.menu-panel a {
+  display:block;
+  padding:11px 13px;
+  border-radius:9px;
+  color:var(--forest);
+  font-size:12px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.menu-panel a:hover {
+  background:#EEF1E8;
+}
+
+/* BACK LINK */
+.back-area {
+  width:min(1180px,90%);
+  margin:0 auto;
+  padding:20px 0 16px;
+  background:var(--paper);
+}
+
+.back-btn {
+  position:relative;
+  left:-10px;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:8px 16px;
+  border:1px solid #BFCBB5;
+  border-radius:30px;
+  background:#E5EBDD;
+  color:#40543B;
+  font-size:11px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.back-btn:hover {
+  background:#D6E1CC;
+  transform:translateX(-3px);
+}
+
+/* POSTER BANNER */
+.poster-banner {
+  width:100%;
+  position:relative;
+  overflow:hidden;
+  background:var(--forest);
+}
+
+.poster-banner img {
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  object-position:center;
+}
+
+/* SERIES INFORMATION */
+.series-info {
+  background:var(--forest);
+  color:var(--white);
+  padding:25px 0 30px;
+}
+
+.series-info-inner {
+  width:min(1180px,88%);
+  margin:auto;
+}
+
+.series-meta {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+
+.status {
+  display:inline-block;
+  padding:4px 12px;
+  border-radius:5px;
+  background:var(--gold);
+  color:var(--forest);
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.8px;
+}
+
+.series-category {
+  color:#D8DFD0;
+  font-size:12px;
+}
+
+.detail-title-en {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(29px,4vw,43px);
+  font-weight:600;
+  line-height:1.2;
+  color:#FFFFFF;
+  letter-spacing:.3px;
+}
+
+.detail-title-en .highlight {
+  color:var(--gold);
+}
+
+.detail-title-th {
+  margin-top:5px;
+  font-size:clamp(21px,3vw,29px);
+  font-weight:500;
+  line-height:1.5;
+  color:#FFFFFF;
+}
+
+.detail-title-th .highlight {
+  color:var(--gold);
+}
+
+.detail-title-th .separator {
+  color:#B8C2AC;
+  padding:0 3px;
+  font-weight:300;
+}
+
+.detail-description {
+  margin-top:12px;
+  color:#D9E0D2;
+  font-size:13px;
+  line-height:1.9;
+  max-width:760px;
+}
+
+/* TRAILER LINK */
+.trailer-area {
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  margin-top:22px;
+}
+
+.trailer-link {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:43px;
+  padding:10px 25px;
+  border:1px solid var(--gold);
+  border-radius:30px;
+  color:var(--gold);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  transition:.25s;
+}
+
+.trailer-link:hover {
+  background:var(--gold);
+  color:var(--forest);
+  transform:translateY(-2px);
+}
+
+/* NAVIGATION TABS */
+.content-tabs {
+  position:sticky;
+  top:76px;
+  z-index:50;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  background:#FFFFFF;
+  border-bottom:1px solid #E7E5DC;
+}
+
+.tab-button {
+  min-height:62px;
+  padding:12px 10px;
+  border:0;
+  border-bottom:4px solid transparent;
+  background:#FFFFFF;
+  color:#777482;
+  font-size:13px;
+  font-weight:400;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.tab-button.active {
+  color:var(--forest);
+  font-weight:600;
+  border-bottom-color:var(--olive);
+}
+
+/* MAIN CONTENT */
+.content-section {
+  background:var(--paper);
+  min-height:450px;
+  padding:45px 0 75px;
+}
+
+.container {
+  width:min(1180px,90%);
+  margin:auto;
+}
+
+.content-panel[hidden] {
+  display:none;
+}
+
+.section-kicker {
+  color:var(--olive);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.section-title {
+  margin-top:5px;
+  margin-bottom:22px;
+  color:var(--forest);
+  font-size:23px;
+  font-weight:500;
+}
+
+/* SYNOPSIS */
+.synopsis-text {
+  color:#4F574B;
+  font-size:clamp(13px,1.15vw,14px);
+  line-height:2;
+  overflow-wrap:break-word;
+  word-break:normal;
+  white-space:pre-line;
+}
+
+.synopsis-text .no-break {
+  white-space:nowrap;
+}
+
+.work-information {
+  margin-top:42px;
+}
+
+.info-card {
+  padding:24px 28px;
+  border:1px solid #E5E4D9;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.info-row {
+  display:grid;
+  grid-template-columns:155px minmax(0,1fr);
+  gap:20px;
+  padding:14px 0;
+  border-bottom:1px solid #ECECE3;
+}
+
+.info-row:last-child {
+  border-bottom:0;
+}
+
+.info-label {
+  color:var(--olive);
+  font-size:12px;
+}
+
+.info-value {
+  color:var(--forest);
+  font-size:13px;
+}
+
+/* OFFICIAL X ACCOUNT */
+.social-section {
+  margin-top:25px;
+  padding:22px 28px;
+  border:1px solid #E5E4D9;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.social-title {
+  color:var(--forest);
+  font-size:15px;
+  font-weight:500;
+  margin-bottom:12px;
+}
+
+.social-link {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  transition:color .2s;
+}
+
+.social-link:hover {
+  color:var(--olive);
+}
+
+.x-logo {
+  width:19px;
+  height:19px;
+  display:block;
+  flex:0 0 19px;
+  fill:currentColor;
+}
+
+.social-description {
+  margin-top:8px;
+  color:#78816F;
+  font-size:12px;
+  line-height:1.8;
+}
+
+/* CAST - HORIZONTAL SCROLL */
+.cast-heading {
+  margin-bottom:24px;
+}
+
+.cast-list {
+  display:flex;
+  align-items:stretch;
+  gap:14px;
+  width:100%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:4px 2px 16px;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:#BFCBB5 transparent;
+}
+
+.cast-list::-webkit-scrollbar {
+  height:5px;
+}
+
+.cast-list::-webkit-scrollbar-track {
+  background:transparent;
+}
+
+.cast-list::-webkit-scrollbar-thumb {
+  background:#BFCBB5;
+  border-radius:10px;
+}
+
+.cast-card {
+  flex:0 0 190px;
+  min-width:0;
+  min-height:195px;
+  padding:18px 13px;
+  border:1px solid #E5E4D9;
+  border-radius:15px;
+  background:#FFFFFF;
+  text-align:center;
+  scroll-snap-align:start;
+  transition:transform .25s,box-shadow .25s;
+}
+
+.cast-card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(52,70,56,.08);
+}
+
+.cast-avatar {
+  width:88px;
+  height:88px;
+  margin:0 auto 11px;
+  border-radius:50%;
+  background:#E9EDE2;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--olive);
+  font-size:10px;
+}
+
+.cast-name {
+  color:var(--forest);
+  font-size:12px;
+  font-weight:600;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+}
+
+.cast-role {
+  margin-top:5px;
+  color:#78816F;
+  font-size:11px;
+  line-height:1.7;
+}
+
+/* FOOTER */
+.footer {
+  padding:35px 0 22px;
+  background:var(--forest);
+  text-align:center;
+}
+
+.footer-logo {
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:2px;
+  color:var(--paper);
+}
+
+.footer-logo span {
+  color:inherit;
+}
+
+.footer-tagline {
+  margin-top:7px;
+  color:#D9DFD0;
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.copyright {
+  margin-top:20px;
+  color:#C0CBB8;
+  font-size:10px;
+}
+
+/* TABLET */
+@media(min-width:701px) and (max-width:1000px) {
+  .cast-card {
+    flex-basis:180px;
+  }
+}
+
+/* MOBILE */
+@media(max-width:700px) {
+  .header-inner {
+    min-height:64px;
+  }
+
+  .logo {
+    font-size:15px;
+    letter-spacing:1.3px;
+  }
+
+  .header-actions {
+    gap:8px;
+  }
+
+  .language-btn,
+  .menu-toggle {
+    height:39px;
+    min-width:39px;
+    width:39px;
+  }
+
+  .menu-toggle {
+    gap:4.5px;
+  }
+
+  .back-area {
+    padding:16px 0 13px;
+  }
+
+  .series-info {
+    padding:22px 0 25px;
+  }
+
+  .series-info-inner {
+    width:86%;
+  }
+
+  .detail-title-en {
+    font-size:clamp(27px,7.5vw,39px);
+  }
+
+  .detail-title-th {
+    font-size:clamp(20px,5.8vw,27px);
+  }
+
+  .detail-description {
+    font-size:12px;
+  }
+
+  .trailer-area {
+    margin-top:19px;
+  }
+
+  .content-tabs {
+    top:64px;
+  }
+
+  .tab-button {
+    min-height:57px;
+    font-size:12px;
+  }
+
+  .content-section {
+    padding:32px 0 55px;
+  }
+
+  .container {
+    width:90%;
+  }
+
+  .section-title {
+    font-size:21px;
+  }
+
+  .synopsis-text {
+    font-size:clamp(13px,3.5vw,14px);
+    line-height:2;
+  }
+
+  .info-card {
+    padding:15px 18px;
+  }
+
+  .info-row {
+    grid-template-columns:1fr;
+    gap:3px;
+    padding:12px 0;
+  }
+
+  .social-section {
+    margin-top:18px;
+    padding:18px;
+  }
+
+  .social-title {
+    font-size:14px;
+  }
+
+  .social-description {
+    font-size:11px;
+  }
+
+  /* COMPACT HORIZONTAL CAST CARDS */
+  .cast-list {
+    gap:11px;
+    padding:3px 2px 14px;
+  }
+
+  .cast-card {
+    flex-basis:165px;
+    min-height:185px;
+    padding:16px 11px;
+    border-radius:14px;
+  }
+
+  .cast-avatar {
+    width:78px;
+    height:78px;
+    margin-bottom:10px;
+  }
+
+  .cast-name {
+    font-size:11px;
+  }
+
+  .cast-role {
+    font-size:10px;
+  }
+}
+
+/* SMALL MOBILE */
+@media(max-width:380px) {
+  .header-inner {
+    width:92%;
+  }
+
+  .logo {
+    font-size:13px;
+    letter-spacing:1px;
+  }
+
+  .header-actions {
+    gap:6px;
+  }
+
+  .detail-title-en {
+    font-size:25px;
+  }
+
+  .detail-title-th {
+    font-size:19px;
+  }
+
+  .series-info-inner {
+    width:88%;
+  }
+
+  .cast-list {
+    gap:9px;
+  }
+
+  .cast-card {
+    flex-basis:150px;
+    min-height:175px;
+    padding:14px 9px;
+  }
+
+  .cast-avatar {
+    width:70px;
+    height:70px;
+    font-size:10px;
+  }
+
+  .cast-name {
+    font-size:11px;
+  }
+
+  .cast-role {
+    font-size:10px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="logo">
+      TEETEEPOR <span>HOUSE</span>
+    </a>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageBtn" type="button">EN</button>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="menu-panel" id="menuPanel">
+    <a href="../index.html"
+       data-th="หน้าแรก"
+       data-en="HOME">หน้าแรก</a>
+
+    <a href="../index.html#about"
+       data-th="เกี่ยวกับ TEETEEPOR"
+       data-en="ABOUT TEETEEPOR">เกี่ยวกับ TEETEEPOR</a>
+
+    <a href="../index.html#profile"
+       data-th="ทำความรู้จัก TEETEEPOR"
+       data-en="OUR PROFILES">ทำความรู้จัก TEETEEPOR</a>
+
+    <a href="../index.html#journey"
+       data-th="เส้นทางผลงาน"
+       data-en="OUR JOURNEY">เส้นทางผลงาน</a>
+
+    <a href="../index.html#schedule"
+       data-th="ตารางงาน"
+       data-en="SCHEDULE">ตารางงาน</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- BACK LINK -->
+<div class="back-area">
+  <a href="../index.html#journey" class="back-btn">
+    ←
+    <span
+      data-th="กลับไปเส้นทางผลงาน"
+      data-en="BACK TO THE JOURNEY"
+    >กลับไปเส้นทางผลงาน</span>
+  </a>
+</div>
+
+<!-- POSTER BANNER -->
+<section class="poster-banner">
+  <img
+    src="../../images/series/friend-benefit-banner.jpg"
+    alt="Friend Benefit"
+  >
+</section>
+
+<!-- SERIES INFORMATION -->
+<section class="series-info">
+  <div class="series-info-inner">
+
+    <div class="series-meta">
+      <span
+        class="status"
+        data-th="เร็ว ๆ นี้"
+        data-en="COMING SOON"
+      >เร็ว ๆ นี้</span>
+
+      <span
+        class="series-category"
+        data-th="DOMUNDI ORIGINAL SERIES"
+        data-en="DOMUNDI ORIGINAL SERIES"
+      >DOMUNDI ORIGINAL SERIES</span>
+    </div>
+
+    <div class="detail-title-en">
+      <span>FRIEND </span><span class="highlight">BENEFIT</span>
+    </div>
+
+    <h1 class="detail-title-th">
+      <span>สนิท</span><span class="separator"> | </span><span class="highlight">แค่</span><span class="separator"> | </span><span>เพื่อน</span>
+    </h1>
+
+    <p
+      class="detail-description"
+      data-th="เรื่องราวของสองเพื่อนสนิท ที่อาจมีความรู้สึกมากกว่าคำว่าเพื่อน"
+      data-en="A story of two close friends whose feelings may be more than friendship."
+    >เรื่องราวของสองเพื่อนสนิท ที่อาจมีความรู้สึกมากกว่าคำว่าเพื่อน</p>
+
+    <!-- TRAILER LINK -->
+    <div class="trailer-area">
+      <a
+        href="https://youtu.be/aJejhMHLKDk?si=U-zj-bczRUV2HtIg"
+        class="trailer-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-th="รับชมตัวอย่างซีรีส์"
+        data-en="WATCH THE TRAILER"
+      >รับชมตัวอย่างซีรีส์</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- NAVIGATION TABS -->
+<nav class="content-tabs" aria-label="Series information tabs">
+
+  <button
+    class="tab-button active"
+    id="overviewTab"
+    type="button"
+    aria-selected="true"
+    aria-controls="overviewPanel"
+    data-th="ภาพรวม"
+    data-en="Overview"
+  >ภาพรวม</button>
+
+  <button
+    class="tab-button"
+    id="castTab"
+    type="button"
+    aria-selected="false"
+    aria-controls="castPanel"
+    data-th="นักแสดง"
+    data-en="Cast & Characters"
+  >นักแสดง</button>
+
+</nav>
+
+<!-- CONTENT -->
+<section class="content-section">
+  <div class="container">
+
+    <!-- OVERVIEW -->
+    <div class="content-panel" id="overviewPanel">
+
+      <div class="section-kicker">SYNOPSIS</div>
+
+      <h2
+        class="section-title"
+        data-th="เรื่องย่อ"
+        data-en="Synopsis"
+      >เรื่องย่อ</h2>
+
+      <p
+        class="synopsis-text"
+        data-th="จ๋ายและปิ๊ก สองเพื่อนสนิทที่อยู่เคียงข้างกันมาอย่างยาวนาน ความผูกพันทำให้ทั้งคู่กลายเป็นส่วนสำคัญในชีวิตของกันและกัน จ๋ายมักสร้างเรื่องวุ่นวาย โดยมีปิ๊กคอยอยู่ข้าง ๆ และช่วยจัดการให้เสมอ&#10;&#10;แต่เมื่อความใกล้ชิดค่อย ๆ เปลี่ยนไป ความรู้สึกที่ไม่เคยเอ่ยออกมาก็เริ่มชัดเจนขึ้น เมื่อคำว่า “เพื่อน” อาจไม่เพียงพออีกต่อไป ความสัมพันธ์ครั้งนี้จะลงเอยอย่างไร?"
+        data-en="Jai and Pik have been close friends for a long time, becoming an important part of each other's lives. Jai often gets himself into trouble, while Pik is always by his side, helping him sort things out.&#10;&#10;But as their relationship begins to change, the feelings they've never spoken about slowly come to light. When being “just friends” may no longer be enough, how will their story unfold?"
+      >จ๋ายและปิ๊ก สองเพื่อนสนิทที่อยู่เคียงข้างกันมาอย่างยาวนาน ความผูกพันทำให้ทั้งคู่กลายเป็นส่วนสำคัญในชีวิตของกันและกัน จ๋ายมักสร้างเรื่องวุ่นวาย โดยมีปิ๊กคอยอยู่ข้าง ๆ และช่วยจัดการให้เสมอ
+
+      แต่เมื่อความใกล้ชิดค่อย ๆ เปลี่ยนไป ความรู้สึกที่ไม่เคยเอ่ยออกมาก็เริ่มชัดเจนขึ้น เมื่อคำว่า “เพื่อน” อาจไม่เพียงพออีกต่อไป ความสัมพันธ์ครั้งนี้จะลงเอยอย่างไร?</p>
+
+      <div class="work-information">
+
+        <div class="section-kicker">SERIES INFORMATION</div>
+
+        <h2
+          class="section-title"
+          data-th="รายละเอียดผลงาน"
+          data-en="Series Information"
+        >รายละเอียดผลงาน</h2>
+
+        <div class="info-card">
+
+          <div class="info-row">
+            <div
+              class="info-label"
+              data-th="ชื่อเรื่อง"
+              data-en="TITLE"
+            >ชื่อเรื่อง</div>
+
+            <div
+              class="info-value"
+              data-th="สนิทแค่เพื่อน | Friend Benefit"
+              data-en="Friend Benefit"
+            >สนิทแค่เพื่อน | Friend Benefit</div>
+          </div>
+
+          <div class="info-row">
+            <div
+              class="info-label"
+              data-th="ประเภท"
+              data-en="CATEGORY"
+            >ประเภท</div>
+
+            <div
+              class="info-value"
+              data-th="โรแมนติกคอมเมดี้ / ดราม่า"
+              data-en="ROMANTIC COMEDY / DRAMA"
+            >โรแมนติกคอมเมดี้ / ดราม่า</div>
+          </div>
+
+          <div class="info-row">
+            <div
+              class="info-label"
+              data-th="กำหนดฉาย"
+              data-en="RELEASE SCHEDULE"
+            >กำหนดฉาย</div>
+
+            <div
+              class="info-value"
+              data-th="เร็ว ๆ นี้"
+              data-en="Coming Soon"
+            >เร็ว ๆ นี้</div>
+          </div>
+
+          <div class="info-row">
+            <div
+              class="info-label"
+              data-th="นักแสดง"
+              data-en="CAST"
+            >นักแสดง</div>
+
+            <div
+              class="info-value"
+              data-th="ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ และ ป๋อ ศุภการ จิรโชติกุล"
+              data-en="TeeTee Wanpichit Nimitparkpoom &amp; Por Suppakarn Jirachotikul"
+            >ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ และ ป๋อ ศุภการ จิรโชติกุล</div>
+          </div>
+
+        </div>
+
+        <!-- OFFICIAL X ACCOUNT -->
+        <div class="social-section">
+
+          <h3
+            class="social-title"
+            data-th="ติดตามข่าวสาร FRIEND BENEFIT"
+            data-en="FOLLOW FRIEND BENEFIT"
+          >ติดตามข่าวสาร FRIEND BENEFIT</h3>
+
+          <a
+            href="https://x.com/friendbenefitth?s=11"
+            class="social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Official X account of Friend Benefit"
+          >
+            <svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.56L5.43 22H2.3l7.25-8.29L1.8 2h6.4l4.43 6.97L18.9 2Zm-1.1 17.9h1.73L7.27 3.99H5.41L17.8 19.9Z"/>
+            </svg>
+            <span>@friendbenefitth</span>
+          </a>
+
+          <p
+            class="social-description"
+            data-th="ติดตามข่าวสารและความเคลื่อนไหวของซีรีส์ได้ที่บัญชี X อย่างเป็นทางการ"
+            data-en="Follow the official X account for the latest series news and updates."
+          >ติดตามข่าวสารและความเคลื่อนไหวของซีรีส์ได้ที่บัญชี X อย่างเป็นทางการ</p>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CAST -->
+    <div class="content-panel" id="castPanel" hidden>
+
+      <div class="cast-heading">
+        <div class="section-kicker">CAST &amp; CHARACTERS</div>
+
+        <h2
+          class="section-title"
+          data-th="นักแสดงและบทบาท"
+          data-en="Cast & Characters"
+        >นักแสดงและบทบาท</h2>
+      </div>
+
+      <div class="cast-list">
+
+        <!-- TEETEE -->
+        <div class="cast-card">
+          <div class="cast-avatar">TEETEE</div>
+
+          <div
+            class="cast-name"
+            data-th="ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ"
+            data-en="TeeTee Wanpichit Nimitparkpoom"
+          >ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ</div>
+
+          <div
+            class="cast-role"
+            data-th="รับบท จ๋าย"
+            data-en="As Jai"
+          >รับบท จ๋าย</div>
+        </div>
+
+        <!-- POR -->
+        <div class="cast-card">
+          <div class="cast-avatar">POR</div>
+
+          <div
+            class="cast-name"
+            data-th="ป๋อ ศุภการ จิรโชติกุล"
+            data-en="Por Suppakarn Jirachotikul"
+          >ป๋อ ศุภการ จิรโชติกุล</div>
+
+          <div
+            class="cast-role"
+            data-th="รับบท ปิ๊ก"
+            data-en="As Pik"
+          >รับบท ปิ๊ก</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-logo">TEETEEPOR <span>HOUSE</span></div>
+  <div class="footer-tagline">THE TEEPOR HUB</div>
+  <div class="footer-tagline">A HOME TO SUPPORT, A HUB TO DISCOVER</div>
+  <div class="copyright">© 2026 TEETEEPOR HOUSE. ALL RIGHTS RESERVED.</div>
+</footer>
+
+<script>
+const languageBtn = document.getElementById("languageBtn");
+const menuToggle = document.getElementById("menuToggle");
+const menuPanel = document.getElementById("menuPanel");
+
+const overviewTab = document.getElementById("overviewTab");
+const castTab = document.getElementById("castTab");
+
+const overviewPanel = document.getElementById("overviewPanel");
+const castPanel = document.getElementById("castPanel");
+
+/* LANGUAGE */
+function setLanguage(language) {
+  const selected = language === "en" ? "en" : "th";
+
+  document.documentElement.lang = selected;
+
+  document.querySelectorAll("[data-th][data-en]").forEach(element => {
+    element.textContent = element.dataset[selected];
+  });
+
+  languageBtn.textContent = selected === "th" ? "EN" : "TH";
+
+  menuToggle.setAttribute(
+    "aria-label",
+    selected === "th" ? "เปิดเมนู" : "Open menu"
+  );
+
+  try {
+    localStorage.setItem("teeteepor-language", selected);
+  } catch(error) {}
+}
+
+let savedLanguage = "th";
+
+try {
+  savedLanguage = localStorage.getItem("teeteepor-language") || "th";
+} catch(error) {}
+
+setLanguage(savedLanguage);
+
+languageBtn.addEventListener("click", () => {
+  setLanguage(document.documentElement.lang === "th" ? "en" : "th");
+});
+
+/* MENU */
+menuToggle.addEventListener("click", () => {
+  const isOpen = menuPanel.classList.toggle("open");
+
+  menuToggle.classList.toggle("active", isOpen);
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+menuPanel.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    menuPanel.classList.remove("open");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+document.addEventListener("click", event => {
+  if (
+    !menuPanel.contains(event.target) &&
+    !menuToggle.contains(event.target)
+  ) {
+    menuPanel.classList.remove("open");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
+});
+
+/* CONTENT TABS */
+function showTab(tab) {
+  const showOverview = tab === "overview";
+
+  overviewPanel.hidden = !showOverview;
+  castPanel.hidden = showOverview;
+
+  overviewTab.classList.toggle("active", showOverview);
+  castTab.classList.toggle("active", !showOverview);
+
+  overviewTab.setAttribute("aria-selected", String(showOverview));
+  castTab.setAttribute("aria-selected", String(!showOverview));
+}
+
+overviewTab.addEventListener("click", () => {
+  showTab("overview");
+});
+
+castTab.addEventListener("click", () => {
+  showTab("cast");
+});
+</script>
+
+</body>
+</html>

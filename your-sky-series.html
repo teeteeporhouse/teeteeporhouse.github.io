@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#DCEAF3">
+<meta name="description" content="เรื่องราวความรักของที่รักและหมื่นฟ้า จากความสัมพันธ์หลอก ๆ ที่เริ่มต้นขึ้นเพื่อหลีกเลี่ยงคนที่มาตามจีบ สู่ความรู้สึกจริงที่ค่อย ๆ เติบโต">
+<meta property="og:description" content="เรื่องราวความรักของที่รักและหมื่นฟ้า จากความสัมพันธ์หลอก ๆ ที่เริ่มต้นขึ้นเพื่อหลีกเลี่ยงคนที่มาตามจีบ สู่ความรู้สึกจริงที่ค่อย ๆ เติบโต">
+<title>TEETEEPOR HOUSE | Your Sky</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#F4F8FB;
+  --white:#FFFFFF;
+  --ink:#426E91;
+  --muted:#75899A;
+  --line:#DCE8F0;
+  --forest:#426E91;
+  --olive:#6F9FC2;
+  --gold:#E8DDBB;
+  --denim:#527B9B;
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'IBM Plex Sans Thai',sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+}
+
+a { color:inherit; text-decoration:none; }
+button { font-family:inherit; }
+
+/* HEADER */
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#FAF9F7;
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid #DCE8F0;
+}
+
+.header-inner {
+  width:min(1280px,92%);
+  min-height:76px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo {
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:2px;
+  color:#292735;
+  white-space:nowrap;
+}
+
+.logo span { color:#9688b5; }
+
+.header-actions { display:flex; align-items:center; gap:10px; }
+
+.language-btn {
+  min-width:42px;
+  height:42px;
+  padding:0 12px;
+  border:1px solid #C8DCEB;
+  border-radius:30px;
+  background:#fff;
+  color:var(--forest);
+  font-size:12px;
+  cursor:pointer;
+}
+
+.menu-toggle {
+  width:42px;
+  height:42px;
+  border:1px solid #C8DCEB;
+  border-radius:50%;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:5px;
+  cursor:pointer;
+}
+
+.menu-toggle span {
+  display:block;
+  width:17px;
+  height:1.5px;
+  background:var(--forest);
+  border-radius:5px;
+  transition:.25s;
+}
+
+.menu-toggle.active span:nth-child(1) { transform:translateY(6.5px) rotate(45deg); }
+.menu-toggle.active span:nth-child(2) { opacity:0; }
+.menu-toggle.active span:nth-child(3) { transform:translateY(-6.5px) rotate(-45deg); }
+
+.menu-panel {
+  position:absolute;
+  top:calc(100% + 10px);
+  right:4%;
+  width:min(260px,88vw);
+  padding:12px;
+  background:#fff;
+  border:1px solid #DCE8F0;
+  border-radius:15px;
+  box-shadow:0 12px 35px rgba(49,94,96,.13);
+  display:none;
+}
+
+.menu-panel.open { display:block; }
+
+.menu-panel a {
+  display:block;
+  padding:11px 13px;
+  border-radius:9px;
+  color:var(--forest);
+  font-size:12px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.menu-panel a:hover { background:#EDF4F8; }
+
+/* BACK LINK */
+.back-area {
+  width:min(1180px,90%);
+  margin:0 auto;
+  padding:20px 0 16px;
+  background:var(--paper);
+}
+
+.back-btn {
+  position:relative;
+  left:-10px;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:8px 16px;
+  border:1px solid #B8D0E1;
+  border-radius:30px;
+  background:#E4EFF6;
+  color:#426E91;
+  font-size:11px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.back-btn:hover { background:#D6E7F2; transform:translateX(-3px); }
+
+/* POSTER BANNER */
+.poster-banner {
+  width:100%;
+  position:relative;
+  overflow:hidden;
+  background:var(--forest);
+}
+
+.poster-banner img {
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  object-position:center;
+}
+
+/* SERIES INFORMATION */
+.series-info {
+  background:var(--forest);
+  color:var(--white);
+  padding:25px 0 30px;
+}
+
+.series-info-inner {
+  width:min(1180px,88%);
+  margin:auto;
+}
+
+.series-meta {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+
+.status {
+  display:inline-block;
+  padding:4px 12px;
+  border-radius:5px;
+  background:var(--gold);
+  color:var(--forest);
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.8px;
+}
+
+.series-category { color:#D2E1EA; font-size:12px; }
+
+.detail-title-en {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(29px,4vw,43px);
+  font-weight:600;
+  line-height:1.2;
+  color:#FFFFFF;
+  letter-spacing:.3px;
+}
+
+.detail-title-en .highlight { color:#E8DDBB; }
+
+.detail-title-th {
+  margin-top:5px;
+  font-size:clamp(21px,3vw,29px);
+  font-weight:500;
+  line-height:1.5;
+  color:#FFFFFF;
+}
+
+.detail-description {
+  margin-top:12px;
+  color:#D2E1EA;
+  font-size:13px;
+  line-height:1.9;
+  max-width:760px;
+}
+
+/* WATCH SERIES BUTTON */
+.watch-area {
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  margin-top:22px;
+}
+
+.watch-link {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:43px;
+  padding:10px 25px;
+  border:1px solid var(--gold);
+  border-radius:30px;
+  color:var(--gold);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  transition:background .25s,color .25s,transform .25s;
+}
+
+.watch-link:hover {
+  background:var(--gold);
+  color:var(--forest);
+  transform:translateY(-2px);
+}
+
+/* OFFICIAL X ACCOUNT */
+.social-section {
+  margin-top:25px;
+  padding:22px 28px;
+  border:1px solid #DCE8F0;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.social-title {
+  color:var(--forest);
+  font-size:15px;
+  font-weight:500;
+  margin-bottom:12px;
+}
+
+.social-link {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  transition:color .2s;
+}
+
+.social-link:hover { color:var(--olive); }
+
+.social-link .x-logo {
+  width:19px;
+  height:19px;
+  display:block;
+  flex:0 0 19px;
+  fill:currentColor;
+}
+
+.social-description {
+  margin-top:8px;
+  color:#75899A;
+  font-size:12px;
+  line-height:1.8;
+}
+
+/* NAVIGATION TABS */
+.content-tabs {
+  position:sticky;
+  top:76px;
+  z-index:50;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  background:#FFFFFF;
+  border-bottom:1px solid #DCE8F0;
+}
+
+.tab-button {
+  position:relative;
+  min-width:0;
+  min-height:62px;
+  padding:12px 10px;
+  border:0;
+  border-bottom:4px solid transparent;
+  background:#FFFFFF;
+  color:#777482;
+  font-size:13px;
+  font-weight:400;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.tab-button:hover { background:#F8FAF9; color:var(--forest); }
+
+.tab-button.active {
+  color:var(--forest);
+  font-weight:600;
+  border-bottom-color:var(--olive);
+}
+
+/* MAIN CONTENT */
+.content-section {
+  background:var(--paper);
+  min-height:450px;
+  padding:45px 0 75px;
+}
+
+.container { width:min(1180px,90%); margin:auto; }
+.content-panel[hidden] { display:none; }
+
+.section-kicker {
+  color:var(--olive);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.section-title {
+  margin-top:5px;
+  margin-bottom:22px;
+  color:var(--forest);
+  font-size:23px;
+  font-weight:500;
+}
+
+/* SYNOPSIS */
+.synopsis-text {
+  color:#506B81;
+  font-size:clamp(13px,1.15vw,14px);
+  line-height:2;
+  overflow-wrap:break-word;
+  word-break:normal;
+  white-space:pre-line;
+}
+
+.work-information { margin-top:42px; }
+
+.info-card {
+  padding:24px 28px;
+  border:1px solid #DCE8F0;
+  border-radius:14px;
+  background:#FFFFFF;
+}
+
+.info-row {
+  display:grid;
+  grid-template-columns:155px minmax(0,1fr);
+  gap:20px;
+  padding:14px 0;
+  border-bottom:1px solid #E5EEF5;
+}
+
+.info-row:last-child { border-bottom:0; }
+.info-label { color:var(--olive); font-size:12px; }
+.info-value { color:var(--forest); font-size:13px; }
+
+/* CAST & CHARACTERS */
+.cast-heading { margin-bottom:24px; }
+
+.cast-list {
+  display:flex;
+  align-items:stretch;
+  gap:16px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:4px 2px 16px;
+  scroll-behavior:smooth;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:#B8D0E1 transparent;
+}
+
+.cast-list::-webkit-scrollbar { height:6px; }
+.cast-list::-webkit-scrollbar-track { background:transparent; }
+.cast-list::-webkit-scrollbar-thumb { background:#B8D0E1; border-radius:10px; }
+
+.cast-card {
+  flex:0 0 190px;
+  min-width:190px;
+  min-height:215px;
+  padding:20px 13px 18px;
+  border:1px solid #DCE8F0;
+  border-radius:18px;
+  background:#FFFFFF;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  scroll-snap-align:start;
+  transition:transform .25s,box-shadow .25s;
+}
+
+.cast-card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px rgba(49,94,96,.08);
+}
+
+.cast-avatar {
+  width:96px;
+  height:96px;
+  flex:0 0 auto;
+  margin:0 auto 13px;
+  border-radius:50%;
+  background:#E4EFF6;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--olive);
+  font-family:'Playfair Display',serif;
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+.cast-name {
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+}
+
+.cast-role {
+  margin-top:5px;
+  color:#75899A;
+  font-size:11px;
+  line-height:1.7;
+}
+
+/* MEDIA GALLERY */
+.related-heading { margin-bottom:25px; }
+
+.related-intro {
+  margin-top:-10px;
+  margin-bottom:25px;
+  color:#75899A;
+  font-size:13px;
+  line-height:1.9;
+}
+
+.gallery-heading {
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:15px;
+  margin:30px 0 18px;
+}
+
+.gallery-heading h3 { color:var(--forest); font-size:16px; font-weight:600; }
+.gallery-count { color:var(--muted); font-size:11px; white-space:nowrap; }
+
+.soundtrack-list {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px 16px;
+}
+
+.soundtrack-item {
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+}
+
+.track-card-link { display:block; min-width:0; color:inherit; }
+
+.track-artwork {
+  position:relative;
+  width:100%;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  border-radius:9px;
+  background:#E4EFF6;
+  isolation:isolate;
+}
+
+.track-artwork img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .35s ease;
+}
+
+.track-card-link:hover .track-artwork img { transform:scale(1.045); }
+.track-play { display:none; }
+
+.track-information { min-width:0; padding:10px 1px 0; }
+
+.track-category {
+  display:inline-block;
+  margin-bottom:6px;
+  padding:3px 8px;
+  border-radius:3px;
+  background:#E4EFF6;
+  color:#527B9B;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.1px;
+  line-height:1.5;
+}
+
+.track-title {
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
+.track-artist {
+  margin-top:3px;
+  color:#75899A;
+  font-size:10px;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
+.media-date { display:block; margin-top:4px; color:#75899A; font-size:10px; }
+
+/* RELATED VIDEO FILTERS */
+.related-filters {
+  display:flex;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:10px;
+  margin:0 0 30px;
+  max-width:100%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  white-space:nowrap;
+  padding:2px 2px 10px;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:#B8D0E1 transparent;
+}
+
+.related-filters::-webkit-scrollbar { height:5px; }
+.related-filters::-webkit-scrollbar-track { background:transparent; }
+.related-filters::-webkit-scrollbar-thumb { background:#B8D0E1; border-radius:10px; }
+
+.related-filter {
+  flex:0 0 auto;
+  min-width:88px;
+  padding:9px 20px;
+  border:1px solid #B8D0E1;
+  border-radius:30px;
+  background:#FFFFFF;
+  color:var(--forest);
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:1.2px;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+
+.related-filter:hover { border-color:var(--forest); background:#EDF4F8; transform:translateY(-1px); }
+
+.related-filter.active {
+  border-color:var(--forest);
+  background:var(--forest);
+  color:#FFFFFF;
+}
+
+.related-filter:focus-visible { outline:2px solid var(--olive); outline-offset:3px; }
+
+/* RELATED VIDEO */
+.related-video-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px 16px;
+}
+
+.related-video { width:100%; min-width:0; }
+
+.related-video-frame {
+  position:relative;
+  width:100%;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  border-radius:9px;
+  background:#E4EFF6;
+}
+
+.related-video-thumbnail {
+  position:relative;
+  display:block;
+  width:100%;
+  height:100%;
+  padding:0;
+  overflow:hidden;
+  border:0;
+  background:#E4EFF6;
+  cursor:pointer;
+}
+
+.related-video-thumbnail img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .35s ease;
+}
+
+.related-video-thumbnail:hover img { transform:scale(1.045); }
+
+/* REMOVE PLAY TRIANGLE */
+.related-video-play { display:none !important; }
+
+.related-video-frame iframe { display:block; width:100%; height:100%; border:0; }
+
+.related-video-title {
+  margin-top:10px;
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+}
+
+.related-video-source { margin-top:4px; color:var(--muted); font-size:10px; }
+
+.related-group { margin-top:32px; }
+.related-group:first-of-type { margin-top:0; }
+.related-group .gallery-heading { margin:30px 0 18px; }
+.related-group > .gallery-heading:first-child { margin-top:0; }
+.related-group[hidden] { display:none; }
+
+/* FOOTER */
+.footer { padding:35px 0 22px; background:var(--forest); text-align:center; }
+
+.footer-logo {
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:2px;
+  color:var(--paper);
+}
+
+.footer-logo span { color:inherit; }
+.footer-tagline { margin-top:7px; color:#D2E1EA; font-size:10px; letter-spacing:2px; }
+.copyright { margin-top:20px; color:#D2E1EA; font-size:10px; }
+
+/* TABLET */
+@media(min-width:701px) and (max-width:1000px) {
+  .container { width:90%; }
+  .cast-card { flex-basis:180px; min-width:180px; }
+  .soundtrack-list,.related-video-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:21px 14px; }
+  .track-title { font-size:12px; }
+  .track-artist { font-size:10px; }
+}
+
+/* MOBILE */
+@media(max-width:700px) {
+  .header-inner { min-height:64px; }
+  .logo { font-size:15px; letter-spacing:1.3px; }
+  .header-actions { gap:8px; }
+
+  .language-btn,.menu-toggle {
+    height:39px;
+    min-width:39px;
+    width:39px;
+  }
+
+  .menu-toggle { gap:4.5px; }
+  .back-area { padding:16px 0 13px; }
+  .series-info { padding:22px 0 25px; }
+  .series-info-inner { width:86%; }
+  .detail-title-en { font-size:clamp(27px,7.5vw,39px); }
+  .detail-title-th { font-size:clamp(20px,5.8vw,27px); }
+  .detail-description { font-size:12px; }
+  .watch-area { margin-top:19px; }
+
+  .watch-link { min-height:41px; padding:9px 22px; font-size:10px; }
+  .social-section { margin-top:18px; padding:18px; }
+  .social-title { font-size:14px; }
+  .social-description { font-size:11px; }
+  .content-tabs { top:64px; }
+
+  .tab-button {
+    min-height:58px;
+    padding:10px 5px;
+    font-size:11px;
+    line-height:1.5;
+  }
+
+  .content-section { padding:32px 0 55px; }
+  .container { width:90%; }
+  .section-title { font-size:21px; }
+
+  .synopsis-text { font-size:clamp(13px,3.5vw,14px); line-height:2; }
+  .info-card { padding:15px 18px; }
+
+  .info-row { grid-template-columns:1fr; gap:3px; padding:12px 0; }
+  .cast-list { gap:12px; }
+
+  .cast-card {
+    flex:0 0 155px;
+    min-width:155px;
+    min-height:195px;
+    padding:17px 10px;
+    border-radius:16px;
+  }
+
+  .cast-avatar { width:78px; height:78px; margin-bottom:11px; font-size:10px; }
+  .cast-name { font-size:11px; }
+  .cast-role { font-size:10px; }
+
+  .gallery-heading { align-items:flex-start; flex-direction:row; gap:10px; }
+
+  .soundtrack-list,.related-video-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px 12px;
+  }
+
+  .track-artwork,.related-video-frame { border-radius:8px; }
+  .track-information { padding:8px 1px 0; }
+
+  .track-category {
+    margin-bottom:5px;
+    padding:3px 7px;
+    font-size:8px;
+  }
+
+  .track-title { font-size:11px; line-height:1.55; }
+  .track-artist { font-size:9px; }
+  .related-filters { gap:8px; margin-bottom:25px; }
+
+  .related-filter { flex:0 0 auto; min-width:0; padding:8px 17px; font-size:9px; }
+  .related-video-title { margin-top:8px; font-size:11px; }
+  .related-group .gallery-heading { margin-top:25px; }
+  .gallery-count { font-size:10px; }
+}
+
+/* SMALL MOBILE */
+@media(max-width:380px) {
+  .header-inner { width:92%; }
+  .logo { font-size:13px; letter-spacing:1px; }
+  .header-actions { gap:6px; }
+  .detail-title-en { font-size:25px; }
+  .detail-title-th { font-size:19px; }
+  .watch-link { padding:9px 19px; font-size:9px; }
+  .series-info-inner { width:88%; }
+  .content-tabs { top:64px; }
+
+  .tab-button { min-height:55px; padding:8px 3px; font-size:9px; }
+  .cast-list { gap:10px; }
+
+  .cast-card {
+    flex-basis:145px;
+    min-width:145px;
+    min-height:185px;
+    padding:15px 8px;
+  }
+
+  .cast-avatar { width:70px; height:70px; font-size:9px; }
+  .cast-name { font-size:10px; }
+  .cast-role { font-size:10px; }
+  .soundtrack-list { gap:16px 9px; }
+  .related-filters { gap:6px; }
+  .related-filter { flex:0 0 auto; padding:8px 13px; font-size:8px; }
+  .related-video-grid { gap:16px 9px; }
+  .track-title { font-size:10px; }
+  .track-artist { font-size:9px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="logo">
+      TEETEEPOR <span>HOUSE</span>
+    </a>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageBtn" type="button">EN</button>
+
+      <button class="menu-toggle" id="menuToggle" type="button"
+        aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="menu-panel" id="menuPanel">
+    <a href="../index.html" data-th="หน้าแรก" data-en="HOME">หน้าแรก</a>
+    <a href="../index.html#about" data-th="เกี่ยวกับ TEETEEPOR" data-en="ABOUT TEETEEPOR">เกี่ยวกับ TEETEEPOR</a>
+    <a href="../index.html#profile" data-th="ทำความรู้จัก TEETEEPOR" data-en="OUR PROFILES">ทำความรู้จัก TEETEEPOR</a>
+    <a href="../index.html#journey" data-th="เส้นทางผลงาน" data-en="OUR JOURNEY">เส้นทางผลงาน</a>
+    <a href="../index.html#schedule" data-th="ตารางงาน" data-en="SCHEDULE">ตารางงาน</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="back-area">
+  <a href="../index.html#journey" class="back-btn">
+    ←
+    <span data-th="กลับไปเส้นทางผลงาน" data-en="BACK TO THE JOURNEY">กลับไปเส้นทางผลงาน</span>
+  </a>
+</div>
+
+<section class="poster-banner">
+  <img
+    src="../../images/series/your-sky-banner.jpg"
+    alt="Your Sky"
+    loading="eager"
+    fetchpriority="high"
+  >
+</section>
+
+<section class="series-info">
+  <div class="series-info-inner">
+
+    <div class="series-meta">
+      <span class="status" data-th="จบแล้ว" data-en="COMPLETED">จบแล้ว</span>
+      <span class="series-category" data-th="2024 • 12 ตอน" data-en="2024 • 12 EPISODES">2024 • 12 ตอน</span>
+    </div>
+
+    <div class="detail-title-en">YOUR SKY</div>
+    <h1 class="detail-title-th">กี่หมื่นฟ้า</h1>
+
+    <p class="detail-description"
+      data-th="เรื่องราวของที่รัก นักศึกษาหนุ่มที่ไม่กล้าปฏิเสธใคร จนได้พบกับหมื่นฟ้า รุ่นพี่สุดฮอตที่เข้ามาช่วยเหลือด้วยการแกล้งเป็นแฟน ความสัมพันธ์ที่เริ่มต้นจากคำโกหกจึงค่อย ๆ เปลี่ยนเป็นความรัก"
+      data-en="Teerak, a university student who struggles to say no, meets Muenfah, a popular senior who pretends to be his boyfriend to help him out. What begins as a fake relationship gradually turns into something real.">
+      เรื่องราวของที่รัก นักศึกษาหนุ่มที่ไม่กล้าปฏิเสธใคร จนได้พบกับหมื่นฟ้า รุ่นพี่สุดฮอตที่เข้ามาช่วยเหลือด้วยการแกล้งเป็นแฟน ความสัมพันธ์ที่เริ่มต้นจากคำโกหกจึงค่อย ๆ เปลี่ยนเป็นความรัก
+    </p>
+
+    <div class="watch-area">
+      <a href="https://www.iq.com/album/your-sky-2024-fau577dkn9?lang=th_th"
+        class="watch-link" target="_blank" rel="noopener noreferrer"
+        data-th="รับชมบน iQIYI" data-en="WATCH ON iQIYI">รับชมบน iQIYI</a>
+    </div>
+
+  </div>
+</section>
+
+<nav class="content-tabs" aria-label="Series information tabs">
+  <button class="tab-button active" id="overviewTab" type="button"
+    aria-selected="true" aria-controls="overviewPanel"
+    data-th="ภาพรวม" data-en="Overview">ภาพรวม</button>
+
+  <button class="tab-button" id="castTab" type="button"
+    aria-selected="false" aria-controls="castPanel"
+    data-th="นักแสดง" data-en="Cast">นักแสดง</button>
+
+  <button class="tab-button" id="soundtrackTab" type="button"
+    aria-selected="false" aria-controls="soundtrackPanel"
+    data-th="เพลงประกอบ" data-en="Soundtrack">เพลงประกอบ</button>
+
+  <button class="tab-button" id="relatedTab" type="button"
+    aria-selected="false" aria-controls="relatedPanel"
+    data-th="ที่เกี่ยวข้อง" data-en="Related Videos">ที่เกี่ยวข้อง</button>
+</nav>
+
+<section class="content-section">
+<div class="container">
+
+<!-- OVERVIEW -->
+<div class="content-panel" id="overviewPanel">
+
+  <div class="section-kicker">SYNOPSIS</div>
+  <h2 class="section-title" data-th="เรื่องย่อ" data-en="Synopsis">เรื่องย่อ</h2>
+
+  <p class="synopsis-text"
+    data-th="ที่รัก' หนุ่มน้อยแก้มย้อยที่ถูกรุ่นพี่ตามตื๊อขอเป็นแฟน เขาพยายามหาทางหนี จนได้พบกับ 'หมื่นฟ้า' รุ่นพี่สุดฮอตที่ตกกะไดพลอยโจน ต้องมาแกล้งเป็นแฟนกันชั่วคราว!? แต่กลับไม่มีใครเชื่อสักคน เพราะมันไม่เนียน!! แล้วคราวนี้ 'ที่รัก' กับ 'หมื่นฟ้า' จะทำยังไงล่ะเนี่ย!!!"
+    data-en="Teerak, a sweet young man with chubby cheeks, is repeatedly pursued by an older student who keeps asking him to be his boyfriend. Looking for a way out, he meets Muenfah, a popular senior who gets caught up in the situation and agrees to pretend to be his boyfriend for a while. But no one believes their act because they simply aren't convincing! What will Teerak and Muenfah do next?">
+    ที่รัก' หนุ่มน้อยแก้มย้อยที่ถูกรุ่นพี่ตามตื๊อขอเป็นแฟน เขาพยายามหาทางหนี จนได้พบกับ 'หมื่นฟ้า' รุ่นพี่สุดฮอตที่ตกกะไดพลอยโจน ต้องมาแกล้งเป็นแฟนกันชั่วคราว!? แต่กลับไม่มีใครเชื่อสักคน เพราะมันไม่เนียน!! แล้วคราวนี้ 'ที่รัก' กับ 'หมื่นฟ้า' จะทำยังไงล่ะเนี่ย!!!
+  </p>
+
+  <div class="work-information">
+    <div class="section-kicker">SERIES INFORMATION</div>
+    <h2 class="section-title" data-th="รายละเอียดผลงาน" data-en="Series Information">รายละเอียดผลงาน</h2>
+
+    <div class="info-card">
+
+      <div class="info-row">
+        <div class="info-label" data-th="ชื่อเรื่อง" data-en="TITLE">ชื่อเรื่อง</div>
+        <div class="info-value" data-th="กี่หมื่นฟ้า | Your Sky" data-en="Your Sky">กี่หมื่นฟ้า | Your Sky</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="ประเภท" data-en="CATEGORY">ประเภท</div>
+        <div class="info-value" data-th="โรแมนติก / คอมเมดี้" data-en="Romance / Comedy">โรแมนติก / คอมเมดี้</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="จำนวนตอน" data-en="EPISODES">จำนวนตอน</div>
+        <div class="info-value" data-th="12 ตอน" data-en="12 Episodes">12 ตอน</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="วันออกอากาศ" data-en="PREMIERE DATE">วันออกอากาศ</div>
+        <div class="info-value" data-th="17 พฤศจิกายน 2024" data-en="17 November 2024">17 พฤศจิกายน 2024</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="เวลาออกอากาศ" data-en="BROADCAST TIME">เวลาออกอากาศ</div>
+        <div class="info-value" data-th="ทุกวันอาทิตย์ เวลา 22:15 น. ทางช่อง one31" data-en="Every Sunday at 10:15 PM (ICT) on one31">ทุกวันอาทิตย์ เวลา 22:15 น. ทางช่อง one31</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="รับชม UNCUT" data-en="UNCUT VERSION">รับชม UNCUT</div>
+        <div class="info-value" data-th="เวลา 23:15 น. ทาง iQIYI และ IQ.com" data-en="UNCUT version available at 11:15 PM (ICT) on iQIYI and IQ.com">เวลา 23:15 น. ทาง iQIYI และ IQ.com</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-label" data-th="นักแสดง" data-en="CAST">นักแสดง</div>
+        <div class="info-value"
+          data-th="ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ และ ป๋อ ศุภการ จิรโชติกุล"
+          data-en="TeeTee Wanpichit Nimitparkpoom and Por Suppakarn Jirachotikul">
+          ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ และ ป๋อ ศุภการ จิรโชติกุล
+        </div>
+      </div>
+
+    </div>
+
+    <div class="social-section">
+      <h3 class="social-title" data-th="ติดตามข่าวสาร Your Sky" data-en="FOLLOW YOUR SKY">ติดตามข่าวสาร Your Sky</h3>
+
+      <a href="https://x.com/YourSkySeries"
+        class="social-link" target="_blank" rel="noopener noreferrer"
+        aria-label="Official X account of Your Sky">
+        <svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.901 1.153h3.68l-8.04 9.19 9.46 12.504h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.153h7.594l5.243 6.932zm-1.291 19.49h2.039L6.486 3.24H4.298z"/>
+        </svg>
+        <span>@YourSkySeries</span>
+      </a>
+
+      <p class="social-description"
+        data-th="ติดตามข่าวสารและความเคลื่อนไหวของซีรีส์ได้ที่บัญชี X อย่างเป็นทางการ"
+        data-en="Follow the official X account for series updates and news.">
+        ติดตามข่าวสารและความเคลื่อนไหวของซีรีส์ได้ที่บัญชี X อย่างเป็นทางการ
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- CAST & CHARACTERS -->
+<div class="content-panel" id="castPanel" hidden>
+
+  <div class="cast-heading">
+    <div class="section-kicker">CAST &amp; CHARACTERS</div>
+    <h2 class="section-title" data-th="นักแสดงและบทบาท" data-en="Cast & Characters">นักแสดงและบทบาท</h2>
+  </div>
+
+  <div class="cast-list">
+
+    <div class="cast-card">
+      <div class="cast-avatar">THOMAS</div>
+      <div class="cast-name" data-th="โธมัส ธีร์ทัศน์ จึงมณีรัตน์" data-en="THOMAS TEERATAS">โธมัส ธีร์ทัศน์ จึงมณีรัตน์</div>
+      <div class="cast-role" data-th="รับบท หมื่นฟ้า" data-en="As Muenfah">รับบท หมื่นฟ้า</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">KONG</div>
+      <div class="cast-name" data-th="ก้อง ก้องภพ จิโรจน์มนตรี" data-en="KONG KONGPHOP">ก้อง ก้องภพ จิโรจน์มนตรี</div>
+      <div class="cast-role" data-th="รับบท ที่รัก" data-en="As Teerak">รับบท ที่รัก</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">AUAU</div>
+      <div class="cast-name" data-th="อู่อู๋ ธนภูมิ เศรษฐสิทธิกุล" data-en="AUAU THANAPHUM">อู่อู๋ ธนภูมิ เศรษฐสิทธิกุล</div>
+      <div class="cast-role" data-th="รับบท เรียว" data-en="As Real">รับบท เรียว</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">SAVE</div>
+      <div class="cast-name" data-th="เซฟ วรพงษ์ วาเลาะ" data-en="SAVE WORAPONG">เซฟ วรพงษ์ วาเลาะ</div>
+      <div class="cast-role" data-th="รับบท เฮีย" data-en="As Hia">รับบท เฮีย</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">POR</div>
+      <div class="cast-name" data-th="ป๋อ ศุภการ จิรโชติกุล" data-en="POR SUPPAKARN">ป๋อ ศุภการ จิรโชติกุล</div>
+      <div class="cast-role" data-th="รับบท พันลี้" data-en="As Punlee">รับบท พันลี้</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">TEETEE</div>
+      <div class="cast-name" data-th="ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ" data-en="TEETEE WANPICHIT">ตี๋ตี๋ วันพิชิต นิมิตภาคภูมิ</div>
+      <div class="cast-role" data-th="รับบท ใกล้ใจ" data-en="As Ghlaijai">รับบท ใกล้ใจ</div>
+    </div>
+
+    <div class="cast-card">
+      <div class="cast-avatar">PATJI</div>
+      <div class="cast-name" data-th="แพทจิ จิรชาติ บุษปวนิช" data-en="PATJI JIRACHAT">แพทจิ จิรชาติ บุษปวนิช</div>
+      <div class="cast-role" data-th="รับบท ไทป์" data-en="As Type">รับบท ไทป์</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SOUNDTRACK -->
+<div class="content-panel" id="soundtrackPanel" hidden>
+
+  <div class="related-heading">
+    <div class="section-kicker">ORIGINAL SOUNDTRACK</div>
+    <h2 class="section-title" data-th="เพลงประกอบซีรีส์" data-en="Soundtrack">เพลงประกอบซีรีส์</h2>
+    <p class="related-intro"
+      data-th="รวมเพลงประกอบจาก Your Sky ทั้งเพลงจากศิลปินรับเชิญและเพลงจากนักแสดงในซีรีส์"
+      data-en="The original soundtrack of Your Sky, featuring songs by guest artists and the series cast.">
+      รวมเพลงประกอบจาก Your Sky ทั้งเพลงจากศิลปินรับเชิญและเพลงจากนักแสดงในซีรีส์
+    </p>
+  </div>
+
+  <div class="soundtrack-list">
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=ugpmgunWxUU" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/ugpmgunWxUU/hqdefault.jpg" alt="ATLAS - ที่รักครับ (Only One)" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">ที่รักครับ (Only One)</div>
+          <div class="track-artist">ATLAS</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=RtcDnGerYo4" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/RtcDnGerYo4/hqdefault.jpg" alt="MARCKRIS BUS - กี่หมื่นครั้งที่ตกหลุมรักคนเดิม" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">กี่หมื่นครั้งที่ตกหลุมรักคนเดิม (Fall and Fall in Love)</div>
+          <div class="track-artist">MARCKRIS BUS</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=A4fUvnswSMw" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/A4fUvnswSMw/hqdefault.jpg" alt="SERIOUS BACON - กี่ล้านดวงดาว" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">กี่ล้านดวงดาว</div>
+          <div class="track-artist">SERIOUS BACON</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=KNcKzgjX-zU" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/KNcKzgjX-zU/hqdefault.jpg" alt="AuAu - ฝากดาว" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">ฝากดาว</div>
+          <div class="track-artist">AuAu</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=sevERDj4naU" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/sevERDj4naU/hqdefault.jpg" alt="Por Suppakarn - ใกล้ใจ" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">ใกล้ใจ</div>
+          <div class="track-artist">Por Suppakarn</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=2UAOIuRXQO8" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/2UAOIuRXQO8/hqdefault.jpg" alt="JJ Radchapon - ล้นใจ" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">ล้นใจ</div>
+          <div class="track-artist">JJ Radchapon</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="soundtrack-item">
+      <a class="track-card-link" href="https://www.youtube.com/watch?v=cfhneP5jZaE" target="_blank" rel="noopener noreferrer">
+        <div class="track-artwork">
+          <img src="https://img.youtube.com/vi/cfhneP5jZaE/hqdefault.jpg" alt="Thomas & Kong - เป็นแฟนฉันแล้วนะ (In a Relationship)" loading="lazy">
+        </div>
+        <div class="track-information">
+          <span class="track-category">OST</span>
+          <div class="track-title">เป็นแฟนฉันแล้วนะ (In a Relationship)</div>
+          <div class="track-artist">Thomas &amp; Kong</div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- RELATED -->
+<div class="content-panel" id="relatedPanel" hidden>
+
+  <div class="related-heading">
+    <div class="section-kicker">RELATED</div>
+    <h2 class="section-title" data-th="วิดีโอที่เกี่ยวข้อง" data-en="RELATED VIDEOS">วิดีโอที่เกี่ยวข้อง</h2>
+    <p class="related-intro"
+      data-th="รวมตัวอย่าง เบื้องหลัง ไลฟ์ วาไรตี้ และรีแอคจากกี่หมื่นฟ้า Your Sky Series ที่มีตี๋ตี๋หรือป๋อร่วมอยู่ในคลิป"
+      data-en="A collection of trailers, behind-the-scenes footage, live streams, variety appearances, and reactions from Your Sky featuring TeeTee or Por.">
+      รวมตัวอย่าง เบื้องหลัง ไลฟ์ วาไรตี้ และรีแอคจากกี่หมื่นฟ้า Your Sky Series ที่มีตี๋ตี๋หรือป๋อร่วมอยู่ในคลิป
+    </p>
+  </div>
+
+  <div class="related-filters" role="group" aria-label="Filter related videos">
+    <button class="related-filter active" type="button" data-filter="all"
+      data-th="ทั้งหมด" data-en="ALL" aria-pressed="true">ทั้งหมด</button>
+    <button class="related-filter" type="button" data-filter="teaser"
+      data-th="ตัวอย่างซีรีส์" data-en="TRAILER" aria-pressed="false">ตัวอย่างซีรีส์</button>
+    <button class="related-filter" type="button" data-filter="bts"
+      data-th="เบื้องหลัง" data-en="BEHIND THE SCENES" aria-pressed="false">เบื้องหลัง</button>
+    <button class="related-filter" type="button" data-filter="live"
+      data-th="ไลฟ์" data-en="LIVE" aria-pressed="false">ไลฟ์</button>
+    <button class="related-filter" type="button" data-filter="variety"
+      data-th="วาไรตี้" data-en="VARIETY" aria-pressed="false">วาไรตี้</button>
+    <button class="related-filter" type="button" data-filter="reaction"
+      data-th="รีแอค" data-en="REACTION" aria-pressed="false">รีแอค</button>
+  </div>
+
+  <!-- TRAILER -->
+  <div class="related-group" data-related-category="teaser">
+    <div class="gallery-heading">
+      <h3 data-th="ตัวอย่างซีรีส์" data-en="TRAILER">ตัวอย่างซีรีส์</h3>
+      <span class="gallery-count"></span>
+    </div>
+
+    <div class="related-video-grid">
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail"
+            href="https://www.youtube.com/watch?v=Yuw7C7Gx1rw"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Watch the official Your Sky series pilot">
+            <img src="https://img.youtube.com/vi/Yuw7C7Gx1rw/hqdefault.jpg"
+              alt="Official pilot of Your Sky Series" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">OFFICIAL PILOT | กี่หมื่นฟ้า | YOUR SKY SERIES</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BEHIND THE SCENES -->
+  <div class="related-group" data-related-category="bts">
+    <div class="gallery-heading">
+      <h3 data-th="เบื้องหลัง" data-en="BEHIND THE SCENES">เบื้องหลัง</h3>
+      <span class="gallery-count"></span>
+    </div>
+
+    <div class="related-video-grid">
+
+      <!-- EP.2 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=l6kbqEtkRS4" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.2">
+            <img src="https://img.youtube.com/vi/l6kbqEtkRS4/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.2" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.2</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.3 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/jVdRYQsAFHo" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.3">
+            <img src="https://img.youtube.com/vi/jVdRYQsAFHo/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.3" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.3</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.4 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=FDj-8TECRnA" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.4">
+            <img src="https://img.youtube.com/vi/FDj-8TECRnA/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.4" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.4</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.8 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/wxFCYqOAzwg" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.8">
+            <img src="https://img.youtube.com/vi/wxFCYqOAzwg/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.8" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.8</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.9 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/8gqajWEajq4" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.9">
+            <img src="https://img.youtube.com/vi/8gqajWEajq4/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.9" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.9</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.10 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=HrWflNXdY7M" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.10">
+            <img src="https://img.youtube.com/vi/HrWflNXdY7M/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.10" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.10</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.12 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/oYp8DWggeOg" target="_blank" rel="noopener noreferrer" aria-label="Watch behind-the-scenes footage EP.12">
+            <img src="https://img.youtube.com/vi/oYp8DWggeOg/hqdefault.jpg" alt="Your Sky behind-the-scenes EP.12" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BTS กี่หมื่นฟ้า | EP.12</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- OFFICIAL PILOT BTS -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=lDf-wEXtnBw" target="_blank" rel="noopener noreferrer" aria-label="Watch the official pilot behind-the-scenes video">
+            <img src="https://img.youtube.com/vi/lDf-wEXtnBw/hqdefault.jpg" alt="Your Sky official pilot behind the scenes" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">OFFICIAL PILOT | BEHIND THE SCENES</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- FANMEET BTS -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/vk9qDsfcRJw" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky Fanmeet in Seoul behind the scenes">
+            <img src="https://img.youtube.com/vi/vk9qDsfcRJw/hqdefault.jpg" alt="Your Sky Fanmeet in Seoul behind the scenes" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY FANMEET IN SEOUL | BEHIND THE SCENES</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- LIVE -->
+  <div class="related-group" data-related-category="live">
+    <div class="gallery-heading">
+      <h3 data-th="ไลฟ์" data-en="LIVE">ไลฟ์</h3>
+      <span class="gallery-count"></span>
+    </div>
+
+    <div class="related-video-grid">
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=brfh1SWHfa8" target="_blank" rel="noopener noreferrer" aria-label="Watch the fitting behind-the-scenes video">
+            <img src="https://img.youtube.com/vi/brfh1SWHfa8/hqdefault.jpg" alt="Fitting behind the scenes" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">FITTING | BEHIND THE SCENES</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=C27UQNjaBPo" target="_blank" rel="noopener noreferrer" aria-label="Watch the Your Sky Series busking behind-the-scenes video">
+            <img src="https://img.youtube.com/vi/C27UQNjaBPo/hqdefault.jpg" alt="Your Sky Series busking behind the scenes" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">BUSKING YOUR SKY SERIES | BEHIND THE SCENES</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=qzHi6EsufbA" target="_blank" rel="noopener noreferrer" aria-label="Watch the second Your Sky Series busking behind-the-scenes video">
+            <img src="https://img.youtube.com/vi/qzHi6EsufbA/hqdefault.jpg" alt="Second Your Sky Series busking behind the scenes" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">2ND BUSKING YOUR SKY SERIES | BEHIND THE SCENES</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/live/uC4Boe4Vlsw" target="_blank" rel="noopener noreferrer" aria-label="Watch the Your Sky live stream">
+            <img src="https://img.youtube.com/vi/uC4Boe4Vlsw/hqdefault.jpg" alt="Your Sky live stream" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | LIVE</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- VARIETY -->
+  <div class="related-group" data-related-category="variety">
+    <div class="gallery-heading">
+      <h3 data-th="วาไรตี้" data-en="VARIETY">วาไรตี้</h3>
+      <span class="gallery-count"></span>
+    </div>
+
+    <div class="related-video-grid">
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/JfeNoUAV-D8" target="_blank" rel="noopener noreferrer" aria-label="Watch โตมาเป็น">
+            <img src="https://img.youtube.com/vi/JfeNoUAV-D8/hqdefault.jpg" alt="โตมาเป็น" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">โตมาเป็น</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/yDeWjaKUyjo" target="_blank" rel="noopener noreferrer" aria-label="Watch ดูกันยัง">
+            <img src="https://img.youtube.com/vi/yDeWjaKUyjo/hqdefault.jpg" alt="ดูกันยัง" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">ดูกันยัง</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/w_W8-hdYwjU" target="_blank" rel="noopener noreferrer" aria-label="Watch กี่หมื่นฟ้า x กังนัมคลินิก EP.1">
+            <img src="https://img.youtube.com/vi/w_W8-hdYwjU/hqdefault.jpg" alt="กี่หมื่นฟ้า x กังนัมคลินิก EP.1" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">กี่หมื่นฟ้า x กังนัมคลินิก | EP.1</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/mLaDhETrQx0" target="_blank" rel="noopener noreferrer" aria-label="Watch กี่หมื่นฟ้า x กังนัมคลินิก EP.2">
+            <img src="https://img.youtube.com/vi/mLaDhETrQx0/hqdefault.jpg" alt="กี่หมื่นฟ้า x กังนัมคลินิก EP.2" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">กี่หมื่นฟ้า x กังนัมคลินิก | EP.2</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- REACTION -->
+  <div class="related-group" data-related-category="reaction">
+    <div class="gallery-heading">
+      <h3 data-th="รีแอค" data-en="REACTION">รีแอค</h3>
+      <span class="gallery-count"></span>
+    </div>
+
+    <div class="related-video-grid">
+
+      <!-- OFFICIAL PILOT -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://youtu.be/ZsNwN4Pb1BA" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction official pilot">
+            <img src="https://img.youtube.com/vi/ZsNwN4Pb1BA/hqdefault.jpg" alt="Your Sky reaction official pilot" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION PILOT</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.1 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=jce5TMrb4i8" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.1">
+            <img src="https://img.youtube.com/vi/jce5TMrb4i8/hqdefault.jpg" alt="Your Sky reaction EP.1" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.1</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.2 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=LY9V65XZgmY" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.2">
+            <img src="https://img.youtube.com/vi/LY9V65XZgmY/hqdefault.jpg" alt="Your Sky reaction EP.2" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.2</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.4 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=Dq4s6nvSdPI" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.4">
+            <img src="https://img.youtube.com/vi/Dq4s6nvSdPI/hqdefault.jpg" alt="Your Sky reaction EP.4" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.4</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.6 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=cJnU_fJJh8o" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.6">
+            <img src="https://img.youtube.com/vi/cJnU_fJJh8o/hqdefault.jpg" alt="Your Sky reaction EP.6" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.6</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.8 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=wu4M2FzKJfk" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.8">
+            <img src="https://img.youtube.com/vi/wu4M2FzKJfk/hqdefault.jpg" alt="Your Sky reaction EP.8" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.8</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.10 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=7ZhnNUnKwIY" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.10">
+            <img src="https://img.youtube.com/vi/7ZhnNUnKwIY/hqdefault.jpg" alt="Your Sky reaction EP.10" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.10</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+      <!-- EP.12 -->
+      <div class="related-video">
+        <div class="related-video-frame">
+          <a class="related-video-thumbnail" href="https://www.youtube.com/watch?v=5KNV17EPNy4" target="_blank" rel="noopener noreferrer" aria-label="Watch Your Sky reaction EP.12">
+            <img src="https://img.youtube.com/vi/5KNV17EPNy4/hqdefault.jpg" alt="Your Sky reaction EP.12" loading="lazy">
+          </a>
+        </div>
+        <div class="related-video-title">YOUR SKY | REACTION EP.12</div>
+        <div class="related-video-source">YouTube</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">TEETEEPOR <span>HOUSE</span></div>
+  <div class="footer-tagline">THE TEEPOR HUB</div>
+  <div class="footer-tagline">A HOME TO SUPPORT, A HUB TO DISCOVER</div>
+  <div class="copyright">© 2026 TEETEEPOR HOUSE. ALL RIGHTS RESERVED.</div>
+</footer>
+
+<script>
+const languageBtn = document.getElementById("languageBtn");
+const menuToggle = document.getElementById("menuToggle");
+const menuPanel = document.getElementById("menuPanel");
+
+const tabs = {
+  overview:document.getElementById("overviewTab"),
+  cast:document.getElementById("castTab"),
+  soundtrack:document.getElementById("soundtrackTab"),
+  related:document.getElementById("relatedTab")
+};
+
+const panels = {
+  overview:document.getElementById("overviewPanel"),
+  cast:document.getElementById("castPanel"),
+  soundtrack:document.getElementById("soundtrackPanel"),
+  related:document.getElementById("relatedPanel")
+};
+
+/* RELATED VIDEO ELEMENTS */
+const relatedFilters = document.querySelectorAll(".related-filter");
+const relatedGroups = document.querySelectorAll(".related-group");
+
+/* UPDATE RELATED VIDEO COUNTS */
+function updateRelatedCounts() {
+  const language = document.documentElement.lang === "en" ? "en" : "th";
+
+  relatedGroups.forEach(group => {
+    const count = group.querySelectorAll(".related-video").length;
+    const countElement = group.querySelector(".gallery-count");
+
+    if (countElement) {
+      countElement.textContent = language === "en"
+        ? `${count} VIDEOS`
+        : `${count} วิดีโอ`;
+    }
+
+    group.hidden = count === 0;
+
+    const category = group.dataset.relatedCategory;
+    const filterButton = document.querySelector(
+      `.related-filter[data-filter="${category}"]`
+    );
+
+    if (filterButton) {
+      filterButton.hidden = count === 0;
+    }
+  });
+}
+
+/* LANGUAGE */
+function setLanguage(language) {
+  const selected = language === "en" ? "en" : "th";
+
+  document.documentElement.lang = selected;
+
+  document.querySelectorAll("[data-th][data-en]").forEach(element => {
+    element.textContent = element.dataset[selected];
+  });
+
+  languageBtn.textContent = selected === "th" ? "EN" : "TH";
+
+  menuToggle.setAttribute(
+    "aria-label",
+    selected === "th" ? "เปิดเมนู" : "Open menu"
+  );
+
+  updateRelatedCounts();
+
+  try {
+    localStorage.setItem("teeteepor-language",selected);
+  } catch(error) {}
+}
+
+let savedLanguage = "th";
+
+try {
+  savedLanguage = localStorage.getItem("teeteepor-language") || "th";
+} catch(error) {}
+
+setLanguage(savedLanguage);
+
+languageBtn.addEventListener("click",() => {
+  setLanguage(document.documentElement.lang === "th" ? "en" : "th");
+});
+
+/* MENU */
+menuToggle.addEventListener("click",() => {
+  const isOpen = menuPanel.classList.toggle("open");
+  menuToggle.classList.toggle("active",isOpen);
+  menuToggle.setAttribute("aria-expanded",String(isOpen));
+});
+
+menuPanel.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click",() => {
+    menuPanel.classList.remove("open");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded","false");
+  });
+});
+
+document.addEventListener("click",event => {
+  if (!menuPanel.contains(event.target) && !menuToggle.contains(event.target)) {
+    menuPanel.classList.remove("open");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded","false");
+  }
+});
+
+/* CONTENT TABS */
+function showTab(selectedTab) {
+  Object.keys(tabs).forEach(tab => {
+    const isActive = tab === selectedTab;
+    panels[tab].hidden = !isActive;
+    tabs[tab].classList.toggle("active",isActive);
+    tabs[tab].setAttribute("aria-selected",String(isActive));
+  });
+}
+
+Object.keys(tabs).forEach(tab => {
+  tabs[tab].addEventListener("click",() => showTab(tab));
+});
+
+/* RELATED VIDEO FILTERS */
+relatedFilters.forEach(button => {
+  button.addEventListener("click",() => {
+    const selectedFilter = button.dataset.filter;
+
+    relatedFilters.forEach(filterButton => {
+      const isActive = filterButton === button;
+      filterButton.classList.toggle("active",isActive);
+      filterButton.setAttribute("aria-pressed",String(isActive));
+    });
+
+    relatedGroups.forEach(group => {
+      const category = group.dataset.relatedCategory;
+      const count = group.querySelectorAll(".related-video").length;
+
+      group.hidden = count === 0 || (
+        selectedFilter !== "all" &&
+        category !== selectedFilter
+      );
+    });
+  });
+});
+
+/* INITIALIZE COUNTS AND EMPTY CATEGORIES */
+updateRelatedCounts();
+</script>
+
+</body>
+</html>
