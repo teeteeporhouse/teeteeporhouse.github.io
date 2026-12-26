@@ -1251,13 +1251,12 @@ body.lang-th .schedule-group-title {
 .duo-feature-card{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);align-items:stretch;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#fff}
 .duo-feature-image{min-height:340px;background:linear-gradient(135deg,#EDE5F5,#E6EEF8)}
 .duo-feature-image img{display:block;width:100%;height:100%;min-height:340px;object-fit:cover}
-.duo-feature-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(26px,4.5vw,54px);text-align:center;background:linear-gradient(145deg,#FCFBFA 0%,#F7F5F4 100%);position:relative}
-.duo-feature-copy h3{margin:0;font-family:var(--font-en);font-size:clamp(32px,4.6vw,48px);font-weight:750;letter-spacing:-.045em;line-height:1.08}
-.duo-feature-copy h3::after{content:"";display:block;width:42px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,#B8AFC0,transparent)}
+.duo-feature-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(26px,4.5vw,54px)}
+.duo-feature-copy h3{margin:0;font-family:var(--font-en);font-size:clamp(29px,4.2vw,46px);font-weight:800;letter-spacing:-.055em;line-height:1.08}
 .duo-feature-copy .duo-feature-thai{margin:9px 0 0;color:var(--muted);font-size:14px;letter-spacing:.02em}
 .duo-feature-cta{display:inline-block;margin-top:25px;padding-bottom:5px;border-bottom:1px solid var(--ink);font-size:10px;font-weight:700;letter-spacing:.12em;transition:opacity .2s ease}
 .duo-feature-cta:hover{opacity:.58}
-@media(max-width:640px){.duo-feature-section{padding-top:12px;padding-bottom:44px}.duo-feature-section .section-heading{margin-bottom:14px}.duo-feature-card{grid-template-columns:1fr;border-radius:16px}.duo-feature-image,.duo-feature-image img{min-height:0;aspect-ratio:4/5}.duo-feature-copy{padding:27px 21px 30px;text-align:center;min-height:116px}.duo-feature-copy h3{font-size:30px}.duo-feature-copy h3::after{margin-top:12px;width:34px}.duo-feature-copy .duo-feature-thai{margin-top:6px;font-size:12px}.duo-feature-cta{margin-top:17px}}
+@media(max-width:640px){.duo-feature-section{padding-top:12px;padding-bottom:44px}.duo-feature-section .section-heading{margin-bottom:14px}.duo-feature-card{grid-template-columns:1fr;border-radius:16px}.duo-feature-image,.duo-feature-image img{min-height:0;aspect-ratio:4/5}.duo-feature-copy{padding:20px 21px 23px;text-align:center}.duo-feature-copy h3{font-size:30px}.duo-feature-copy .duo-feature-thai{margin-top:6px;font-size:12px}.duo-feature-cta{margin-top:17px}}
 
 
 
@@ -1473,8 +1472,20 @@ body.lang-th .schedule-group-title {
 .support-section {
   padding: 72px 0;
 }
+.support-heading-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+}
 .support-intro {
-  margin: -8px 0 25px;
+  margin: 0 0 25px;
+  text-align: right;
+  margin-left: auto;
+  margin-right: 0;
+  width: 100%;
+  max-width: none;
   font-size: 12px;
   line-height: 1.8;
 }
@@ -1694,8 +1705,12 @@ body.lang-th .schedule-group-title {
   .support-section {
     padding: 52px 0;
   }
+  .support-heading-row {
+    display: block;
+  }
   .support-intro {
-    margin: -5px 0 19px;
+    margin: 8px 0 19px;
+    text-align: right;
     font-size: 11px;
   }
   .support-grid {
@@ -2071,6 +2086,32 @@ body.lang-th .schedule-group-title {
 @media (max-width: 640px) {
   .intro { padding-top: 24px !important; }
 }
+
+
+/* Bilingual section headings: English prominent, Thai as supporting subtitle */
+.section-heading .bilingual-section-title{
+  margin:0;
+  font-family:var(--font-en);
+  font-size:clamp(28px,4vw,42px);
+  font-weight:700;
+  letter-spacing:.045em;
+  line-height:1.15;
+}
+.section-heading .bilingual-section-th{
+  margin:9px 0 0;
+  max-width:none;
+  color:var(--muted);
+  font-family:var(--font-th);
+  font-size:clamp(13px,1.5vw,16px);
+  font-weight:400;
+  letter-spacing:0;
+  line-height:1.6;
+}
+@media(max-width:640px){
+  .section-heading .bilingual-section-title{font-size:clamp(23px,6vw,30px);letter-spacing:.025em}
+  .section-heading .bilingual-section-th{font-size:12px;margin-top:6px}
+}
+
 </style>
 <style id="language-typography-hierarchy">
 
@@ -2111,30 +2152,8 @@ body.lang-en .section-heading p {
     font-size: 12px;
   }
 }
-/* Balanced bilingual section headings */
-.section-heading .bilingual-section-title{
-  margin:0;
-  font-family:var(--font-en);
-  font-size:clamp(25px,3vw,33px);
-  font-weight:650;
-  letter-spacing:.035em;
-  line-height:1.2;
-}
-.section-heading .bilingual-section-th{
-  margin:6px 0 0;
-  max-width:none;
-  color:var(--muted);
-  font-family:var(--font-th);
-  font-size:clamp(12px,1.2vw,14px);
-  font-weight:400;
-  letter-spacing:0;
-  line-height:1.5;
-}
-@media(max-width:640px){
-  .section-heading .bilingual-section-title{font-size:clamp(21px,5vw,26px);letter-spacing:.02em}
-  .section-heading .bilingual-section-th{font-size:12px;margin-top:5px}
-}
 </style>
+
 </head>
 <body class="lang-th">
 <a class="skip-link" href="#main-content" data-i18n="skip">ข้ามไปยังเนื้อหาหลัก</a>
@@ -2293,8 +2312,8 @@ body.lang-en .section-heading p {
     <div class="container">
       <div class="section-heading">
         <div>
-          <h2 class="bilingual-section-title">ON SCREEN & BEYOND</h2>
-          <p class="bilingual-section-th">ซีรีส์</p>
+          <h2 class="bilingual-section-title">WORKS & BEYOND</h2>
+          <p class="bilingual-section-th">ผลงานการแสดง</p>
         </div>
       </div>
       <div class="series-carousel-wrap">
@@ -2382,12 +2401,14 @@ body.lang-en .section-heading p {
   <section class="support-section" id="support">
     <div class="container">
       <div class="section-heading">
-        <div>
-          <h2 class="bilingual-section-title">SUPPORT TOGETHER</h2>
-          <p class="bilingual-section-th">ร่วมสนับสนุนตี๋ตี๋ป๋อ</p>
+        <div class="support-heading-row">
+          <div>
+            <h2 class="bilingual-section-title">SUPPORT TOGETHER</h2>
+            <p class="bilingual-section-th">ร่วมสนับสนุนตี๋ตี๋ป๋อ</p>
+          </div>
+          <p class="support-intro" data-i18n="supportIntro">รวมแนวทางการเทรนด์และลิงก์กิจกรรมโหวตสำหรับแฟน ๆ</p>
         </div>
       </div>
-      <p class="support-intro" data-i18n="supportIntro">รวมแนวทางการเทรนด์และลิงก์กิจกรรมโหวตสำหรับแฟน ๆ</p>
       <div class="support-grid">
         <article class="support-card trend">
           <div class="support-card-top"><span class="support-index">GUIDE</span></div>
@@ -2397,19 +2418,14 @@ body.lang-en .section-heading p {
           <button class="support-action" id="trendGuideToggle" type="button" aria-expanded="false" aria-controls="trendGuideDetails"><span data-i18n="readGuide">อ่านวิธีการเทรนด์</span></button>
           <div class="trend-steps" id="trendGuideDetails" hidden>
             <ol>
-              <li data-i18n="trendStep1"><strong>1. ตรวจสอบประกาศก่อนเริ่ม</strong><br>อ่านโพสต์จากบ้านเทรนด์หรือผู้จัดแคมเปญให้ครบ ตรวจวัน เวลา โซนเวลา แฮชแท็ก/คีย์เวิร์ด รูปแบบข้อความ และเงื่อนไขล่าสุด หากมีการแก้ประกาศให้ยึดข้อมูลใหม่ที่สุด</li>
-              <li data-i18n="trendStep2"><strong>2. เตรียมบัญชีและเนื้อหา</strong><br>ตรวจว่าบัญชีสามารถเผยแพร่โพสต์สู่สาธารณะได้ หากบัญชีล็อก โพสต์อาจไม่ปรากฏต่อผู้ใช้ทั่วไป ใช้ข้อความที่เขียนเอง สื่อถึงศิลปินหรือกิจกรรมตรงประเด็น และตรวจคำสะกดก่อนโพสต์</li>
-              <li data-i18n="trendStep3"><strong>3. ใช้แฮชแท็กให้ถูกต้อง</strong><br>พิมพ์แฮชแท็กตามประกาศแบบตรงตัว ไม่แทรกเว้นวรรคหรือเครื่องหมายจนแท็กผิดรูป ใส่แท็กที่เกี่ยวข้องจริง X แนะนำให้ใช้ไม่เกิน 2 แฮชแท็กต่อโพสต์เพื่อให้อ่านง่าย</li>
-              <li data-i18n="trendStep4"><strong>4. เขียนโพสต์ให้หลากหลายและมีบริบท</strong><br>สลับเล่าเรื่องผลงาน ความสามารถ โมเมนต์ ข่าว หรือความประทับใจด้วยถ้อยคำของตัวเอง ไม่จำเป็นต้องใช้ประโยคเดียวกันทุกโพสต์ และไม่ควรใส่แท็กในเนื้อหาที่ไม่เกี่ยวข้อง</li>
-              <li data-i18n="trendStep5"><strong>5. มีส่วนร่วมกับบทสนทนา</strong><br>โพสต์ข้อความใหม่ ตอบกลับโพสต์ที่เกี่ยวข้อง รีโพสต์ หรือโควตพร้อมความเห็นของตัวเองได้ เลือกเนื้อหาที่มีความหมายและเกี่ยวข้องกับหัวข้อ ไม่ส่งรีพลายซ้ำจำนวนมากไปยังบัญชีต่าง ๆ</li>
-              <li data-i18n="trendStep6"><strong>6. แชร์อย่างรู้เท่าทัน</strong><br>ก่อนรีโพสต์หรือโควต อ่านเนื้อหาต้นทางและตรวจสอบข้อมูลก่อนแชร์ หากเพิ่มความเห็นในโควต ให้เขียนบริบทหรือความคิดเห็นของตัวเองอย่างสุภาพและตรงเรื่อง</li>
-              <li data-i18n="trendStep7"><strong>7. หลีกเลี่ยงพฤติกรรมสแปม</strong><br>อย่าโพสต์ข้อความเดิมหรือใกล้เคียงซ้ำ ๆ โพสต์แล้วลบเพื่อโพสต์ใหม่ ใช้ระบบอัตโนมัติ ส่งรีพลาย/เมนชันจำนวนมาก หรือประสานหลายบัญชีเพื่อปั่นตัวเลข พฤติกรรมเหล่านี้อาจทำให้โพสต์ถูกกรองจากผลค้นหาและขัดกับกฎ X</li>
-              <li data-i18n="trendStep8"><strong>8. ตรวจสอบผลและประกาศ</strong><br>ค้นหาแฮชแท็กหรือคำที่กำหนดเพื่อดูบทสนทนาและเช็กว่าโพสต์แสดงผลหรือไม่ แต่ผลค้นหาอาจกรองโพสต์บางส่วน และการไม่เห็นโพสต์ตัวเองในผลค้นหาไม่ได้แปลว่าไม่มีผู้ติดตามเห็น คอยติดตามประกาศจากผู้จัด</li>
-              <li data-i18n="trendStep9"><strong>9. เข้าใจการแสดงผลของ Trends</strong><br>Trends ของ X เป็นหัวข้อที่กำลังได้รับความสนใจ ไม่ใช่เพียงหัวข้อที่มีโพสต์จำนวนมากมาเป็นเวลานาน ระบบพิจารณาหลายสัญญาณและอาจปรับตามบัญชี ความสนใจ และตำแหน่งที่ตั้งของผู้ใช้ จึงไม่มีจำนวนโพสต์หรือสูตรที่รับประกันว่าจะติดเทรนด์</li>
-              <li data-i18n="trendStep10"><strong>10. ร่วมกิจกรรมอย่างปลอดภัย</strong><br>ไม่เปิดเผยข้อมูลส่วนตัวหรือข้อมูลล็อกอิน ไม่กดลิงก์น่าสงสัย ไม่ใช้บริการที่ขอรหัสผ่านหรือสิทธิ์เข้าบัญชี และตรวจสอบแหล่งประกาศให้แน่ใจก่อนทำตามกิจกรรม</li>
+              <li data-i18n="trendStep1">ตรวจสอบประกาศจากผู้จัดแคมเปญก่อนเริ่มกิจกรรม และยืนยันแฮชแท็ก ข้อความ และช่วงเวลาล่าสุด</li>
+              <li data-i18n="trendStep2">เขียนโพสต์ด้วยเนื้อหาของตัวเอง ใช้แฮชแท็กให้ตรงตามประกาศ และแนะนำให้ใช้ไม่เกิน 2 แฮชแท็กต่อโพสต์</li>
+              <li data-i18n="trendStep3">ร่วมสนทนาและมีส่วนร่วมกับโพสต์ที่เกี่ยวข้องอย่างจริงใจ โดยคำนึงถึงบริบทของบทสนทนา</li>
+              <li data-i18n="trendStep4">หลีกเลี่ยงการโพสต์ข้อความเดิมหรือใกล้เคียงซ้ำ ๆ การประสานหลายบัญชีหรือชักชวนเพื่อปั่นยอด และการใช้ระบบอัตโนมัติหรือส่งรีพลายจำนวนมากเพื่อเพิ่มการมองเห็น</li>
+              <li data-i18n="trendStep5">ตรวจสอบการแสดงผลและประกาศจากผู้จัดเป็นระยะ ไม่มีสูตรจำนวนโพสต์หรือวิธีใดรับประกันว่าจะติดเทรนด์</li>
             </ol>
             <div class="support-note" data-i18n="trendNote">หมายเหตุ: X ตรวจจับและจัดอันดับเทรนด์จากหลายสัญญาณ เช่น เนื้อหาโพสต์ บริบทของบัญชี และความเคลื่อนไหวในช่วงเวลา เทรนด์ที่แสดงอาจแตกต่างตามความสนใจและตำแหน่งที่ตั้งของผู้ใช้ จำนวนโพสต์เป็นเพียงหนึ่งในปัจจัย จึงไม่มีสูตรหรือจำนวนโพสต์ที่รับประกันผล โปรดปฏิบัติตามกฎ X และกติกาของผู้จัดแคมเปญ</div>
-            <div class="trend-sources"><span data-i18n="trendSourcesLabel">อ่านข้อมูลจาก X:</span> <a href="https://help.x.com/en/resources/recommender-systems/trends-recommendations" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceTrends">การทำงานของเทรนด์</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/using-x/how-to-use-hashtags" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceHashtags">การใช้แฮชแท็ก</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/rules-and-policies/authenticity" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceRules">นโยบายพฤติกรรมที่ไม่เป็นธรรม</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/using-x/x-trending-faqs" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceFAQ">คำถามเกี่ยวกับเทรนด์</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/rules-and-policies/x-search-policies" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceSearch">กฎการค้นหา</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/using-x/how-to-repost" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceRepost">วิธีรีโพสต์และโควต</a></div>
+            <div class="trend-sources"><span data-i18n="trendSourcesLabel">อ่านข้อมูลจาก X:</span> <a href="https://help.x.com/en/resources/recommender-systems/trends-recommendations" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceTrends">การทำงานของเทรนด์</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/using-x/how-to-use-hashtags" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceHashtags">การใช้แฮชแท็ก</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/rules-and-policies/authenticity" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceRules">นโยบายพฤติกรรมที่ไม่เป็นธรรม</a></div>
           </div>
         </article>
         <article class="support-card voting">
@@ -2481,7 +2497,7 @@ const translations = {
     profilesTitle: "ทำความรู้จักกับพวกเขา",
     allProfiles: "ดูโปรไฟล์ทั้งหมด",
     viewProfile: "ดูโปรไฟล์",
-    worksTitle: "ซีรีส์",
+    worksTitle: "ผลงานการแสดง",
     awardsTitle: "รางวัลและการเข้าชิง",
     awardsPanelTitle: "บันทึกความสำเร็จ",
     awardsEmpty: "กำลังรวบรวมข้อมูลรางวัลและการเข้าชิงที่ตรวจสอบได้ เพื่อบันทึกทั้งรางวัลส่วนบุคคลและรางวัลจากผลงาน",
@@ -2514,24 +2530,16 @@ const translations = {
     trendSubtitle: "คู่มือการเทรนด์แฮชแท็ก",
     trendDescription: "แนวทางร่วมเทรนด์อย่างเหมาะสมและเคารพกติกาแคมเปญ",
     readGuide: "อ่านวิธีการเทรนด์",
-    trendStep1: "<strong>1. ตรวจสอบประกาศก่อนเริ่ม</strong><br>อ่านโพสต์จากบ้านเทรนด์หรือผู้จัดแคมเปญให้ครบ ตรวจวัน เวลา โซนเวลา แฮชแท็ก/คีย์เวิร์ด รูปแบบข้อความ และเงื่อนไขล่าสุด หากมีการแก้ประกาศให้ยึดข้อมูลใหม่ที่สุด",
-    trendStep2: "<strong>2. เตรียมบัญชีและเนื้อหา</strong><br>ตรวจว่าบัญชีสามารถเผยแพร่โพสต์สู่สาธารณะได้ หากบัญชีล็อก โพสต์อาจไม่ปรากฏต่อผู้ใช้ทั่วไป ใช้ข้อความที่เขียนเอง สื่อถึงศิลปินหรือกิจกรรมตรงประเด็น และตรวจคำสะกดก่อนโพสต์",
-    trendStep3: "<strong>3. ใช้แฮชแท็กให้ถูกต้อง</strong><br>พิมพ์แฮชแท็กตามประกาศแบบตรงตัว ไม่แทรกเว้นวรรคหรือเครื่องหมายจนแท็กผิดรูป ใส่แท็กที่เกี่ยวข้องจริง X แนะนำให้ใช้ไม่เกิน 2 แฮชแท็กต่อโพสต์เพื่อให้อ่านง่าย",
-    trendStep4: "<strong>4. เขียนโพสต์ให้หลากหลายและมีบริบท</strong><br>สลับเล่าเรื่องผลงาน ความสามารถ โมเมนต์ ข่าว หรือความประทับใจด้วยถ้อยคำของตัวเอง ไม่จำเป็นต้องใช้ประโยคเดียวกันทุกโพสต์ และไม่ควรใส่แท็กในเนื้อหาที่ไม่เกี่ยวข้อง",
-    trendStep5: "<strong>5. มีส่วนร่วมกับบทสนทนา</strong><br>โพสต์ข้อความใหม่ ตอบกลับโพสต์ที่เกี่ยวข้อง รีโพสต์ หรือโควตพร้อมความเห็นของตัวเองได้ เลือกเนื้อหาที่มีความหมายและเกี่ยวข้องกับหัวข้อ ไม่ส่งรีพลายซ้ำจำนวนมากไปยังบัญชีต่าง ๆ",
-    trendStep6: "<strong>6. แชร์อย่างรู้เท่าทัน</strong><br>ก่อนรีโพสต์หรือโควต อ่านเนื้อหาต้นทางและตรวจสอบข้อมูลก่อนแชร์ หากเพิ่มความเห็นในโควต ให้เขียนบริบทหรือความคิดเห็นของตัวเองอย่างสุภาพและตรงเรื่อง",
-    trendStep7: "<strong>7. หลีกเลี่ยงพฤติกรรมสแปม</strong><br>อย่าโพสต์ข้อความเดิมหรือใกล้เคียงซ้ำ ๆ โพสต์แล้วลบเพื่อโพสต์ใหม่ ใช้ระบบอัตโนมัติ ส่งรีพลาย/เมนชันจำนวนมาก หรือประสานหลายบัญชีเพื่อปั่นตัวเลข พฤติกรรมเหล่านี้อาจทำให้โพสต์ถูกกรองจากผลค้นหาและขัดกับกฎ X",
-    trendStep8: "<strong>8. ตรวจสอบผลและประกาศ</strong><br>ค้นหาแฮชแท็กหรือคำที่กำหนดเพื่อดูบทสนทนาและเช็กว่าโพสต์แสดงผลหรือไม่ แต่ผลค้นหาอาจกรองโพสต์บางส่วน และการไม่เห็นโพสต์ตัวเองในผลค้นหาไม่ได้แปลว่าไม่มีผู้ติดตามเห็น คอยติดตามประกาศจากผู้จัด",
-    trendStep9: "<strong>9. เข้าใจการแสดงผลของ Trends</strong><br>Trends ของ X เป็นหัวข้อที่กำลังได้รับความสนใจ ไม่ใช่เพียงหัวข้อที่มีโพสต์จำนวนมากมาเป็นเวลานาน ระบบพิจารณาหลายสัญญาณและอาจปรับตามบัญชี ความสนใจ และตำแหน่งที่ตั้งของผู้ใช้ จึงไม่มีจำนวนโพสต์หรือสูตรที่รับประกันว่าจะติดเทรนด์",
-    trendStep10: "<strong>10. ร่วมกิจกรรมอย่างปลอดภัย</strong><br>ไม่เปิดเผยข้อมูลส่วนตัวหรือข้อมูลล็อกอิน ไม่กดลิงก์น่าสงสัย ไม่ใช้บริการที่ขอรหัสผ่านหรือสิทธิ์เข้าบัญชี และตรวจสอบแหล่งประกาศให้แน่ใจก่อนทำตามกิจกรรม",
+    trendStep1: "ตรวจสอบประกาศจากผู้จัดแคมเปญก่อนเริ่มกิจกรรม และยืนยันแฮชแท็ก ข้อความ และช่วงเวลาล่าสุด",
+    trendStep2: "เขียนโพสต์ด้วยเนื้อหาของตัวเอง ใช้แฮชแท็กให้ตรงตามประกาศ และแนะนำให้ใช้ไม่เกิน 2 แฮชแท็กต่อโพสต์",
+    trendStep3: "ร่วมสนทนาและมีส่วนร่วมกับโพสต์ที่เกี่ยวข้องอย่างจริงใจ โดยคำนึงถึงบริบทของบทสนทนา",
+    trendStep4: "หลีกเลี่ยงการโพสต์ข้อความเดิมหรือใกล้เคียงซ้ำ ๆ การประสานหลายบัญชีหรือชักชวนเพื่อปั่นยอด และการใช้ระบบอัตโนมัติหรือส่งรีพลายจำนวนมากเพื่อเพิ่มการมองเห็น",
+    trendStep5: "ตรวจสอบการแสดงผลและประกาศจากผู้จัดเป็นระยะ ไม่มีสูตรหรือจำนวนโพสต์ที่รับประกันว่าจะติดเทรนด์",
     trendNote: "หมายเหตุ: X ตรวจจับและจัดอันดับเทรนด์จากหลายสัญญาณ เช่น เนื้อหาโพสต์ บริบทของบัญชี และความเคลื่อนไหวในช่วงเวลา เทรนด์ที่แสดงอาจแตกต่างตามความสนใจและตำแหน่งที่ตั้งของผู้ใช้ จำนวนโพสต์เป็นเพียงหนึ่งในปัจจัย จึงไม่มีสูตรหรือจำนวนโพสต์ที่รับประกันผล โปรดปฏิบัติตามกฎ X และกติกาของผู้จัดแคมเปญ",
     trendSourcesLabel: "อ่านข้อมูลจาก X:",
     trendSourceTrends: "การทำงานของเทรนด์",
     trendSourceHashtags: "การใช้แฮชแท็ก",
     trendSourceRules: "นโยบายพฤติกรรมที่ไม่เป็นธรรม",
-    trendSourceFAQ: "คำถามเกี่ยวกับเทรนด์",
-    trendSourceSearch: "กฎการค้นหา",
-    trendSourceRepost: "วิธีรีโพสต์และโควต",
     votingSubtitle: "รวมกิจกรรมโหวต",
     votingDescription: "รวมกิจกรรมโหวตที่เปิดให้เข้าร่วม พร้อมลิงก์และรายละเอียด",
     votingEmpty: "ขณะนี้ยังไม่มีลิงก์โหวตที่ประกาศ สามารถเพิ่มกิจกรรมใหม่ได้เมื่อมีแคมเปญ",
@@ -2598,24 +2606,16 @@ const translations = {
     trendSubtitle: "Hashtag trending guide",
     trendDescription: "A guide to joining hashtag campaigns respectfully and following campaign rules.",
     readGuide: "Read the trending guide",
-    trendStep1: "<strong>1. Check the campaign announcement first</strong><br>Read the trend team or organiser’s latest post carefully. Confirm the date, time and time zone, exact hashtag/keyword, suggested wording and campaign rules. Follow the newest update if details change.",
-    trendStep2: "<strong>2. Prepare your account and post</strong><br>Check whether your account is public; protected posts may not be visible to everyone. Write in your own words, keep the post relevant to the artist or campaign, and proofread before publishing.",
-    trendStep3: "<strong>3. Use hashtags correctly</strong><br>Copy the hashtag exactly as announced. Avoid spaces or punctuation that break it, and use only relevant tags. X recommends no more than two hashtags per post for readability.",
-    trendStep4: "<strong>4. Make posts varied and meaningful</strong><br>Share original thoughts about works, talent, moments, news or your support. You do not need to repeat the same sentence in every post, and avoid attaching campaign tags to unrelated content.",
-    trendStep5: "<strong>5. Join relevant conversations</strong><br>You can publish original posts, reply to relevant posts, repost, or quote with your own comment. Keep contributions meaningful and on-topic; do not send repeated replies to many accounts.",
-    trendStep6: "<strong>6. Share with context</strong><br>Read and verify the original post before reposting or quoting. If you add a comment to a Quote post, provide your own context or opinion politely and relevantly.",
-    trendStep7: "<strong>7. Avoid spam-like activity</strong><br>Do not repeatedly post identical or near-identical content, post-and-delete to repost, use automation, send mass replies/mentions, or coordinate accounts to inflate metrics. These behaviors may be filtered from search and violate X rules.",
-    trendStep8: "<strong>8. Check posts and campaign updates</strong><br>Search the hashtag or campaign phrase to review the conversation and check visibility. Search may filter some posts; not seeing your post in search does not necessarily mean your followers cannot see it. Keep checking organiser updates.",
-    trendStep9: "<strong>9. Understand how Trends appear</strong><br>X Trends highlight topics gaining attention now, not simply topics with a large volume of posts over a long period. X uses multiple signals and may tailor Trends by account, interests and location. No post count or formula guarantees a Trend.",
-    trendStep10: "<strong>10. Keep participation safe</strong><br>Never share personal information or login details, avoid suspicious links and services asking for your password or account access, and verify the source of campaign announcements before following instructions.",
+    trendStep1: "Check the organiser's latest announcement for the exact hashtag, wording and campaign period.",
+    trendStep2: "Write an original, relevant post and use the hashtag exactly as announced. X recommends no more than two hashtags per post.",
+    trendStep3: "Take part in relevant conversations genuinely and keep your replies connected to the discussion.",
+    trendStep4: "Avoid repeatedly posting identical or near-identical content, coordinating accounts or people to inflate metrics, and using automation or high-volume replies to gain visibility.",
+    trendStep5: "Check campaign updates regularly. No formula or posting volume guarantees a place in Trends.",
     trendNote: "Note: X detects and ranks Trends using multiple signals, including post text, account context and activity over time. The Trends shown can vary with a user's interests and location. Post volume is only one factor, so no formula or posting count guarantees a result. Follow X Rules and the campaign organiser's instructions.",
     trendSourcesLabel: "Read X's guidance:",
     trendSourceTrends: "How Trends work",
     trendSourceHashtags: "Using hashtags",
     trendSourceRules: "Authenticity policy",
-    trendSourceFAQ: "Trends FAQ",
-    trendSourceSearch: "Search rules",
-    trendSourceRepost: "How to Repost and Quote",
     votingSubtitle: "Voting campaigns",
     votingDescription: "Explore active voting campaigns and participation links.",
     votingEmpty: "There are no announced voting links at the moment. New campaigns can be added when available.",
