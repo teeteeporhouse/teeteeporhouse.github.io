@@ -1251,8 +1251,9 @@ body.lang-th .schedule-group-title {
 .duo-feature-card{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);align-items:stretch;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#fff}
 .duo-feature-image{min-height:340px;background:linear-gradient(135deg,#EDE5F5,#E6EEF8)}
 .duo-feature-image img{display:block;width:100%;height:100%;min-height:340px;object-fit:cover}
-.duo-feature-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(26px,4.5vw,54px)}
-.duo-feature-copy h3{margin:0;font-family:var(--font-en);font-size:clamp(29px,4.2vw,46px);font-weight:800;letter-spacing:-.055em;line-height:1.08}
+.duo-feature-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(26px,4.5vw,54px);text-align:center}
+.duo-feature-copy h3{margin:0;font-family:var(--font-en);font-size:clamp(29px,4.2vw,46px);font-weight:800;letter-spacing:-.055em;line-height:1.08;text-align:center}
+.duo-feature-copy h3::after{content:"";display:block;width:58px;height:1.5px;margin:12px auto 0;border-radius:2px;background:linear-gradient(90deg,rgba(155,122,203,0) 0%,#A995D2 24%,#A5B6E0 76%,rgba(156,189,235,0) 100%)}
 .duo-feature-copy .duo-feature-thai{margin:9px 0 0;color:var(--muted);font-size:14px;letter-spacing:.02em}
 .duo-feature-cta{display:inline-block;margin-top:25px;padding-bottom:5px;border-bottom:1px solid var(--ink);font-size:10px;font-weight:700;letter-spacing:.12em;transition:opacity .2s ease}
 .duo-feature-cta:hover{opacity:.58}
