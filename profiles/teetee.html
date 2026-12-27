@@ -180,6 +180,8 @@
 .works-year-heading:after{content:"";height:1px;flex:1;background:var(--line)}
 .works-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .work-card{min-width:0;border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.work-card-link{display:block;color:inherit;text-decoration:none;border-radius:15px;outline-offset:4px}
+.work-card-link:focus-visible{outline:2px solid var(--tee);outline-offset:4px}
 .work-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(41,39,53,.07)}
 .work-art{aspect-ratio:3/4;display:flex;align-items:flex-end;padding:18px;position:relative;overflow:hidden;background:linear-gradient(145deg,#e9e0f2,#c9b8e8)}
 .work-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
@@ -343,10 +345,10 @@ html{scroll-padding-top:100px}
     </div>
     <div class="works-slider-wrap">
       <div class="works-slider" aria-label="ผลงานการแสดง" tabindex="0">
-        <article class="work-card"><div class="work-art friend"><img class="work-poster" src="../images/profiles/teetee/works/friend-benefit.jpg" alt="Friend Benefit series poster" loading="lazy"><span>FRIEND<br>BENEFIT</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Friend Benefit</h4><p class="work-upcoming-text">เร็ว ๆ นี้</p></div></article>
-        <article class="work-card"><div class="work-art duang"><img class="work-poster" src="../images/profiles/teetee/works/duang-with-you.jpg" alt="Duang with You series poster" loading="lazy"><span>DUANG<br>WITH YOU</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Duang with You</h4><p>2026</p></div></article>
-        <article class="work-card"><div class="work-art sky-us"><img class="work-poster" src="../images/profiles/teetee/works/your-sky-of-us.jpg" alt="Your Sky of Us series poster" loading="lazy"><span>YOUR SKY<br>OF US</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Your Sky of Us</h4><p>2025</p></div></article>
-        <article class="work-card"><div class="work-art"><img class="work-poster" src="../images/profiles/teetee/works/your-sky.jpg" alt="Your Sky series poster" loading="lazy"><span>YOUR SKY</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Your Sky</h4><p>2024</p></div></article>
+        <article class="work-card"><a class="work-card-link" href="../series/friend-benefit-series.html" aria-label="เปิดหน้าซีรีส์ Friend Benefit"><div class="work-art friend"><img class="work-poster" src="../images/series/friend-benefit.jpg" alt="Friend Benefit series poster" loading="lazy"><span>FRIEND<br>BENEFIT</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Friend Benefit</h4><p class="work-upcoming-text">เร็ว ๆ นี้</p></div></a></article>
+        <article class="work-card"><a class="work-card-link" href="../series/duang-with-you-series.html" aria-label="เปิดหน้าซีรีส์ Duang with You"><div class="work-art duang"><img class="work-poster" src="../images/series/duang-with-you.jpg" alt="Duang with You series poster" loading="lazy"><span>DUANG<br>WITH YOU</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Duang with You</h4><p>2026</p></div></a></article>
+        <article class="work-card"><a class="work-card-link" href="../series/your-sky-of-us-series.html" aria-label="เปิดหน้าซีรีส์ Your Sky of Us"><div class="work-art sky-us"><img class="work-poster" src="../images/series/your-sky-of-us.jpg" alt="Your Sky of Us series poster" loading="lazy"><span>YOUR SKY<br>OF US</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Your Sky of Us</h4><p>2025</p></div></a></article>
+        <article class="work-card"><a class="work-card-link" href="../series/your-sky-series.html" aria-label="เปิดหน้าซีรีส์ Your Sky"><div class="work-art"><img class="work-poster" src="../images/series/your-sky.jpg" alt="Your Sky series poster" loading="lazy"><span>YOUR SKY</span></div><div class="work-copy"><span class="work-type" data-th="ซีรีส์" data-en="SERIES">SERIES</span><h4>Your Sky</h4><p>2024</p></div></a></article>
       </div>
     </div>
   </section>
