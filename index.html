@@ -52,6 +52,7 @@ body {
 }
 body.lang-en {
   font-family: var(--font-en);
+  font-size: 14px; /* Slightly smaller English typography without scaling the whole layout */
 }
 body.menu-open {
   overflow: hidden;
@@ -2126,6 +2127,31 @@ body.lang-en .bilingual-section-th {
 }
 </style>
 <style id="language-typography-hierarchy">
+
+/* English mode: subtly reduce typography only; preserve page scale and layout. */
+body.lang-en .section-heading h2 {
+  font-size: clamp(27px, 3.8vw, 41px);
+}
+body.lang-en .hero-center h1 {
+  font-size: clamp(40px, 7vw, 75px);
+}
+body.lang-en .hero-center .hero-tagline {
+  font-size: clamp(12px, 1.6vw, 15px);
+}
+body.lang-en .section-heading p,
+body.lang-en .intro-copy p,
+body.lang-en .works-copy p,
+body.lang-en .archive-card p {
+  font-size: 12px;
+}
+@media (max-width: 640px) {
+  body.lang-en .section-heading h2 {
+    font-size: clamp(22px, 5.7vw, 28px);
+  }
+  body.lang-en .hero-center h1 {
+    font-size: clamp(36px, 7vw, 68px);
+  }
+}
 
 /* Language switch changes text only; typography sizes remain unchanged. */
 body.lang-th .section-heading h2 {
