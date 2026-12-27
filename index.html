@@ -515,6 +515,10 @@ body.lang-th .section-heading h2 {
 .intro-copy p:last-child {
   margin-bottom: 0;
 }
+.duo-profile-link{color:inherit;text-decoration:none;cursor:pointer}
+.duo-profile-link .duo-profile-cta{display:inline-flex;align-items:center;gap:10px;margin-top:15px;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:1.4px}
+.duo-profile-link:hover .duo-profile-cta{color:var(--ink)}
+.duo-profile-link:focus-visible{outline:2px solid #AFA0C8;outline-offset:5px}
 /* PROFILES */
 .profiles-section {
   background: #F3F0ED;
@@ -2256,12 +2260,13 @@ body.lang-en .section-heading p {
       <div class="section-heading">
         <div class="eyebrow">FEATURED PROFILE</div>
       </div>
-      <div class="duo-feature-card">
+      <a class="duo-feature-card duo-profile-link" href="profiles/teeteepor.html" aria-label="View TEETEEPOR profile">
         <div class="duo-feature-image"><img src="images/profiles/teeteepor/teeteepor-main.jpg" alt="TEETEEPOR — ตี๋ตี๋ป๋อ" loading="lazy"></div>
         <div class="duo-feature-copy">
           <h3>TEETEEPOR</h3>
+          <span class="duo-profile-cta">VIEW PROFILE <span aria-hidden="true">↗</span></span>
         </div>
-      </div>
+      </a>
     </div>
   </section>
   <!-- PROFILES -->
@@ -2377,10 +2382,28 @@ body.lang-en .section-heading p {
             <p data-i18n="brandsDesc">งานแบรนด์และโปรเจกต์</p>
           </div>
         </a>
+        <a class="archive-card" href="awards.html">
+          <div>
+            <h3>AWARDS</h3>
+            <p data-i18n="awardsDesc">รางวัล การเสนอชื่อ และความสำเร็จ</p>
+          </div>
+        </a>
         <a class="archive-card" href="fashion.html">
           <div>
             <h3>FASHION</h3>
-            <p data-i18n="fashionDesc">แฟชั่น ลุค และงานแฟชั่น</p>
+            <p data-i18n="fashionDesc">แฟชั่น ลุค และแฟชั่นเซ็ต</p>
+          </div>
+        </a>
+        <a class="archive-card" href="fashion-week.html">
+          <div>
+            <h3>FASHION WEEK</h3>
+            <p data-i18n="fashionWeekDesc">งานแฟชั่นวีคและการปรากฏตัวในงานแฟชั่น</p>
+          </div>
+        </a>
+        <a class="archive-card" href="media.html">
+          <div>
+            <h3>MEDIA</h3>
+            <p data-i18n="mediaDesc">บทสัมภาษณ์ บทความ และสื่อจากสำนักต่าง ๆ</p>
           </div>
         </a>
         <a class="archive-card" href="gallery.html">
@@ -2511,7 +2534,10 @@ const translations = {
     varietyDesc: "รายการและคอนเทนต์",
     concertsDesc: "เวทีและการแสดง",
     brandsDesc: "งานแบรนด์และโปรเจกต์",
-    fashionDesc: "แฟชั่น ลุค และงานแฟชั่น",
+    awardsDesc: "รางวัล การเสนอชื่อ และความสำเร็จ",
+    fashionDesc: "แฟชั่น ลุค และแฟชั่นเซ็ต",
+    fashionWeekDesc: "งานแฟชั่นวีคและการปรากฏตัวในงานแฟชั่น",
+    mediaDesc: "บทสัมภาษณ์ บทความ และสื่อจากสำนักต่าง ๆ",
     pastEventsDesc: "ย้อนชมช่วงเวลาที่ผ่านมา",
     scheduleTitle: "ตารางงานที่กำลังจะมาถึง",
     fullSchedule: "ตารางงานทั้งหมด",
@@ -2587,7 +2613,10 @@ const translations = {
     varietyDesc: "Shows and content",
     concertsDesc: "Stages and performances",
     brandsDesc: "Brand projects and collaborations",
-    fashionDesc: "Fashion looks, styling and fashion events",
+    awardsDesc: "Awards, nominations and achievements",
+    fashionDesc: "Fashion looks, styling and editorial sets",
+    fashionWeekDesc: "Fashion Week appearances and coverage",
+    mediaDesc: "Interviews, articles and press features",
     pastEventsDesc: "Looking back at past moments",
     scheduleTitle: "Upcoming schedule.",
     fullSchedule: "Full schedule",
