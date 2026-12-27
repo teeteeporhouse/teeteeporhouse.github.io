@@ -30,6 +30,40 @@ h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.1;letter-spacing:-.04em;margin
 <p class="th-title">แฟชั่น ลุค และแฟชั่นเซ็ต</p>
 <p class="intro">Fashion, looks and editorial sets</p>
 <div class="archive-note">พื้นที่รวบรวมลุค แฟชั่นเซ็ต และรายละเอียดแฟชั่นของตี๋ตี๋ป๋อ<br>ข้อมูลและรายการจะทยอยเพิ่มเมื่อมีรายละเอียดพร้อมเผยแพร่</div>
+
+<style>
+.archive-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.archive-item{padding:22px 24px;background:#fff;border:1px solid var(--line)}
+.archive-item h2{margin:0 0 7px;font-size:18px;line-height:1.4}
+.archive-item p{margin:0;color:var(--muted);font-size:12px}
+.archive-item-meta{margin-top:12px;color:var(--muted);font-size:10px;letter-spacing:.05em}
+@media(max-width:640px){.archive-items{grid-template-columns:1fr;gap:10px}.archive-item{padding:18px}}
+</style>
+<div id="archiveItems" class="archive-items" aria-live="polite"></div>
+<script>
+(async function(){
+ const target=document.getElementById('archiveItems');
+ const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ try{
+  const response=await fetch('data/fashion.json',{cache:'no-cache'});
+  if(!response.ok) throw new Error('Archive data not found');
+  const data=await response.json();
+  const items=Array.isArray(data)?data:(Array.isArray(data.items)?data.items:[]);
+  const valid=items.filter(item=>item&& (item.title||item.name));
+  if(!valid.length){target.innerHTML='<p class="intro">รายการจะทยอยเพิ่มเมื่อมีข้อมูลที่ตรวจสอบได้</p>';return;}
+  target.innerHTML=valid.map(item=>{
+   const title=escapeHTML(item.title||item.name);
+   const description=escapeHTML(item.description||item.summary||'');
+   const date=escapeHTML(item.date||item.year||'');
+   const source=escapeHTML(item.source||item.outlet||item.brand||item.event||'');
+   const url=String(item.url||'');
+   const safeURL=/^https?:\/\//i.test(url)?url:'';
+   return '<article class="archive-item"><h2>'+title+'</h2><p>'+description+'</p><div class="archive-item-meta">'+[date,source].filter(Boolean).join(' · ')+'</div>'+(safeURL?'<p><a class="text-link" href="'+escapeHTML(safeURL)+'" target="_blank" rel="noopener noreferrer">OPEN SOURCE ↗</a></p>':'')+'</article>';
+  }).join('');
+ }catch(error){console.warn('Archive data loading failed:',error);target.innerHTML='<p class="intro">ไม่สามารถโหลดข้อมูลได้ในขณะนี้</p>';}
+})();
+</script>
+
 <a class="back" href="index.html#archive">← กลับสู่ KEEP THE MOMENTS</a>
 </main>
 </body>
