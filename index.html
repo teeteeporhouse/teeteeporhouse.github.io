@@ -220,6 +220,7 @@ body.lang-th .section-heading h2 {
   align-items: center;
   justify-content: center;
   gap: 5px;
+  position: relative;
   width: 40px;
   height: 40px;
   padding: 0;
@@ -229,16 +230,28 @@ body.lang-th .section-heading h2 {
   cursor: pointer;
 }
 .menu-toggle span {
+  display: block;
   width: 14px;
   height: 1.5px;
+  flex: 0 0 1.5px;
   background: var(--ink);
-  transition: transform .2s ease;
+  transform-origin: center;
+  transition: top .2s ease, transform .2s ease;
+}
+.menu-toggle[aria-expanded="true"] {
+  gap: 0;
+}
+.menu-toggle[aria-expanded="true"] span {
+  position: absolute;
+  top: calc(50% - .75px);
+  left: 50%;
+  margin-left: -7px;
 }
 .menu-toggle[aria-expanded="true"] span:first-child {
-  transform: translateY(3.25px) rotate(45deg);
+  transform: rotate(45deg);
 }
 .menu-toggle[aria-expanded="true"] span:last-child {
-  transform: translateY(-3.25px) rotate(-45deg);
+  transform: rotate(-45deg);
 }
 /* NAVIGATION */
 .menu-overlay {
