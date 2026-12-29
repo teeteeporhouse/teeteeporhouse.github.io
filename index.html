@@ -246,7 +246,8 @@ body.lang-th .section-heading h2 {
   z-index: 90;
   inset: var(--header-height) 0 0;
   display: none;
-  background: rgba(41,39,53,.25);
+  background: rgba(41,39,53,.28);
+  backdrop-filter: blur(2px);
 }
 .menu-overlay.visible {
   display: block;
@@ -255,15 +256,21 @@ body.lang-th .section-heading h2 {
   position: absolute;
   top: 0;
   right: 0;
-  width: min(360px, 100%);
+  width: min(390px, 100%);
   height: 100%;
-  padding: 30px;
+  padding: 34px 32px 42px;
   overflow-y: auto;
   background: var(--paper);
-  box-shadow: -12px 20px 50px rgba(41,39,53,.08);
+  border-left: 1px solid rgba(41,39,53,.05);
+  box-shadow: -16px 20px 55px rgba(41,39,53,.10);
 }
 .menu-label {
-  margin-bottom: 16px;
+  margin: 0 0 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 11px;
+  letter-spacing: .18em;
 }
 .menu-links {
   display: flex;
@@ -273,14 +280,23 @@ body.lang-th .section-heading h2 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 0;
+  min-height: 46px;
+  padding: 12px 2px;
   border-bottom: 1px solid var(--line);
-  font-size: 16px;
+  color: var(--ink);
+  font-size: 15px;
   font-weight: 500;
-  transition: padding .2s ease;
+  transition: color .18s ease, padding .18s ease, border-color .18s ease;
 }
-.menu-links a:hover {
-  padding-left: 6px;
+.menu-links a:hover,
+.menu-links a:focus-visible {
+  padding-left: 8px;
+  color: var(--tee, #8E78B8);
+  border-bottom-color: currentColor;
+}
+.menu-links a:focus-visible {
+  outline: 2px solid var(--tee, #8E78B8);
+  outline-offset: 3px;
 }
 .menu-links a span:last-child {
   color: var(--muted);
@@ -288,12 +304,24 @@ body.lang-th .section-heading h2 {
   font-size: 11px;
 }
 .menu-group-label {
-  margin: 28px 0 8px;
+  margin: 27px 0 7px;
+  padding-top: 19px;
+  border-top: 1px solid var(--line);
   color: var(--muted);
   font-family: var(--font-en);
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: .15em;
+  letter-spacing: .16em;
+}
+@media (max-width: 600px) {
+  .menu-panel {
+    width: min(390px, 100%);
+    padding: 27px 24px 36px;
+  }
+  .menu-links a {
+    min-height: 44px;
+    font-size: 15px;
+  }
 }
 /* HERO */
 .hero {
@@ -2210,12 +2238,12 @@ body.lang-th .support-description {
 <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
   <nav class="menu-panel" id="menuPanel" aria-label="เมนูหลัก">
     <div class="eyebrow menu-label" data-i18n="menu">MENU</div>
+    <div class="menu-group-label menu-main-label">MAIN</div>
     <div class="menu-links">
       <a href="index.html"><span data-i18n="home">หน้าหลัก</span></a>
       <a href="profiles.html"><span data-i18n="profiles">โปรไฟล์</span></a>
       <a href="series.html"><span data-i18n="works">ผลงาน</span></a>
       <a href="schedule.html"><span data-i18n="schedule">ตารางงาน</span></a>
-      <a href="#support"><span data-i18n="supportNav">Trend & Voting</span></a>
     </div>
     <div class="menu-group-label" data-i18n="discover">DISCOVER</div>
     <div class="menu-links">
@@ -2228,6 +2256,11 @@ body.lang-th .support-description {
     <div class="menu-group-label" data-i18n="archive">ARCHIVE</div>
     <div class="menu-links">
       <a href="past-events.html"><span data-i18n="pastEvents">กิจกรรมที่ผ่านมา</span></a>
+    </div>
+    <div class="menu-group-label menu-support-label" data-i18n="supportGroup">SUPPORT</div>
+    <div class="menu-links">
+      <a href="#trend-guide"><span data-i18n="trendSubtitle">คู่มือการเทรนด์แฮชแท็ก</span></a>
+      <a href="#voting"><span data-i18n="votingSubtitle">รวมกิจกรรมโหวต</span></a>
     </div>
   </nav>
 </div>
@@ -2337,7 +2370,7 @@ body.lang-th .support-description {
     <div class="container">
       <div class="section-heading">
         <div>
-          <h2 class="bilingual-section-title">WORKS & BEYOND</h2>
+          <h2 class="bilingual-section-title">ACTING WORKS</h2>
           <p class="bilingual-section-th">ผลงานการแสดง</p>
         </div>
       </div>
@@ -2453,7 +2486,7 @@ body.lang-th .support-description {
         </div>
       </div>
       <div class="support-grid">
-        <article class="support-card trend">
+        <article class="support-card trend" id="trend-guide">
           <div class="support-card-top"><span class="support-index">GUIDE</span></div>
           <h3>TREND GUIDE</h3>
           <p class="support-thai-title" data-i18n="trendSubtitle">คู่มือการเทรนด์แฮชแท็ก</p>
@@ -2471,7 +2504,7 @@ body.lang-th .support-description {
             <div class="trend-sources"><span data-i18n="trendSourcesLabel">อ่านข้อมูลจาก X:</span> <a href="https://help.x.com/en/resources/recommender-systems/trends-recommendations" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceTrends">การทำงานของเทรนด์</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/using-x/how-to-use-hashtags" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceHashtags">การใช้แฮชแท็ก</a><span aria-hidden="true"> · </span><a href="https://help.x.com/en/rules-and-policies/authenticity" target="_blank" rel="noopener noreferrer" data-i18n="trendSourceRules">นโยบายพฤติกรรมที่ไม่เป็นธรรม</a></div>
           </div>
         </article>
-        <article class="support-card voting">
+        <article class="support-card voting" id="voting">
           <div class="support-card-top"><span class="support-index">CAMPAIGN</span></div>
           <h3>VOTING</h3>
           <p class="support-thai-title" data-i18n="votingSubtitle">รวมกิจกรรมโหวต</p>
@@ -2571,6 +2604,7 @@ const translations = {
     openMenu: "เปิดเมนูนำทาง",
     duoProfileThai: "ตี๋ตี๋ป๋อ",
     supportNav: "เทรนด์และโหวต",
+    supportGroup: "SUPPORT",
     supportTitle: "ร่วมสนับสนุนตี๋ตี๋ป๋อ",
     supportIntro: "รวมแนวทางการเทรนด์และลิงก์กิจกรรมโหวตสำหรับแฟน ๆ",
     trendSubtitle: "คู่มือการเทรนด์แฮชแท็ก",
@@ -2650,6 +2684,7 @@ const translations = {
     openMenu: "Open navigation menu",
     duoProfileThai: "TeeTee and Por",
     supportNav: "Trend & Voting",
+    supportGroup: "SUPPORT",
     supportTitle: "Support TeeTee and Por",
     supportIntro: "Trending guidance and voting links for fans.",
     trendSubtitle: "Hashtag trending guide",
