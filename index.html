@@ -2166,6 +2166,28 @@ body.lang-th .schedule-group-title {
 body.lang-en .bilingual-section-th {
   display: none !important;
 }
+
+/* ARCHIVE — refined editorial magazine grouping */
+.archive-groups { display:grid; gap:42px; margin-top:32px; }
+ .archive-group-label { display:block; margin:0 0 14px; padding:22px 0 3px; border:0; border-bottom:1px solid rgba(139,107,177,.38); background-image:none; }
+.archive-group:nth-child(2) .archive-group-label { border-bottom-color:rgba(91,139,198,.50); }
+.archive-group:nth-child(3) .archive-group-label { border-bottom-color:rgba(201,107,117,.38); }
+.archive-group-label h3 { margin:0; color:#38313F; font:600 clamp(16px,1.75vw,20px)/1.2 var(--font-en); letter-spacing:.035em; }\n.archive-group-label .archive-group-th { margin:2px 0 0 !important; color:var(--muted); font-family:var(--font-th) !important; font-size:1px !important; font-weight:100 !important; line-height:1px !important; letter-spacing:0 !important; }\nbody.lang-en .archive-group-label .archive-group-th { display:none !important; }
+
+.archive-group .archive-grid { border-top:0; }
+.archive-group .archive-card { display:grid; grid-template-columns:minmax(150px,.7fr) minmax(0,1.3fr); align-items:center; gap:18px; }
+.archive-group .archive-card h4 { margin:0; font:600 14px/1.4 var(--font-en); letter-spacing:.08em; }
+.archive-group .archive-card p { text-align:right; margin:0; font:400 12px/1.6 var(--font-th); }
+@media (max-width:640px) {
+ .archive-groups { gap:30px; margin-top:22px; }
+ .archive-group-label { margin-bottom:10px; padding:19px 0 2px; }
+ .archive-group-label h3 { font-size:16px; letter-spacing:.025em; }
+
+ .archive-group .archive-card { grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr); gap:10px; padding:14px 1px; }
+ .archive-group .archive-card h4 { font-size:10px; letter-spacing:.05em; }
+ .archive-group .archive-card p { font-size:10px; }
+}
+
 </style>
 <style id="language-typography-hierarchy">
 
@@ -2406,67 +2428,62 @@ body.lang-th .support-description {
           เลือกย้อนชมผ่านอีเวนต์ ภาพถ่าย และคอนเทนต์ต่าง ๆ
         </p>
       </div>
-      <div class="archive-grid">
-        <a class="archive-card" href="events.html">
-          <div>
-            <h3>EVENTS</h3>
-            <p data-i18n="eventsDesc">กิจกรรมและการปรากฏตัว</p>
+      <div class="archive-groups">
+        <div class="archive-group">
+          <div class="archive-group-label"><div><h3>ACTIVITIES</h3><p class="archive-group-th">กิจกรรม</p></div></div>
+          <div class="archive-grid">
+            <a class="archive-card" href="events.html">
+              <h4>EVENTS</h4>
+              <p data-i18n="eventsDesc">กิจกรรมและการปรากฏตัว</p>
+            </a>
+            <a class="archive-card" href="concerts.html">
+              <h4>CONCERTS</h4>
+              <p data-i18n="concertsDesc">เวทีและการแสดง</p>
+            </a>
+            <a class="archive-card" href="past-events.html">
+              <h4>PAST EVENTS</h4>
+              <p data-i18n="pastEventsDesc">ย้อนชมช่วงเวลาที่ผ่านมา</p>
+            </a>
           </div>
-        </a>
-        <a class="archive-card" href="variety.html">
-          <div>
-            <h3>VARIETY</h3>
-            <p data-i18n="varietyDesc">รายการและคอนเทนต์</p>
+        </div>
+        <div class="archive-group">
+          <div class="archive-group-label"><div><h3>CONTENT &amp; MEDIA</h3><p class="archive-group-th">สื่อและคอนเทนต์</p></div></div>
+          <div class="archive-grid">
+            <a class="archive-card" href="variety.html">
+              <h4>VARIETY</h4>
+              <p data-i18n="varietyDesc">รายการและคอนเทนต์</p>
+            </a>
+            <a class="archive-card" href="media.html">
+              <h4>MEDIA</h4>
+              <p data-i18n="mediaDesc">บทสัมภาษณ์ บทความ และสื่อจากสำนักต่าง ๆ</p>
+            </a>
+            <a class="archive-card" href="gallery.html">
+              <h4>GALLERY</h4>
+              <p data-i18n="galleryDesc">ภาพความทรงจำ</p>
+            </a>
           </div>
-        </a>
-        <a class="archive-card" href="concerts.html">
-          <div>
-            <h3>CONCERTS</h3>
-            <p data-i18n="concertsDesc">เวทีและการแสดง</p>
+        </div>
+        <div class="archive-group">
+          <div class="archive-group-label"><div><h3>CAREER &amp; COLLABORATIONS</h3><p class="archive-group-th">ผลงานและความร่วมมือ</p></div></div>
+          <div class="archive-grid">
+            <a class="archive-card" href="brands.html">
+              <h4>BRANDS</h4>
+              <p data-i18n="brandsDesc">งานแบรนด์และโปรเจกต์</p>
+            </a>
+            <a class="archive-card" href="awards.html">
+              <h4>AWARDS</h4>
+              <p data-i18n="awardsDesc">รางวัล การเสนอชื่อ และความสำเร็จ</p>
+            </a>
+            <a class="archive-card" href="fashion.html">
+              <h4>FASHION</h4>
+              <p data-i18n="fashionDesc">แฟชั่น ลุค และแฟชั่นเซ็ต</p>
+            </a>
+            <a class="archive-card" href="fashion-week.html">
+              <h4>FASHION WEEK</h4>
+              <p data-i18n="fashionWeekDesc">งานแฟชั่นวีคและการปรากฏตัวในงานแฟชั่น</p>
+            </a>
           </div>
-        </a>
-        <a class="archive-card" href="brands.html">
-          <div>
-            <h3>BRANDS</h3>
-            <p data-i18n="brandsDesc">งานแบรนด์และโปรเจกต์</p>
-          </div>
-        </a>
-        <a class="archive-card" href="awards.html">
-          <div>
-            <h3>AWARDS</h3>
-            <p data-i18n="awardsDesc">รางวัล การเสนอชื่อ และความสำเร็จ</p>
-          </div>
-        </a>
-        <a class="archive-card" href="fashion.html">
-          <div>
-            <h3>FASHION</h3>
-            <p data-i18n="fashionDesc">แฟชั่น ลุค และแฟชั่นเซ็ต</p>
-          </div>
-        </a>
-        <a class="archive-card" href="fashion-week.html">
-          <div>
-            <h3>FASHION WEEK</h3>
-            <p data-i18n="fashionWeekDesc">งานแฟชั่นวีคและการปรากฏตัวในงานแฟชั่น</p>
-          </div>
-        </a>
-        <a class="archive-card" href="media.html">
-          <div>
-            <h3>MEDIA</h3>
-            <p data-i18n="mediaDesc">บทสัมภาษณ์ บทความ และสื่อจากสำนักต่าง ๆ</p>
-          </div>
-        </a>
-        <a class="archive-card" href="gallery.html">
-          <div>
-            <h3>GALLERY</h3>
-            <p data-i18n="galleryDesc">ภาพความทรงจำ</p>
-          </div>
-        </a>
-        <a class="archive-card" href="past-events.html">
-          <div>
-            <h3>PAST EVENTS</h3>
-            <p data-i18n="pastEventsDesc">ย้อนชมช่วงเวลาที่ผ่านมา</p>
-          </div>
-        </a>
+        </div>
       </div>
     </div>
   </section>
