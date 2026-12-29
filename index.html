@@ -2169,10 +2169,15 @@ body.lang-en .bilingual-section-th {
 
 /* ARCHIVE — refined editorial magazine grouping */
 .archive-groups { display:grid; gap:42px; margin-top:32px; }
- .archive-group-label { display:block; margin:0 0 14px; padding:22px 0 3px; border:0; border-bottom:1px solid rgba(139,107,177,.38); background-image:none; }
-.archive-group:nth-child(2) .archive-group-label { border-bottom-color:rgba(91,139,198,.50); }
-.archive-group:nth-child(3) .archive-group-label { border-bottom-color:rgba(201,107,117,.38); }
-.archive-group-label h3 { margin:0; color:#38313F; font:600 clamp(16px,1.75vw,20px)/1.2 var(--font-en); letter-spacing:.035em; }\n.archive-group-label .archive-group-th { margin:2px 0 0 !important; color:var(--muted); font-family:var(--font-th) !important; font-size:1px !important; font-weight:100 !important; line-height:1px !important; letter-spacing:0 !important; }\nbody.lang-en .archive-group-label .archive-group-th { display:none !important; }
+ .archive-group-label { display:block; box-sizing:border-box; min-height:57px; margin:0 0 14px; padding:18px 0 15px; border:0; border-bottom:1px solid rgba(139,107,177,.35); background:none; }
+.archive-group:nth-child(2) .archive-group-label { border-bottom-color:rgba(113,152,200,.42); }
+.archive-group:nth-child(3) .archive-group-label { border-bottom-color:rgba(193,122,136,.38); }
+.archive-group-label h3 { margin:0; display:flex; align-items:center; gap:9px; color:#38313F; font:600 clamp(16px,1.75vw,20px)/22px var(--font-en); letter-spacing:.035em; }
+.archive-group-label .archive-heading-icon { width:17px; height:17px; flex:0 0 17px; display:inline-flex; align-items:center; justify-content:center; }
+.archive-group-label .archive-heading-icon svg { width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; }
+.archive-group:nth-child(1) .archive-heading-icon { color:#9275B6; }
+.archive-group:nth-child(2) .archive-heading-icon { color:#7198C8; }
+.archive-group:nth-child(3) .archive-heading-icon { color:#C17A88; }\n.archive-group-label .archive-group-th { margin:2px 0 0 !important; color:var(--muted); font-family:var(--font-th) !important; font-size:1px !important; font-weight:100 !important; line-height:1px !important; letter-spacing:0 !important; }\nbody.lang-en .archive-group-label .archive-group-th { display:none !important; }
 
 .archive-group .archive-grid { border-top:0; }
 .archive-group .archive-card { display:grid; grid-template-columns:minmax(150px,.7fr) minmax(0,1.3fr); align-items:center; gap:18px; }
@@ -2180,8 +2185,8 @@ body.lang-en .bilingual-section-th {
 .archive-group .archive-card p { text-align:right; margin:0; font:400 12px/1.6 var(--font-th); }
 @media (max-width:640px) {
  .archive-groups { gap:30px; margin-top:22px; }
- .archive-group-label { margin-bottom:10px; padding:19px 0 2px; }
- .archive-group-label h3 { font-size:16px; letter-spacing:.025em; }
+ .archive-group-label { min-height:53px; margin-bottom:10px; padding:16px 0 14px; }
+ .archive-group-label h3 { font-size:16px; line-height:22px; letter-spacing:.025em; }
 
  .archive-group .archive-card { grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr); gap:10px; padding:14px 1px; }
  .archive-group .archive-card h4 { font-size:10px; letter-spacing:.05em; }
@@ -2430,7 +2435,7 @@ body.lang-th .support-description {
       </div>
       <div class="archive-groups">
         <div class="archive-group">
-          <div class="archive-group-label"><div><h3>ACTIVITIES</h3><p class="archive-group-th">กิจกรรม</p></div></div>
+          <div class="archive-group-label"><div><h3><span class="archive-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18M9 16l2 2 4-4"/></svg></span>ACTIVITIES</h3></div></div>
           <div class="archive-grid">
             <a class="archive-card" href="events.html">
               <h4>EVENTS</h4>
@@ -2447,7 +2452,7 @@ body.lang-th .support-description {
           </div>
         </div>
         <div class="archive-group">
-          <div class="archive-group-label"><div><h3>CONTENT &amp; MEDIA</h3><p class="archive-group-th">สื่อและคอนเทนต์</p></div></div>
+          <div class="archive-group-label"><div><h3><span class="archive-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5z"/><path d="M8 8h8M8 11h8M8 14h5"/><path d="M3 6.5v13a1.5 1.5 0 0 0 1.5 1.5H19"/></svg></span>CONTENT &amp; MEDIA</h3></div></div>
           <div class="archive-grid">
             <a class="archive-card" href="variety.html">
               <h4>VARIETY</h4>
@@ -2464,7 +2469,7 @@ body.lang-th .support-description {
           </div>
         </div>
         <div class="archive-group">
-          <div class="archive-group-label"><div><h3>CAREER &amp; COLLABORATIONS</h3><p class="archive-group-th">ผลงานและความร่วมมือ</p></div></div>
+          <div class="archive-group-label"><div><h3><span class="archive-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m9.5 8 1.7 1.7L14.8 6"/><path d="M8 13.5 6.5 22l5.5-3 5.5 3-1.5-8.5"/></svg></span>CAREER &amp; COLLABORATIONS</h3></div></div>
           <div class="archive-grid">
             <a class="archive-card" href="brands.html">
               <h4>BRANDS</h4>
