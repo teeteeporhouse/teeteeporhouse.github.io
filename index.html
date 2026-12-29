@@ -2187,12 +2187,13 @@ body.lang-en .bilingual-section-th {
  .archive-group-label { display:block; box-sizing:border-box; min-height:57px; margin:0 0 14px; padding:18px 0 15px; border:0; border-bottom:1px solid rgba(139,107,177,.35); background:none; }
 .archive-group:nth-child(2) .archive-group-label { border-bottom-color:rgba(113,152,200,.42); }
 .archive-group:nth-child(3) .archive-group-label { border-bottom-color:rgba(193,122,136,.38); }
+.archive-group-label > div { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .archive-group-label h3 { margin:0; display:flex; align-items:center; gap:9px; color:#38313F; font:600 clamp(16px,1.75vw,20px)/22px var(--font-en); letter-spacing:.035em; }
 .archive-group-label .archive-heading-icon { width:17px; height:17px; flex:0 0 17px; display:inline-flex; align-items:center; justify-content:center; }
 .archive-group-label .archive-heading-icon svg { width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; }
 .archive-group:nth-child(1) .archive-heading-icon { color:#9275B6; }
 .archive-group:nth-child(2) .archive-heading-icon { color:#7198C8; }
-.archive-group:nth-child(3) .archive-heading-icon { color:#C17A88; }\n.archive-group-label .archive-group-th { margin:2px 0 0 !important; color:var(--muted); font-family:var(--font-th) !important; font-size:1px !important; font-weight:100 !important; line-height:1px !important; letter-spacing:0 !important; }\nbody.lang-en .archive-group-label .archive-group-th { display:none !important; }
+.archive-group:nth-child(3) .archive-heading-icon { color:#C17A88; }\n.archive-group-label .archive-group-th { margin:0 !important; flex:0 0 auto; color:var(--muted); font-family:var(--font-th) !important; font-size:12px !important; font-weight:400 !important; line-height:1.4 !important; letter-spacing:0 !important; text-align:right; }\nbody.lang-en .archive-group-label .archive-group-th { display:none !important; }
 
 .archive-group .archive-grid { border-top:0; }
 .archive-group .archive-card { display:grid; grid-template-columns:minmax(150px,.7fr) minmax(0,1.3fr); align-items:center; gap:18px; }
@@ -2202,6 +2203,7 @@ body.lang-en .bilingual-section-th {
  .archive-groups { gap:30px; margin-top:22px; }
  .archive-group-label { min-height:53px; margin-bottom:10px; padding:16px 0 14px; }
  .archive-group-label h3 { font-size:16px; line-height:22px; letter-spacing:.025em; }
+ .archive-group-label .archive-group-th { font-size:11px !important; }
 
  .archive-group .archive-card { grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr); gap:10px; padding:14px 1px; }
  .archive-group .archive-card h4 { font-size:10px; letter-spacing:.05em; }
