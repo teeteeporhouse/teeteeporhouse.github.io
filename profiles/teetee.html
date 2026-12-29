@@ -573,7 +573,30 @@ html[lang="en"] .hero-thai{display:none!important}
   .site-footer .back-top{min-width:132px;padding:8px 16px}
 }
 
-</style></head>
+</style>
+<style>
+/* PROFILE HERO — use the image's natural ratio to remove empty space without cropping */
+.hero-image{
+  height:auto !important;
+  min-height:0 !important;
+  max-height:none !important;
+  overflow:hidden;
+  background:transparent;
+  border-radius:0 0 16px 16px;
+}
+.hero-image img{
+  position:relative !important;
+  inset:auto !important;
+  display:block;
+  width:100%;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:initial !important;
+  object-position:center;
+  background:transparent;
+}
+</style>
+</head>
 <body>
 <header class="site-header">
 <div class="container header-inner">
