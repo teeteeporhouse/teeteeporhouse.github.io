@@ -2787,7 +2787,8 @@ function setLanguage(language) {
   }
   updateMenuAccessibility();
   renderSchedule();
-  if (votingItems.length) renderVoting(votingItems);
+  // Refresh the voting empty-state text on every language switch, even when there are no campaigns.
+  renderVoting(votingItems);
 }
 function getSavedLanguage() {
   try {
