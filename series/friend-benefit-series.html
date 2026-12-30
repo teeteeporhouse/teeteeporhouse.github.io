@@ -1176,6 +1176,22 @@ button {
   }
 }
 
+
+/* MOBILE SERIES INFO — compact balanced layout */
+@media (max-width:700px) {
+  .series-info { padding:16px 0 19px !important; }
+  .series-info-inner { width:88% !important; }
+  .series-meta { gap:8px !important; margin-bottom:7px !important; }
+  .status { padding:3px 9px !important; font-size:9px !important; letter-spacing:.5px !important; border-radius:4px !important; }
+  .series-category { font-size:10px !important; }
+  .detail-title-en { font-size:clamp(21px,6vw,29px) !important; line-height:1.16 !important; letter-spacing:.15px !important; }
+  .detail-title-th { margin-top:3px !important; font-size:clamp(17px,4.8vw,22px) !important; line-height:1.35 !important; }
+  .detail-description { margin-top:8px !important; font-size:11px !important; line-height:1.7 !important; max-width:100% !important; }
+  .streaming-links { gap:12px !important; margin-top:13px !important; }
+  .streaming-link.iqiyi-button { min-height:34px !important; padding:7px 15px !important; font-size:9px !important; border-radius:5px !important; }
+  .streaming-link { font-size:9px !important; gap:5px !important; }
+}
+
 </style>
 </head>
 
@@ -1239,17 +1255,6 @@ button {
 
 
 <main>
-
-<!-- BACK LINK -->
-<div class="back-area">
-  <a href="index.html#journey" class="back-btn">
-    ←
-    <span
-      data-th="กลับไปเส้นทางผลงาน"
-      data-en="BACK TO THE JOURNEY"
-    >กลับไปเส้นทางผลงาน</span>
-  </a>
-</div>
 
 <!-- POSTER BANNER -->
 <section class="poster-banner">
