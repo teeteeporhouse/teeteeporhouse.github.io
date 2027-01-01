@@ -1426,13 +1426,248 @@ button { font-family:inherit; }
   .menu-panel { padding: 16px 14px; }
 }
 </style>
+<style id="homepage-header-parity">
+
+/* HOMEPAGE HEADER PARITY — shared with index.html */
+:root { --header-height: 76px; }
+.site-header .container { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
+/* HEADER */
+.site-header {
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  height: var(--header-height);
+  background: rgba(250,249,247,.91);
+  border-bottom: 1px solid rgba(41,39,53,.07);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.brand {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 7px;
+  line-height: 1.1;
+}
+.brand-name {
+  color: var(--ink);
+  font-family: var(--font-en);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+.brand-subtitle {
+  margin-top: 0;
+  color: var(--ink);
+  font-family: var(--font-en);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.language-switch button {
+  padding: 6px;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+.language-switch button.active {
+  color: var(--ink);
+}
+.language-switch span {
+  color: #C9C5C1;
+}
+.menu-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: relative;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.menu-toggle span {
+  display: block;
+  width: 14px;
+  height: 1.5px;
+  flex: 0 0 1.5px;
+  background: var(--ink);
+  transform-origin: center;
+  transition: top .2s ease, transform .2s ease;
+}
+.menu-toggle[aria-expanded="true"] {
+  gap: 0;
+}
+.menu-toggle[aria-expanded="true"] span {
+  position: absolute;
+  top: calc(50% - .75px);
+  left: 50%;
+  margin-left: -7px;
+}
+.menu-toggle[aria-expanded="true"] span:first-child {
+  transform: rotate(45deg);
+}
+.menu-toggle[aria-expanded="true"] span:last-child {
+  transform: rotate(-45deg);
+}
+/* NAVIGATION */
+.menu-overlay {
+  position: fixed;
+  z-index: 90;
+  inset: var(--header-height) 0 0;
+  display: none;
+  background: rgba(41,39,53,.28);
+  backdrop-filter: blur(2px);
+}
+.menu-overlay.visible {
+  display: block;
+}
+.menu-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(390px, 100%);
+  height: 100%;
+  padding: 34px 32px 42px;
+  overflow-y: auto;
+  background: var(--paper);
+  border-left: 1px solid rgba(41,39,53,.05);
+  box-shadow: -16px 20px 55px rgba(41,39,53,.10);
+}
+.menu-label {
+  margin: 0 0 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 11px;
+  letter-spacing: .18em;
+}
+.menu-links {
+  display: flex;
+  flex-direction: column;
+}
+.menu-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 46px;
+  padding: 12px 2px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  transition: color .18s ease, padding .18s ease, border-color .18s ease;
+}
+.menu-links a:hover,
+.menu-links a:focus-visible {
+  padding-left: 8px;
+  color: var(--tee, #8E78B8);
+  border-bottom-color: currentColor;
+}
+.menu-links a:focus-visible {
+  outline: 2px solid var(--tee, #8E78B8);
+  outline-offset: 3px;
+}
+.menu-links a span:last-child {
+  color: var(--muted);
+  font-family: var(--font-en);
+  font-size: 11px;
+}
+.menu-group-label {
+  margin: 27px 0 7px;
+  padding-top: 19px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--font-en);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.menu-group-label.menu-main-label {
+  border-top: 0;
+  padding-top: 0;
+}
+@media (max-width: 600px) {
+  .menu-panel {
+    width: min(390px, 100%);
+    padding: 27px 24px 36px;
+  }
+  .menu-links a {
+    min-height: 44px;
+    font-size: 15px;
+  }
+}
+
+/* Match the homepage header palette independently of each series page palette. */
+.site-header { height: 76px !important; background: rgba(250,249,247,.91) !important; border-bottom: 1px solid rgba(41,39,53,.07) !important; }
+.site-header .brand-name, .site-header .brand-subtitle { color: #292735 !important; font-family: "Inter", sans-serif !important; font-size: 19px !important; font-weight: 800 !important; letter-spacing: .015em !important; line-height: 1.1 !important; }
+.site-header .header-actions { gap: 20px !important; }
+.site-header .language-switch { gap: 4px !important; }
+.site-header .language-switch button { color: #777482 !important; font-family: "Inter", sans-serif !important; font-size: 11px !important; font-weight: 600 !important; padding: 6px !important; }
+.site-header .language-switch button.active { color: #292735 !important; }
+.site-header .language-switch span { color: #C9C5C1 !important; }
+.site-header .menu-toggle { width: 40px !important; height: 40px !important; gap: 5px !important; border: 1px solid #E9E6E2 !important; border-radius: 50% !important; }
+.site-header .menu-toggle span { width: 14px !important; height: 1.5px !important; flex: 0 0 1.5px !important; background: #292735 !important; }
+.menu-overlay { inset: 76px 0 0 !important; }
+.menu-panel { background: #FAF9F7 !important; border-left: 1px solid rgba(41,39,53,.05) !important; }
+.menu-label { color: #292735 !important; font-family: "Inter", sans-serif !important; font-size: 11px !important; letter-spacing: .18em !important; }
+.menu-links a { color: #292735 !important; border-bottom: 1px solid #E9E6E2 !important; font-family: "IBM Plex Sans Thai", sans-serif !important; font-size: 15px !important; font-weight: 500 !important; }
+.menu-links a:hover, .menu-links a:focus-visible { color: #8E78B8 !important; border-bottom-color: currentColor !important; }
+.menu-group-label { color: #777482 !important; font-family: "Inter", sans-serif !important; font-size: 9px !important; font-weight: 700 !important; letter-spacing: .16em !important; }
+.menu-group-label.menu-main-label { border-top: 0 !important; padding-top: 0 !important; }
+@media (max-width: 600px) {
+  .site-header { height: 76px !important; }
+  .site-header .container { width: calc(100% - 36px) !important; }
+  .site-header .header-inner { height: 100% !important; min-height: 0 !important; padding: 0 !important; gap: 0 !important; }
+  .site-header .brand { min-width: 0 !important; max-width: none !important; gap: 7px !important; }
+  .site-header .brand-name, .site-header .brand-subtitle { font-size: 19px !important; line-height: 1.1 !important; letter-spacing: .015em !important; }
+  .site-header .header-actions { gap: 20px !important; }
+  .site-header .language-switch button { font-size: 11px !important; padding: 6px !important; }
+  .site-header .menu-toggle { width: 40px !important; height: 40px !important; }
+  .menu-overlay { inset: 76px 0 0 !important; }
+  .menu-panel { width: min(390px, 100%) !important; padding: 27px 24px 36px !important; }
+  .menu-links a { min-height: 44px !important; font-size: 15px !important; padding: 12px 2px !important; }
+}
+@media (max-width: 380px) {
+  .site-header .container { width: calc(100% - 36px) !important; }
+  .site-header .brand-name, .site-header .brand-subtitle { font-size: 19px !important; }
+  .site-header .header-actions { gap: 20px !important; }
+}
+
+</style>
 </head>
 
 <body>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="TEETEEPOR HOUSE Home">
+    <a class="brand" href="../index.html" aria-label="TEETEEPOR HOUSE Home">
       <span class="brand-name">TEETEEPOR</span>
       <span class="brand-subtitle">HOUSE</span>
     </a>
@@ -1461,27 +1696,27 @@ button { font-family:inherit; }
     <div class="eyebrow menu-label" data-i18n="menu">MENU</div>
     <div class="menu-group-label menu-main-label" data-i18n="mainNavGroup">MAIN</div>
     <div class="menu-links">
-      <a href="index.html"><span data-i18n="home">หน้าหลัก</span></a>
-      <a href="profiles.html"><span data-i18n="profiles">โปรไฟล์</span></a>
-      <a href="series.html"><span data-i18n="works">ผลงาน</span></a>
-      <a href="schedule.html"><span data-i18n="schedule">ตารางงาน</span></a>
+      <a href="../index.html"><span data-i18n="home">หน้าหลัก</span></a>
+      <a href="../profiles.html"><span data-i18n="profiles">โปรไฟล์</span></a>
+      <a href="../series.html"><span data-i18n="works">ผลงาน</span></a>
+      <a href="../schedule.html"><span data-i18n="schedule">ตารางงาน</span></a>
     </div>
     <div class="menu-group-label" data-i18n="discover">DISCOVER</div>
     <div class="menu-links">
-      <a href="events.html"><span data-i18n="events">อีเวนต์</span></a>
-      <a href="gallery.html"><span data-i18n="gallery">แกลเลอรี</span></a>
-      <a href="variety.html"><span data-i18n="variety">วาไรตี้</span></a>
-      <a href="concerts.html"><span data-i18n="concerts">คอนเสิร์ต</span></a>
-      <a href="brands.html"><span data-i18n="brands">แบรนด์</span></a>
+      <a href="../events.html"><span data-i18n="events">อีเวนต์</span></a>
+      <a href="../gallery.html"><span data-i18n="gallery">แกลเลอรี</span></a>
+      <a href="../variety.html"><span data-i18n="variety">วาไรตี้</span></a>
+      <a href="../concerts.html"><span data-i18n="concerts">คอนเสิร์ต</span></a>
+      <a href="../brands.html"><span data-i18n="brands">แบรนด์</span></a>
     </div>
     <div class="menu-group-label" data-i18n="archive">ARCHIVE</div>
     <div class="menu-links">
-      <a href="past-events.html"><span data-i18n="pastEvents">กิจกรรมที่ผ่านมา</span></a>
+      <a href="../past-events.html"><span data-i18n="pastEvents">กิจกรรมที่ผ่านมา</span></a>
     </div>
     <div class="menu-group-label menu-support-label" data-i18n="supportGroup">SUPPORT</div>
     <div class="menu-links">
-      <a href="#trend-guide"><span data-i18n="trendMenuLabel">เทรนด์และแฮชแท็ก</span></a>
-      <a href="#voting"><span data-i18n="votingSubtitle">รวมกิจกรรมโหวต</span></a>
+      <a href="../index.html#trend-guide"><span data-i18n="trendMenuLabel">เทรนด์และแฮชแท็ก</span></a>
+      <a href="../index.html#voting"><span data-i18n="votingSubtitle">รวมกิจกรรมโหวต</span></a>
     </div>
   </nav>
 </div>
