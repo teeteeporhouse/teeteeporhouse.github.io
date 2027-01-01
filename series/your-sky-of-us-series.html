@@ -1981,6 +1981,156 @@ button { font-family:inherit; }
   .site-header .header-actions { gap: 20px !important; }
 }
 
+
+
+/* Header and navigation matched to TeeTee profile */
+/* HEADER */
+.site-header {
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  height: var(--header-height);
+  background: rgba(250,249,247,.91);
+  border-bottom: 1px solid rgba(41,39,53,.07);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.brand {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 7px;
+  line-height: 1.1;
+}
+.brand-name {
+  color: var(--ink);
+  font-family: var(--font-en);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+.brand-subtitle {
+  margin-top: 0;
+  color: var(--ink);
+  font-family: var(--font-en);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.language-switch button {
+  padding: 6px;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+.language-switch button.active {
+  color: var(--ink);
+}
+.language-switch span {
+  color: #C9C5C1;
+}
+.menu-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.menu-toggle span {
+  width: 14px;
+  height: 1.5px;
+  background: var(--ink);
+  transition: transform .2s ease;
+}
+.menu-toggle[aria-expanded="true"] span:first-child {
+  transform: translateY(3.25px) rotate(45deg);
+}
+.menu-toggle[aria-expanded="true"] span:last-child {
+  transform: translateY(-3.25px) rotate(-45deg);
+}
+/* NAVIGATION */
+.menu-overlay {
+  position: fixed;
+  z-index: 90;
+  inset: var(--header-height) 0 0;
+  display: none;
+  background: rgba(41,39,53,.25);
+}
+.menu-overlay.visible {
+  display: block;
+}
+.menu-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(360px, 100%);
+  height: 100%;
+  padding: 30px;
+  overflow-y: auto;
+  background: var(--paper);
+  box-shadow: -12px 20px 50px rgba(41,39,53,.08);
+}
+.menu-label {
+  margin-bottom: 16px;
+}
+.menu-links {
+  display: flex;
+  flex-direction: column;
+}
+.menu-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 16px;
+  font-weight: 500;
+  transition: padding .2s ease;
+}
+.menu-links a:hover {
+  padding-left: 6px;
+}
+.menu-links a span:last-child {
+  color: var(--muted);
+  font-family: var(--font-en);
+  font-size: 11px;
+}
+.menu-group-label {
+  margin: 28px 0 8px;
+  color: var(--muted);
+  font-family: var(--font-en);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
 </style>
 </head>
 
@@ -2449,123 +2599,79 @@ button { font-family:inherit; }
 </footer>
 
 <script>
-const languageBtn = document.getElementById("languageBtn");
-const menuToggle = document.getElementById("menuToggle");
-const menuPanel = document.getElementById("menuPanel");
+(function () {
+  const tabButtons = Array.from(document.querySelectorAll('.content-tabs .tab-button'));
+  const tabPanels = tabButtons
+    .map(button => document.getElementById(button.getAttribute('aria-controls')))
+    .filter(Boolean);
 
-const tabs = {
-  overview:document.getElementById("overviewTab"),
-  cast:document.getElementById("castTab"),
-  related:document.getElementById("relatedTab")
-};
-
-const panels = {
-  overview:document.getElementById("overviewPanel"),
-  cast:document.getElementById("castPanel"),
-  related:document.getElementById("relatedPanel")
-};
-
-/* LANGUAGE */
-function setLanguage(language) {
-  const selected = language === "en" ? "en" : "th";
-
-  document.documentElement.lang = selected;
-
-  document.querySelectorAll("[data-th][data-en]").forEach(element => {
-    element.textContent = element.dataset[selected];
-  });
-
-  languageBtn.textContent = selected === "th" ? "EN" : "TH";
-
-  menuToggle.setAttribute(
-    "aria-label",
-    selected === "th" ? "เปิดเมนู" : "Open menu"
-  );
-
-  try {
-    localStorage.setItem("teeteepor-language",selected);
-  } catch(error) {}
-}
-
-let savedLanguage = "th";
-
-try {
-  savedLanguage = localStorage.getItem("teeteepor-language") || "th";
-} catch(error) {}
-
-setLanguage(savedLanguage);
-
-languageBtn.addEventListener("click",() => {
-  setLanguage(document.documentElement.lang === "th" ? "en" : "th");
-});
-
-/* MENU */
-menuToggle.addEventListener("click",() => {
-  const isOpen = menuPanel.classList.toggle("open");
-
-  menuToggle.classList.toggle("active",isOpen);
-  menuToggle.setAttribute("aria-expanded",String(isOpen));
-});
-
-menuPanel.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click",() => {
-    menuPanel.classList.remove("open");
-    menuToggle.classList.remove("active");
-    menuToggle.setAttribute("aria-expanded","false");
-  });
-});
-
-document.addEventListener("click",event => {
-  if (
-    !menuPanel.contains(event.target) &&
-    !menuToggle.contains(event.target)
-  ) {
-    menuPanel.classList.remove("open");
-    menuToggle.classList.remove("active");
-    menuToggle.setAttribute("aria-expanded","false");
+  function showTab(button) {
+    const selectedId = button.getAttribute('aria-controls');
+    tabButtons.forEach(item => {
+      const active = item === button;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-selected', String(active));
+      item.setAttribute('tabindex', active ? '0' : '-1');
+    });
+    tabPanels.forEach(panel => {
+      panel.hidden = panel.id !== selectedId;
+    });
   }
-});
 
-/* CONTENT TABS */
-function showTab(selectedTab) {
-  Object.keys(tabs).forEach(tab => {
-    const isActive = tab === selectedTab;
-
-    panels[tab].hidden = !isActive;
-    tabs[tab].classList.toggle("active",isActive);
-    tabs[tab].setAttribute("aria-selected",String(isActive));
-  });
-}
-
-Object.keys(tabs).forEach(tab => {
-  tabs[tab].addEventListener("click",() => showTab(tab));
-});
-
-/* RELATED VIDEO FILTERS */
-const relatedFilters = document.querySelectorAll(".related-filter");
-const relatedGroups = document.querySelectorAll(".related-group");
-
-relatedFilters.forEach(button => {
-  button.addEventListener("click",() => {
-    const selectedFilter = button.dataset.filter;
-
-    relatedFilters.forEach(filterButton => {
-      const isActive = filterButton === button;
-
-      filterButton.classList.toggle("active",isActive);
-      filterButton.setAttribute("aria-pressed",String(isActive));
+  tabButtons.forEach((button, index) => {
+    button.addEventListener('click', () => showTab(button));
+    button.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = index;
+      if (event.key === 'ArrowRight') next = (index + 1) % tabButtons.length;
+      if (event.key === 'ArrowLeft') next = (index - 1 + tabButtons.length) % tabButtons.length;
+      if (event.key === 'Home') next = 0;
+      if (event.key === 'End') next = tabButtons.length - 1;
+      tabButtons[next].focus();
+      showTab(tabButtons[next]);
     });
+  });
 
+  const relatedFilters = Array.from(document.querySelectorAll('.related-filter'));
+  const relatedGroups = Array.from(document.querySelectorAll('.related-group'));
+  const relatedEmpty = document.getElementById('relatedEmpty');
+
+  function updateRelatedCounts(language) {
     relatedGroups.forEach(group => {
-      const category = group.dataset.relatedCategory;
+      const count = group.querySelectorAll('.related-video').length;
+      const countElement = group.querySelector('.gallery-count');
+      if (countElement) {
+        countElement.textContent = language === 'en' ? `${count} VIDEOS` : `${count} วิดีโอ`;
+      }
+      if (group.dataset.hideWhenEmpty === 'true') group.hidden = count === 0;
+    });
+  }
 
-      group.hidden = (
-        selectedFilter !== "all" &&
-        category !== selectedFilter
-      );
+  relatedFilters.forEach(button => {
+    button.addEventListener('click', () => {
+      const selected = button.dataset.filter;
+      let visible = 0;
+      relatedFilters.forEach(item => {
+        const active = item === button;
+        item.classList.toggle('active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      relatedGroups.forEach(group => {
+        const count = group.querySelectorAll('.related-video').length;
+        const show = count > 0 && (selected === 'all' || group.dataset.relatedCategory === selected);
+        group.hidden = !show;
+        if (show) visible++;
+      });
+      if (relatedEmpty) relatedEmpty.classList.toggle('show', visible === 0);
     });
   });
-});
+
+  document.querySelectorAll('[data-language]').forEach(button => {
+    button.addEventListener('click', () => updateRelatedCounts(button.dataset.language));
+  });
+  updateRelatedCounts(document.documentElement.lang === 'en' ? 'en' : 'th');
+})();
 </script>
 
 <script>
