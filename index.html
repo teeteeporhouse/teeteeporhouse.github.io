@@ -148,7 +148,17 @@ body.lang-th .section-heading h2 {
 .arrow {
   font-family: var(--font-en);
 }
+/* HEADER FONT — match homepage index exactly */
+.site-header .brand-name,
+.site-header .brand-subtitle,
+.site-header .language-switch button,
+.menu-overlay .menu-label,
+.menu-overlay .menu-links a {
+  font-family: "Inter", sans-serif !important;
+}
+
 /* HEADER */
+.site-header .container { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
 .site-header {
   position: sticky;
   z-index: 100;
