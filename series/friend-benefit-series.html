@@ -2019,6 +2019,162 @@ body.lang-en :is(.section-kicker, .section-label, .eyebrow, .info-label, .fact-l
   body.lang-en { font-size: 14px; line-height: 1.75; }
 }
 </style>
+<style id="teetee-modern-menu-redesign">
+
+/* ==========================================================
+   TEETEEPOR HOUSE — redesigned navigation panel
+   Clean editorial layout, soft lilac accents, no dark overlay
+   ========================================================== */
+:root { --menu-panel-width: 352px; }
+.menu-overlay {
+  position: fixed !important;
+  z-index: 120 !important;
+  inset: var(--header-height, 76px) 0 0 !important;
+  display: block !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transition: opacity .22s ease, visibility .22s ease !important;
+}
+.menu-overlay.visible {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+.menu-panel {
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: min(var(--menu-panel-width), 88vw) !important;
+  height: 100% !important;
+  max-height: 100% !important;
+  box-sizing: border-box !important;
+  padding: 27px 29px 34px !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain !important;
+  background: #FAF9F7 !important;
+  border-left: 1px solid rgba(41,39,53,.07) !important;
+  box-shadow: -16px 10px 38px rgba(41,39,53,.075) !important;
+  transform: translate3d(105%,0,0) !important;
+  opacity: .98 !important;
+  transition: transform .32s cubic-bezier(.22,.7,.2,1) !important;
+}
+.menu-overlay.visible .menu-panel {
+  transform: translate3d(0,0,0) !important;
+}
+.menu-label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 0 24px !important;
+  padding: 0 0 18px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #E9E6E2 !important;
+  color: #292735 !important;
+  font-family: var(--font-en, Inter, sans-serif) !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: .2em !important;
+  line-height: 1.2 !important;
+}
+.menu-label::before {
+  content: none !important;
+  display: none !important;
+}
+.menu-group-label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 23px 0 8px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  color: #8A8791 !important;
+  font-family: var(--font-en, Inter, sans-serif) !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  letter-spacing: .17em !important;
+  line-height: 1.4 !important;
+}
+.menu-group-label::after {
+  content: "" !important;
+  display: block !important;
+  height: 1px !important;
+  flex: 1 1 auto !important;
+  background: #E9E6E2 !important;
+}
+.menu-main-label { margin-top: 0 !important; }
+.menu-links {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 1px !important;
+}
+.menu-links a {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  min-height: 39px !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 9px 11px !important;
+  border: 0 !important;
+  border-radius: 3px !important;
+  background: transparent !important;
+  color: #302E39 !important;
+  font-family: "IBM Plex Sans Thai", Inter, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  text-decoration: none !important;
+  transition: background .18s ease, color .18s ease, padding .18s ease !important;
+}
+.menu-links a::after {
+  content: "↗" !important;
+  margin-left: 12px !important;
+  color: #A49EAA !important;
+  font-family: var(--font-en, Inter, sans-serif) !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  opacity: 0 !important;
+  transform: translate(-3px,3px) !important;
+  transition: opacity .18s ease, transform .18s ease !important;
+}
+.menu-links a:hover,
+.menu-links a:focus-visible {
+  padding-left: 14px !important;
+  background: rgba(201,184,232,.17) !important;
+  color: #78639F !important;
+  border: 0 !important;
+}
+.menu-links a:hover::after,
+.menu-links a:focus-visible::after {
+  opacity: 1 !important;
+  transform: translate(0,0) !important;
+}
+.menu-links a:focus-visible {
+  outline: 2px solid rgba(142,120,184,.45) !important;
+  outline-offset: 1px !important;
+}
+.menu-support-label { margin-top: 23px !important; }
+@media (max-width: 640px) {
+  :root { --menu-panel-width: 330px; }
+  .menu-panel {
+    width: min(var(--menu-panel-width), 88vw) !important;
+    padding: 22px 20px 28px !important;
+  }
+  .menu-label { margin-bottom: 19px !important; padding-bottom: 15px !important; }
+  .menu-group-label { margin-top: 19px !important; margin-bottom: 6px !important; }
+  .menu-links a { min-height: 37px !important; padding: 8px 9px !important; font-size: 13px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu-overlay, .menu-panel, .menu-links a, .menu-links a::after { transition: none !important; }
+}
+
+</style>
 </head>
 
 <body>
