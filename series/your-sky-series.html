@@ -1365,6 +1365,63 @@ button { font-family:inherit; }
 @media(max-width:600px){.brand-name,.brand-subtitle{font-size:17px}.header-actions{gap:12px}}
 
 
+
+/* INDEX.HTML HEADING SYSTEM — apply the homepage typography to every content heading */
+:root {
+  --index-heading-ink: #302B36;
+  --index-heading-muted: #827B86;
+  --index-heading-accent: var(--accent-deep, #8E78B8);
+}
+/* Section titles and their small overlines */
+.section-heading h2, .section-title, .information-heading,
+.cast-heading, .related-heading, .gallery-heading, .social-title,
+.detail-title-en {
+  color:var(--index-heading-ink) !important;
+  font-family:var(--font-display, var(--font-en, Inter)), sans-serif !important;
+  font-weight:600 !important;
+  letter-spacing:-.045em !important;
+  line-height:1.25 !important;
+  text-wrap:balance;
+}
+.section-heading h2, .section-title {
+  font-size:clamp(29px,4vw,43px) !important;
+  margin:8px 0 0 !important;
+}
+body.lang-th .section-heading h2, body.lang-th .section-title {
+  letter-spacing:-.025em !important;
+}
+.section-kicker, .eyebrow, .menu-group-label {
+  color:var(--index-heading-muted) !important;
+  font-family:var(--font-en, Inter), sans-serif !important;
+  font-size:10px !important;
+  font-weight:700 !important;
+  letter-spacing:.17em !important;
+  line-height:1.5 !important;
+  text-transform:uppercase;
+}
+body.lang-th .section-kicker, body.lang-th .eyebrow {
+  font-family:var(--font-th, sans-serif) !important;
+  letter-spacing:.05em !important;
+}
+/* Headings inside cards, information panels and media lists */
+.info-label, .related-video-title, .related-group-title, .track-title,
+.detail-title-th, .information-heading-th, .fact-label,
+.channels-title, .artist-switch-label {
+  color:var(--index-heading-ink) !important;
+  font-weight:600 !important;
+  line-height:1.4 !important;
+}
+.cast-heading, .related-heading, .gallery-heading, .social-title,
+.information-heading { font-size:clamp(18px,2vw,23px) !important; }
+.related-video-title, .related-group-title, .track-title { font-size:14px !important; }
+.info-label, .fact-label { font-size:10px !important; letter-spacing:.08em !important; }
+.detail-title-th, .information-heading-th { color:var(--index-heading-muted) !important; font-weight:500 !important; }
+@media(max-width:640px) {
+  .section-heading h2, .section-title { font-size:clamp(25px,7vw,31px) !important; }
+  .cast-heading, .related-heading, .gallery-heading, .social-title,
+  .information-heading { font-size:18px !important; }
+}
+
 </style>
 
 <style id="index-menu-toggle-fix">
@@ -1832,116 +1889,100 @@ button { font-family:inherit; }
 .menu-overlay .menu-links a:focus-visible{outline:2px solid var(--tee,#8E78B8)!important;outline-offset:3px!important}
 @media(max-width:600px){.menu-panel{width:min(390px,100%)!important;padding:27px 24px 36px!important}.site-header .brand-name,.site-header .brand-subtitle{font-size:17px!important}}
 
-/* CONTENT PANELS — visual system aligned with index.html */
+/* ==========================================================
+   INDEX.HTML DESIGN SYSTEM — copied and mapped to this page
+   Shared section rhythm, cards, borders, radii and hover states
+   ========================================================== */
 :root {
-  --panel-bg: rgba(255,255,255,.82);
-  --panel-border: rgba(41,39,53,.10);
-  --panel-shadow: 0 8px 28px rgba(41,39,53,.035);
+  --index-card-border: rgba(55, 48, 60, .12);
+  --index-card-bg: rgba(255, 255, 255, .78);
+  --index-card-shadow: 0 5px 20px rgba(42, 35, 48, .035);
+  --index-card-shadow-hover: 0 12px 28px rgba(42, 35, 48, .08);
 }
-/* Shared section rhythm and heading hierarchy */
-.content-section, .profile.section, .works.section, .variety.section,
-.interviews.section, .fashion.section, .fashion-week.section,
-.brands.section, .awards.section, .gallery.section {
-  padding: 76px 0;
-  background: var(--paper, #FAF9F7);
+/* Same section spacing and heading rhythm as index.html */
+section.content-section, section.section { padding: 88px 0 !important; }
+.section-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:32px; }
+.section-heading h2 { margin:8px 0 0; font-size:clamp(29px,4vw,43px); font-weight:600; letter-spacing:-.045em; line-height:1.25; }
+body.lang-th .section-heading h2 { letter-spacing:-.025em; }
+.section-heading p { max-width:390px; margin:0; color:var(--muted); font-size:13px; }
+/* Homepage profile/archive card treatment copied from index.html */
+.info-card, .content-panel, .cast-card, .social-section, .work-information,
+.profile-information, .work-card, .soundtrack-item,
+.track-card-link, .related-group, .related-video, .video-card, .media-list,
+.brand-list, .empty-note, .section-note {
+  box-sizing:border-box; border:1px solid var(--index-card-border) !important;
+  border-radius:18px !important; background:var(--index-card-bg) !important;
+  box-shadow:var(--index-card-shadow) !important;
 }
-.content-section > .container, .profile.section > .container,
-.works.section > .container, .variety.section > .container,
-.interviews.section > .container, .fashion.section > .container,
-.fashion-week.section > .container, .brands.section > .container,
-.awards.section > .container, .gallery.section > .container {
-  width: min(1180px, calc(100% - 64px));
-  margin-inline: auto;
+/* Same profile-card spacing and hover treatment as index.html */
+.work-card, .cast-card, .soundtrack-item, .track-card-link, .related-video, .video-card {
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease !important;
 }
-.content-section h2, .content-section h3,
-.profile.section h2, .works.section h2, .variety.section h2,
-.interviews.section h2, .fashion.section h2, .fashion-week.section h2,
-.brands.section h2, .awards.section h2, .gallery.section h2 {
-  letter-spacing: -.035em;
+.work-card:hover, .cast-card:hover, .soundtrack-item:hover, .track-card-link:hover,
+.related-video:hover, .video-card:hover {
+  transform:translateY(-4px); border-color:rgba(90,75,105,.22) !important;
+  box-shadow:var(--index-card-shadow-hover) !important;
 }
-/* Information blocks use the same quiet white panel language as homepage cards */
-.info-card, .basic-info, .profile-info-card, .channels-card,
-.series-details, .information-card, .detail-card,
-.work-card, .soundtrack-item, .related-group, .video-card,
-.cast-card, .character-card, .content-card, .archive-card,
-.profile-card, .support-card {
-  border: 1px solid var(--panel-border) !important;
-  border-radius: 18px !important;
-  background: var(--panel-bg) !important;
-  box-shadow: var(--panel-shadow) !important;
-}
-.info-card, .basic-info, .profile-info-card, .channels-card,
-.series-details, .information-card, .detail-card {
-  padding: 25px 27px !important;
-}
-.work-card, .soundtrack-item, .related-group, .video-card,
-.cast-card, .character-card, .content-card {
-  overflow: hidden;
-  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
-}
-.work-card:hover, .soundtrack-item:hover, .video-card:hover,
-.cast-card:hover, .character-card:hover, .content-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(90,75,105,.20) !important;
-  box-shadow: 0 12px 28px rgba(42,35,48,.07) !important;
-}
-/* Series hero information strip: retain its content, align spacing and typography */
-.series-info {
-  padding: 34px 0 38px !important;
-}
-.series-info .container {
-  width: min(1180px, calc(100% - 64px));
-  margin-inline: auto;
-}
-/* Information rows */
-.info-row, .info-item, .basic-info-row, .detail-row {
-  border-bottom-color: rgba(41,39,53,.09) !important;
-}
-/* Page-specific panels present in the series and artist pages */
-.content-panel, .related-video, .cast-card, .fact, .channels,
-.work-information, .social-section, .media-list, .brand-list,
-.empty-note, .section-note {
-  border-color: var(--panel-border) !important;
-}
-.content-panel, .related-video, .cast-card, .fact, .channels,
-.work-information, .social-section, .media-list, .brand-list {
-  background: var(--panel-bg) !important;
-  border: 1px solid var(--panel-border) !important;
-  border-radius: 18px !important;
-  box-shadow: var(--panel-shadow) !important;
-}
-.content-panel { padding: 25px 27px !important; }
-.related-video { overflow: hidden; }
-.cast-card { padding: 12px !important; }
-.fact { padding: 15px 17px !important; }
-.empty-note, .section-note { background: rgba(255,255,255,.58) !important; }
-/* Profile page cards */
-.profile .profile-card, .works .work-card {
-  border-radius: 18px !important;
-}
-/* Keep mobile spacing consistent with the homepage */
-@media (max-width: 700px) {
-  .content-section, .profile.section, .works.section, .variety.section,
-  .interviews.section, .fashion.section, .fashion-week.section,
-  .brands.section, .awards.section, .gallery.section {
-    padding: 52px 0;
+/* Data panels */
+.info-card, .content-panel, .social-section, .work-information, .profile-information { padding:25px 27px !important; }
+.info-row, .profile-information .fact { border-bottom:1px solid rgba(55,48,60,.10) !important; }
+.info-row:last-child, .profile-information .fact:last-child { border-bottom:0 !important; }
+.cast-card, .work-card, .soundtrack-item, .track-card-link, .related-video, .video-card { overflow:hidden; }
+.empty-note, .section-note { background:rgba(255,255,255,.78) !important; }
+@media(max-width:900px) { section.content-section, section.section { padding:64px 0 !important; } }
+@media(max-width:640px) {
+  section.content-section, section.section { padding:52px 0 !important; }
+  .section-heading { gap:9px; margin-bottom:20px; }
+  .section-heading h2 { margin-top:6px; font-size:clamp(25px,7vw,31px); }
+  .section-heading p { font-size:11px; }
+  .info-card, .content-panel, .social-section, .work-information, .profile-information {
+    padding:19px 17px !important; border-radius:15px !important;
   }
-  .content-section > .container, .profile.section > .container,
-  .works.section > .container, .variety.section > .container,
-  .interviews.section > .container, .fashion.section > .container,
-  .fashion-week.section > .container, .brands.section > .container,
-  .awards.section > .container, .gallery.section > .container,
-  .series-info .container {
-    width: min(100% - 36px, 1180px);
-  }
-  .info-card, .basic-info, .profile-info-card, .channels-card,
-  .series-details, .information-card, .detail-card {
-    padding: 19px 17px !important;
-    border-radius: 15px !important;
-  }
+  .work-card, .cast-card, .soundtrack-item, .track-card-link, .related-group, .related-video, .video-card { border-radius:15px !important; }
 }
 
 
+
+
+/* INDEX.HTML TYPOGRAPHY SYSTEM — consistent text across all page content */
+:root {
+  --font-th: "IBM Plex Sans Thai", sans-serif;
+  --font-en: "Inter", sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body {
+  font-family: var(--font-th);
+  font-size: 15px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+body.lang-en {
+  font-family: var(--font-en);
+  font-size: 14px;
+  line-height: 1.75;
+}
+/* All ordinary sentence/content elements follow the same language typography. */
+body :is(p, li, blockquote, figcaption, dd, dt, label, input, textarea, select, option) {
+  font-family: var(--font-th);
+}
+body.lang-en :is(p, li, blockquote, figcaption, dd, dt, label, input, textarea, select, option) {
+  font-family: var(--font-en);
+}
+/* Preserve heading hierarchy while aligning heading font families with index.html. */
+body :is(h1, h2, h3, h4, h5, h6) { font-family: var(--font-display); }
+body.lang-en :is(h1, h2, h3, h4, h5, h6) { font-family: var(--font-display); }
+/* Small metadata and labels use the same compact Inter treatment as index.html. */
+body :is(.section-kicker, .section-label, .eyebrow, .info-label, .fact-label, .work-type, .work-status, .breadcrumb, .meta, .tag, .date, .year, .number, .index, .caption-en) {
+  font-family: var(--font-en);
+}
+body.lang-en :is(.section-kicker, .section-label, .eyebrow, .info-label, .fact-label, .work-type, .work-status, .breadcrumb, .meta, .tag, .date, .year, .number, .index, .caption-en) {
+  font-family: var(--font-en);
+}
+@media (max-width: 640px) {
+  body { font-size: 15px; line-height: 1.75; }
+  body.lang-en { font-size: 14px; line-height: 1.75; }
+}
 </style>
 </head>
 
