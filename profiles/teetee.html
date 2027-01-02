@@ -471,6 +471,8 @@ html[lang="en"] .hero-thai{display:none!important}
 .artist-full-name{margin:8px 0 0;font-size:clamp(14px,2vw,18px);color:var(--ink)}
 @media(max-width:760px){.hero-image{height:clamp(300px,100vw,560px);border-radius:0 0 18px 18px}.artist-switch{box-sizing:border-box;width:100%;align-items:center;justify-content:space-between;gap:6px;padding:34px 12px 4px}.artist-switch-label{font-size:11px;letter-spacing:1.2px;margin-right:0}.artist-switch-link{flex-basis:56px;gap:6px}.artist-switch-link img{width:46px;height:46px;flex-basis:46px}.artist-switch-link span{font-size:10px}.artist-name-block{padding:18px 0 20px}.artist-name-th{font-size:42px}}
 
+
+
 </style>
 <style>
 /* BASIC INFORMATION — ordered, compact editorial list */
@@ -595,6 +597,136 @@ html[lang="en"] .hero-thai{display:none!important}
   object-position:center;
   background:transparent;
 }
+
+/* SHARED HEADER & MENU — synchronized with index.html */
+.site-header{position:sticky!important;top:0!important;z-index:100!important;height:var(--header-height,76px)!important;background:rgba(250,249,247,.91)!important;border-bottom:1px solid rgba(41,39,53,.07)!important;backdrop-filter:blur(18px)!important;-webkit-backdrop-filter:blur(18px)!important}
+.site-header .container{width:min(1180px,calc(100% - 64px))!important;margin-inline:auto!important}
+.header-inner{display:flex!important;align-items:center!important;justify-content:space-between!important;height:100%!important}
+.site-header .brand{display:inline-flex!important;flex-direction:row!important;align-items:baseline!important;gap:7px!important;line-height:1.1!important}
+.site-header .brand-name,.site-header .brand-subtitle{margin:0!important;color:#292735!important;font-family:Inter,sans-serif!important;font-size:19px!important;font-weight:800!important;letter-spacing:.015em!important;white-space:nowrap!important}
+.site-header .language-switch button{font-family:Inter,sans-serif!important}
+.menu-overlay{position:fixed!important;z-index:110!important;inset:var(--header-height,76px) 0 0!important;display:none!important;background:rgba(41,39,53,.28)!important;backdrop-filter:blur(2px)!important;-webkit-backdrop-filter:blur(2px)!important}
+.menu-overlay.visible{display:block!important}
+.menu-panel{position:absolute!important;top:0!important;right:0!important;width:min(390px,100%)!important;height:100%!important;padding:34px 32px 42px!important;overflow-y:auto!important;background:var(--paper,#FAF9F7)!important;border-left:1px solid rgba(41,39,53,.05)!important;box-shadow:-16px 20px 55px rgba(41,39,53,.10)!important}
+.menu-overlay .menu-label{margin:0 0 18px!important;padding-bottom:18px!important;border-bottom:1px solid var(--line,#E9E6E2)!important;color:var(--ink,#292735)!important;font-family:Inter,sans-serif!important;font-size:11px!important;letter-spacing:.18em!important}
+.menu-group-label{margin:27px 0 7px!important;padding-top:19px!important;border-top:1px solid var(--line,#E9E6E2)!important;color:var(--muted,#777482)!important;font-family:Inter,sans-serif!important;font-size:9px!important;font-weight:700!important;letter-spacing:.16em!important}
+.menu-group-label.menu-main-label{border-top:0!important;padding-top:0!important}
+.menu-links{display:flex!important;flex-direction:column!important}
+.menu-overlay .menu-links a{display:flex!important;align-items:center!important;justify-content:space-between!important;min-height:44px!important;padding:12px 2px!important;border-bottom:1px solid var(--line,#E9E6E2)!important;color:var(--ink,#292735)!important;font-family:Inter,'IBM Plex Sans Thai',sans-serif!important;font-size:15px!important;font-weight:500!important;text-decoration:none!important;transition:padding .2s ease,color .2s ease!important}
+.menu-overlay .menu-links a:hover,.menu-overlay .menu-links a:focus-visible{padding-left:8px!important;color:var(--tee,#8E78B8)!important;border-bottom-color:currentColor!important}
+.menu-overlay .menu-links a:focus-visible{outline:2px solid var(--tee,#8E78B8)!important;outline-offset:3px!important}
+@media(max-width:600px){.menu-panel{width:min(390px,100%)!important;padding:27px 24px 36px!important}.site-header .brand-name,.site-header .brand-subtitle{font-size:17px!important}}
+
+/* CONTENT PANELS — visual system aligned with index.html */
+:root {
+  --panel-bg: rgba(255,255,255,.82);
+  --panel-border: rgba(41,39,53,.10);
+  --panel-shadow: 0 8px 28px rgba(41,39,53,.035);
+}
+/* Shared section rhythm and heading hierarchy */
+.content-section, .profile.section, .works.section, .variety.section,
+.interviews.section, .fashion.section, .fashion-week.section,
+.brands.section, .awards.section, .gallery.section {
+  padding: 76px 0;
+  background: var(--paper, #FAF9F7);
+}
+.content-section > .container, .profile.section > .container,
+.works.section > .container, .variety.section > .container,
+.interviews.section > .container, .fashion.section > .container,
+.fashion-week.section > .container, .brands.section > .container,
+.awards.section > .container, .gallery.section > .container {
+  width: min(1180px, calc(100% - 64px));
+  margin-inline: auto;
+}
+.content-section h2, .content-section h3,
+.profile.section h2, .works.section h2, .variety.section h2,
+.interviews.section h2, .fashion.section h2, .fashion-week.section h2,
+.brands.section h2, .awards.section h2, .gallery.section h2 {
+  letter-spacing: -.035em;
+}
+/* Information blocks use the same quiet white panel language as homepage cards */
+.info-card, .basic-info, .profile-info-card, .channels-card,
+.series-details, .information-card, .detail-card,
+.work-card, .soundtrack-item, .related-group, .video-card,
+.cast-card, .character-card, .content-card, .archive-card,
+.profile-card, .support-card {
+  border: 1px solid var(--panel-border) !important;
+  border-radius: 18px !important;
+  background: var(--panel-bg) !important;
+  box-shadow: var(--panel-shadow) !important;
+}
+.info-card, .basic-info, .profile-info-card, .channels-card,
+.series-details, .information-card, .detail-card {
+  padding: 25px 27px !important;
+}
+.work-card, .soundtrack-item, .related-group, .video-card,
+.cast-card, .character-card, .content-card {
+  overflow: hidden;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.work-card:hover, .soundtrack-item:hover, .video-card:hover,
+.cast-card:hover, .character-card:hover, .content-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(90,75,105,.20) !important;
+  box-shadow: 0 12px 28px rgba(42,35,48,.07) !important;
+}
+/* Series hero information strip: retain its content, align spacing and typography */
+.series-info {
+  padding: 34px 0 38px !important;
+}
+.series-info .container {
+  width: min(1180px, calc(100% - 64px));
+  margin-inline: auto;
+}
+/* Information rows */
+.info-row, .info-item, .basic-info-row, .detail-row {
+  border-bottom-color: rgba(41,39,53,.09) !important;
+}
+/* Page-specific panels present in the series and artist pages */
+.content-panel, .related-video, .cast-card, .fact, .channels,
+.work-information, .social-section, .media-list, .brand-list,
+.empty-note, .section-note {
+  border-color: var(--panel-border) !important;
+}
+.content-panel, .related-video, .cast-card, .fact, .channels,
+.work-information, .social-section, .media-list, .brand-list {
+  background: var(--panel-bg) !important;
+  border: 1px solid var(--panel-border) !important;
+  border-radius: 18px !important;
+  box-shadow: var(--panel-shadow) !important;
+}
+.content-panel { padding: 25px 27px !important; }
+.related-video { overflow: hidden; }
+.cast-card { padding: 12px !important; }
+.fact { padding: 15px 17px !important; }
+.empty-note, .section-note { background: rgba(255,255,255,.58) !important; }
+/* Profile page cards */
+.profile .profile-card, .works .work-card {
+  border-radius: 18px !important;
+}
+/* Keep mobile spacing consistent with the homepage */
+@media (max-width: 700px) {
+  .content-section, .profile.section, .works.section, .variety.section,
+  .interviews.section, .fashion.section, .fashion-week.section,
+  .brands.section, .awards.section, .gallery.section {
+    padding: 52px 0;
+  }
+  .content-section > .container, .profile.section > .container,
+  .works.section > .container, .variety.section > .container,
+  .interviews.section > .container, .fashion.section > .container,
+  .fashion-week.section > .container, .brands.section > .container,
+  .awards.section > .container, .gallery.section > .container,
+  .series-info .container {
+    width: min(100% - 36px, 1180px);
+  }
+  .info-card, .basic-info, .profile-info-card, .channels-card,
+  .series-details, .information-card, .detail-card {
+    padding: 19px 17px !important;
+    border-radius: 15px !important;
+  }
+}
+
+
 </style>
 </head>
 <body>
