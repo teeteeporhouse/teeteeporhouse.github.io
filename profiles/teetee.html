@@ -866,116 +866,13 @@ body.lang-en :is(.section-kicker, .section-label, .eyebrow, .info-label, .fact-l
   body.lang-en { font-size: 14px; line-height: 1.75; }
 }
 </style>
+
 <style id="teetee-modern-menu-redesign">
 
 /* ==========================================================
    TEETEEPOR HOUSE — redesigned navigation panel
    Clean editorial layout, soft lilac accents, no dark overlay
    ========================================================== */
-
-
-
-/* ==========================================================
-   INDEX HEADER + NAVIGATION — exact shared visual rules
-   Keep this block last so page-specific legacy rules cannot override it.
-   ========================================================== */
-.site-header {
-  position: sticky !important;
-  z-index: 100 !important;
-  top: 0 !important;
-  height: var(--header-height, 76px) !important;
-  background: rgba(250,249,247,.91) !important;
-  border-bottom: 1px solid rgba(41,39,53,.07) !important;
-  backdrop-filter: blur(18px) !important;
-  -webkit-backdrop-filter: blur(18px) !important;
-}
-.site-header .container.header-inner {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  width: min(var(--content, 1180px), calc(100% - 64px)) !important;
-  height: 100% !important;
-  margin-inline: auto !important;
-  padding: 0 !important;
-  gap: 0 !important;
-}
-.site-header .brand {
-  display: inline-flex !important;
-  flex-direction: row !important;
-  align-items: baseline !important;
-  gap: 7px !important;
-  line-height: 1.1 !important;
-  text-decoration: none !important;
-}
-.site-header .brand-name,
-.site-header .brand-subtitle {
-  margin: 0 !important;
-  color: #292735 !important;
-  font-family: Inter, sans-serif !important;
-  font-size: 19px !important;
-  font-weight: 800 !important;
-  letter-spacing: .015em !important;
-  line-height: 1.1 !important;
-  white-space: nowrap !important;
-}
-.site-header .header-actions {
-  display: flex !important;
-  align-items: center !important;
-  gap: 20px !important;
-}
-.site-header .language-switch {
-  display: flex !important;
-  align-items: center !important;
-  gap: 4px !important;
-}
-.site-header .language-switch button {
-  padding: 6px !important;
-  color: #777482 !important;
-  background: none !important;
-  border: 0 !important;
-  cursor: pointer !important;
-  font-family: Inter, sans-serif !important;
-  font-size: 11px !important;
-  font-weight: 600 !important;
-  line-height: 1.4 !important;
-}
-.site-header .language-switch button.active { color: #292735 !important; }
-.site-header .language-switch span { color: #C9C5C1 !important; }
-.site-header .menu-toggle {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 5px !important;
-  position: relative !important;
-  width: 40px !important;
-  height: 40px !important;
-  min-width: 40px !important;
-  padding: 0 !important;
-  background: transparent !important;
-  border: 1px solid #E9E6E2 !important;
-  border-radius: 50% !important;
-  cursor: pointer !important;
-}
-.site-header .menu-toggle span {
-  display: block !important;
-  width: 14px !important;
-  height: 1.5px !important;
-  flex: 0 0 1.5px !important;
-  background: #292735 !important;
-  transform-origin: center !important;
-  transition: top .2s ease, transform .2s ease !important;
-}
-.site-header .menu-toggle[aria-expanded="true"] { gap: 0 !important; }
-.site-header .menu-toggle[aria-expanded="true"] span {
-  position: absolute !important;
-  top: calc(50% - .75px) !important;
-  left: 50% !important;
-  margin-left: -7px !important;
-}
-.site-header .menu-toggle[aria-expanded="true"] span:first-child { transform: rotate(45deg) !important; }
-.site-header .menu-toggle[aria-expanded="true"] span:last-child { transform: rotate(-45deg) !important; }
-
 :root { --menu-panel-width: 352px; }
 .menu-overlay {
   position: fixed !important;
@@ -1123,15 +1020,6 @@ body.lang-en :is(.section-kicker, .section-label, .eyebrow, .info-label, .fact-l
 }
 @media (prefers-reduced-motion: reduce) {
   .menu-overlay, .menu-panel, .menu-links a, .menu-links a::after { transition: none !important; }
-}
-
-@media (max-width: 640px) {
-  .site-header { height: 64px !important; }
-  .site-header .container.header-inner { width: calc(100% - 36px) !important; }
-  .site-header .brand-name,
-  .site-header .brand-subtitle { font-size: 17px !important; }
-  .site-header .header-actions { gap: 12px !important; }
-  .site-header .menu-toggle { width: 40px !important; height: 40px !important; }
 }
 
 </style>
